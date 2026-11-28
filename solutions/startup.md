@@ -15,8 +15,8 @@ The value here is pressure-testing a positioning hypothesis before you spend –
 
 For a founder-led company still finding its position, the sharp value sits in a few specific parts of the platform:
 
-- **A go-to-market a founder can defend, not just present** – turns rough market understanding into a structured, board-presentable plan: positioning, narrative options, and reasoning that holds up under scrutiny, grounded in [Brand Strategy](../product/brand-strategy.md).
-- **Narrative divergence in [Creative Studio](../product/creative-studio.md)** – instead of betting on the first idea, the system explores many competing directions and helps the team focus on the strongest few for this stage of the company.
+- **A go-to-market a founder can defend, not just present** – turns rough market understanding into a structured, board-presentable plan: positioning, narrative options, and reasoning that holds up under scrutiny, grounded in [Narratives](../docs/narratives.md).
+- **Narrative divergence in [Creative Studio](../docs/creative-studio.md)** – instead of betting on the first idea, the system explores many competing directions and helps the team focus on the strongest few for this stage of the company.
 - **[Test before you publish](../concepts/test-before-you-publish.md)** – synthetic Mindsets built from the company's own buyer evidence pressure-test a positioning hypothesis cheaply, before a cent goes to paid channels.
 - **[Mindset Intelligence](../concepts/mindset-intelligence.md)** – sharpens who the early buyer is and why they would act, and updates as the ICP is refined.
 
@@ -24,7 +24,7 @@ Heavy enterprise infrastructure and media production are not the lead for a star
 
 ## How it works here
 
-A team can start with a free [brand audit](../concepts/free-brand-audit.md), and the pipeline is addressable – a team can start from audience understanding, from strategy, or from a single content task. Mindsets and a pressure-tested reason to buy set direction; Creative Studio explores competing narrative directions and tests the promising ones against synthetic Mindsets; and [Content Distribution](../product/content-distribution.md) runs approved work as governed content pillars and ad campaigns with a human gate. It offers one governed surface in place of a fragile homemade AI stack.
+A team can start with a free [brand audit](../concepts/free-brand-audit.md), and the pipeline is addressable – a team can start from audience understanding, from strategy, or from a single content task. Mindsets and a pressure-tested reason to buy set direction; Creative Studio explores competing narrative directions and tests the promising ones against synthetic Mindsets; and Content Distribution runs approved work as governed content pillars and ad campaigns with a human gate. It offers one governed surface in place of a fragile homemade AI stack.
 
 ## What compounds
 

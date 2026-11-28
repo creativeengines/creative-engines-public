@@ -15,13 +15,13 @@ The individual steps exist in other tools. The difference in Creative Engines is
 
 ## The route
 
-1. **Market Intelligence.** Understand the market, category, and competitive context the brand operates in. See [Market Intelligence](../product/market-intelligence.md).
-2. **Mindset Intelligence.** Build the rational-emotional portraits of the brand's buyers: what they believe, the job they are trying to get done, what they fear, and what they feel. See [Mindset Intelligence](../product/mindset-intelligence.md).
+1. **Market Intelligence.** Understand the market, category, and competitive context the brand operates in. See [AI Visibility Audit](../docs/brand-dna.md#the-ai-visibility-audit).
+2. **Mindset Intelligence.** Build the rational-emotional portraits of the brand's buyers: what they believe, the job they are trying to get done, what they fear, and what they feel. See [Segments and buyers](../docs/segments-and-buyers.md).
 3. **Attention Journey.** The approach of mapping where each Mindset's attention travels across touchpoints and 74 media channels, and planning the route the way a navigation system plans a drive. See [Attention Journey](./attention-journey.md).
-4. **Go-To-Market Strategy.** Decide what the brand should say, to which Mindset, at each point on the journey. See [Go-To-Market Strategy Planning](../product/brand-strategy.md).
-5. **Creative Studio.** A [multi-agent creative department](./multi-agent-creative-department.md) produces the asset each touchpoint needs, tests it on synthetic Mindsets, and passes it through a human gate. See [Creative Studio](../product/creative-studio.md).
-6. **Content Distribution.** The approved asset becomes planned, scheduled work across pillars, campaigns, calendars, and channels. See [Content Distribution](../product/content-distribution.md).
-7. **Performance & Accountability.** Observed content metrics and patterns feed into the next planning cycle. The marketer decides whether the Mindsets, Attention Journey or strategy should change. See [Performance & Accountability](../product/performance-accountability.md).
+4. **Go-To-Market Strategy.** Decide what the brand should say, to which Mindset, at each point on the journey. See [GTM strategy](../docs/gtm-strategy.md).
+5. **Creative Studio.** A [multi-agent creative department](./multi-agent-creative-department.md) produces the asset each touchpoint needs, tests it on synthetic Mindsets, and passes it through a human gate. See [Creative Studio](../docs/creative-studio.md).
+6. **Content Distribution.** The approved asset becomes planned, scheduled work across pillars, campaigns, calendars, and channels. See Content Distribution.
+7. **Performance & Accountability.** Observed content metrics and patterns feed into the next planning cycle. The marketer decides whether the Mindsets, Attention Journey or strategy should change. See [Coming soon](../docs/coming-soon.md#metrics-on-published-content).
 
 ## Why the connection is the product
 
@@ -51,7 +51,7 @@ This page describes how the product modules connect at a client-facing level. It
 - [Attention Journey](./attention-journey.md)
 - [Multi-Agent Creative Department](./multi-agent-creative-department.md)
 - [The Methodology Base](./methodology-base.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Reason to Buy](./reason-to-buy.md)
 - [A brand voice that survives AI](./voice-at-ai-scale.md)
 - [How marketing really works](./how-marketing-really-works.md)

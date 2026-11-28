@@ -2,7 +2,7 @@
 title: "Creative Engines Public Knowledge Base"
 description: "Introduces Creative Engines' public knowledge base: the strategy drift it exists against, the Ground → Test → Publish plan and the full depth under each step, the Reason to Buy at its centre, and links to every section."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-11-28
 audience: [buyers, users, partners, investors, contractors, ai-assistants]
 tags: [creative-engines, public-knowledge-base, product-overview, documentation]
 ---
@@ -29,21 +29,21 @@ The Creative Engines website states the plan in three steps, because three is wh
 
 **Ground.** Build the strategy on the brand's own material and on real buyer evidence, with sources a reader can open. What the brand already knows becomes approved, searchable context; the market around it is read for what buyers actually say; and buyers are modelled by what they believe, fear, and need to resolve rather than by demographic labels.
 
-- [Brand Knowledge](./product/brand-knowledge.md) · [Market Intelligence](./product/market-intelligence.md) · [Mindset Intelligence](./product/mindset-intelligence.md) · [Brand Strategy](./product/brand-strategy.md)
+- [Brand DNA and offerings](./docs/brand-dna.md) · [Brand Knowledge](./docs/brand-knowledge.md) · [Segments and buyers](./docs/segments-and-buyers.md) · [Narratives](./docs/narratives.md) · [GTM strategy](./docs/gtm-strategy.md)
 - Concepts: [Mindset Intelligence](./concepts/mindset-intelligence.md) · [Attention Journey](./concepts/attention-journey.md) · [The Methodology Base](./concepts/methodology-base.md)
 
 **Test.** Put a candidate message in front of **synthetic Mindsets** – buyer models built from that same evidence, never real respondents. That check is a **Buyability Preflight**, and it returns a **Buyability Index**: how convincing the message was, broken down by Mindset so a team can see which buyer it loses. The Index is comparative, and it exists to help a team choose between candidate messages. It is never a prediction of response, conversion, or revenue. A person approves what survived.
 
-- [Test before you publish](./concepts/test-before-you-publish.md) · [Multi-Agent Creative Department](./concepts/multi-agent-creative-department.md) · [Anti-slop stance](./concepts/anti-slop-stance.md)
+- [Buyability Preflight](./docs/buyability-preflight.md) · [Test before you publish](./concepts/test-before-you-publish.md) · [Multi-Agent Creative Department](./concepts/multi-agent-creative-department.md) · [Anti-slop stance](./concepts/anti-slop-stance.md)
 
 **Publish.** Turn the approved direction into content that sounds like the brand, reviewed by a person before it represents them. Approved narratives and content pillars govern what gets made, a governed production process writes and challenges it, and distribution carries approved work to channels on a rhythm – with a human gate before anything goes out.
 
-- [Creative Studio](./product/creative-studio.md) · [Content Distribution](./product/content-distribution.md)
+- [Creative Studio](./docs/creative-studio.md) · [Brand Voices](./docs/brand-voices.md)
 - Concepts: [Editorial governance](./concepts/editorial-governance.md) · [Brand voice](./concepts/brand-voice.md) · [A brand voice that survives AI](./concepts/voice-at-ai-scale.md) · [Strategy-grounded content](./concepts/strategy-grounded-content.md)
 
-**Then it loops.** Live results feed back into the next decision, so each round is better-calibrated than the last.
+**Then it loops.** What the work teaches feeds the next round of segments, narratives and content. Metrics on published content are [coming soon](./docs/coming-soon.md#metrics-on-published-content).
 
-- [Performance & Accountability](./product/performance-accountability.md) · [The value that compounds](./concepts/compounding-value.md)
+- [The value that compounds](./concepts/compounding-value.md)
 
 The connected, end-to-end view is the [Strategy-to-Content Pipeline](./concepts/strategy-to-content-pipeline.md).
 
@@ -57,11 +57,11 @@ Creative Engines improves the odds. It does not guarantee a financial result, an
 
 ## The public entry point
 
-The way in is a **free brand audit**: a brand's URL goes in, and a first read of that brand and its buyers comes back by email. See the [free brand audit](./concepts/free-brand-audit.md) for what arrives.
+The way in is a **trial**: sign up on the site, start on your own brand, and reach the first result – the brand's segments with the evidence behind them, and narratives for those segments – without a call. The [documentation](./docs/README.md) walks through it page by page, starting with [Getting started](./docs/getting-started.md).
 
 ## Start here
 
-- [Product](./product/README.md) - product map and per-module pages.
+- [Documentation](./docs/README.md) - the user documentation: what to click, what to enter and what you get back, page by page.
 - [Segments](./segments/README.md) - the public target-audience knowledge base.
 - [Solutions](./solutions/README.md) - segment-specific product fit.
 - [Concepts](./concepts/README.md) - the ideas behind Creative Engines.
@@ -115,7 +115,7 @@ Several concept pages explain the depth behind the product:
 
 ## See also
 
-- [Product](./product/README.md)
+- [Documentation](./docs/README.md)
 - [Segments](./segments/README.md)
 - [Solutions](./solutions/README.md)
 - [Concepts](./concepts/README.md)

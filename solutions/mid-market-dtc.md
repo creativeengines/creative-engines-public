@@ -16,15 +16,15 @@ The value here is a brand voice that scales without drifting – performance con
 For a voice-led consumer brand, the sharp value sits in a few specific parts of the platform:
 
 - **A voice that stays yours, on a reason that holds up** – working from the exact language the audience uses, so the brand voice stays authentic as more of the work is produced with AI, and the positioning lines up with what buyers actually value. Grounded in [Mindset Intelligence](../concepts/mindset-intelligence.md).
-- **[Creative Studio](../product/creative-studio.md)** – synthetic Mindsets built from the brand's own buyer evidence let the team stress-test an offer or a campaign before launch, and an anti-slop pass and Brand Guardian catch anything that reads subtly off-brand.
-- **[Content Distribution](../product/content-distribution.md)** – plan and govern high-cadence work across paid, owned, retail, email, social, and community, in the brand's default language with per-channel overrides.
-- **[Brand Knowledge](../product/brand-knowledge.md)** – the founder's point of view, encoded once in an isolated workspace and reused everywhere.
+- **[Creative Studio](../docs/creative-studio.md)** – synthetic Mindsets built from the brand's own buyer evidence let the team stress-test an offer or a campaign before launch, and an anti-slop pass and Brand Guardian catch anything that reads subtly off-brand.
+- **Content Distribution** – plan and govern high-cadence work across paid, owned, retail, email, social, and community, in the brand's default language with per-channel overrides.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – the founder's point of view, encoded once in an isolated workspace and reused everywhere.
 
 Structured go-to-market planning is available but not the headline for a founder brand; the lead value is voice fidelity and creative authenticity at cadence.
 
 ## How it works here
 
-A team can start with a free [brand audit](../concepts/free-brand-audit.md). The founder's voice and buyer Mindsets are encoded as approved context; [Creative Studio](../product/creative-studio.md) produces performance and brand assets tested against those Mindsets and checked for voice fidelity; and [Content Distribution](../product/content-distribution.md) runs the work as governed content pillars and ad campaigns with a human gate. Variant volume scales while every piece is measured against the same brand definition.
+A team can start with a free [brand audit](../concepts/free-brand-audit.md). The founder's voice and buyer Mindsets are encoded as approved context; [Creative Studio](../docs/creative-studio.md) produces performance and brand assets tested against those Mindsets and checked for voice fidelity; and Content Distribution runs the work as governed content pillars and ad campaigns with a human gate. Variant volume scales while every piece is measured against the same brand definition.
 
 ## What compounds
 

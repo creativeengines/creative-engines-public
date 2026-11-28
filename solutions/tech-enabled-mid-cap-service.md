@@ -16,14 +16,14 @@ The value here is grounded, credible positioning – a reason to buy that holds 
 For an operator-led service company, the sharp value sits in a few specific parts of the platform:
 
 - **A read on the buyer that holds up under scrutiny** – gives sales, customer success, and marketing one grounded read of the buyer, so the market understands what separates this company from a generic service provider, grounded in [Mindset Intelligence](../concepts/mindset-intelligence.md).
-- **[Brand Knowledge](../product/brand-knowledge.md)** – turns internal operational expertise into reusable, grounded context, kept in its own isolated workspace, so public content finally reflects the real depth of the service.
-- **[Brand Strategy](../product/brand-strategy.md)** and **[Content Distribution](../product/content-distribution.md)** – build authority through trust signals and search: grounded long-form, thought leadership, and an SEO semantic core, which is how service buyers form trust.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – turns internal operational expertise into reusable, grounded context, kept in its own isolated workspace, so public content finally reflects the real depth of the service.
+- **[Narratives](../docs/narratives.md)** and **Content Distribution** – build authority through trust signals and search: grounded long-form, thought leadership, and an SEO semantic core, which is how service buyers form trust.
 
-Evidence that specific narratives drive margin-accretive acquisition is [on the roadmap](../product/performance-accountability.md); today the value is credibility and grounded positioning. Media production is not the lead here.
+Evidence that specific narratives drive margin-accretive acquisition is on the roadmap; today the value is credibility and grounded positioning. Media production is not the lead here.
 
 ## How it works here
 
-A team can start with a free [brand audit](../concepts/free-brand-audit.md). Inside a Brand workspace, expertise held across engineering, operations, and customer success is organized into approved knowledge; Mindsets set direction; [Creative Studio](../product/creative-studio.md) produces market-facing assets tested on synthetic Mindsets and checked by the Brand Guardian; and [Content Distribution](../product/content-distribution.md) runs the approved work as governed content pillars and ad campaigns with a human gate.
+A team can start with a free [brand audit](../concepts/free-brand-audit.md). Inside a Brand workspace, expertise held across engineering, operations, and customer success is organized into approved knowledge; Mindsets set direction; [Creative Studio](../docs/creative-studio.md) produces market-facing assets tested on synthetic Mindsets and checked by the Brand Guardian; and Content Distribution runs the approved work as governed content pillars and ad campaigns with a human gate.
 
 ## What compounds
 
@@ -40,6 +40,6 @@ This page describes how Creative Engines serves the segment. It does not expose 
 ## See also
 
 - [Segment overview](../segments/tech-enabled-mid-cap-service.md)
-- [Brand Knowledge](../product/brand-knowledge.md)
+- [Brand Knowledge](../docs/brand-knowledge.md)
 - [Mindset Intelligence](../concepts/mindset-intelligence.md)
 - [Solutions](./README.md)

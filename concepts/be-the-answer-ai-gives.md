@@ -33,7 +33,7 @@ This page explains a product philosophy. It does not describe how AI visibility 
 
 ## See also
 
-- [Brand Strategy](../product/brand-strategy.md)
+- [Brand DNA and offerings](../docs/brand-dna.md)
 - [Reason to Buy](./reason-to-buy.md)
 - [Strategy-grounded content](./strategy-grounded-content.md)
 - [Attention Journey](./attention-journey.md)

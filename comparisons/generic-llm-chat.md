@@ -74,5 +74,5 @@ This page explains category positioning at a client level. It does not publish e
 - [Claude Code and AI agent workflows](./claude-code-and-ai-agents.md)
 - [Strategy-grounded content](../concepts/strategy-grounded-content.md)
 - [Brand voice](../concepts/brand-voice.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Glossary](../glossary/README.md)

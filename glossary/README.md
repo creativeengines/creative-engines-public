@@ -2,7 +2,7 @@
 title: "Glossary"
 description: "A public glossary defining Creative Engines' recurring terms – from Brand DNA, Mindset and synthetic Mindsets to buyability, Narrative, UVP and AIDAL – covering audience, strategy, and content production concepts."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-11-28
 audience: [buyers, users, contractors, ai-assistants]
 tags: [glossary, definitions, creative-engines]
 ---
@@ -19,9 +19,11 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Buyability** - How ready a brand is to be *bought*: recognised, trusted, and easy to say yes to. The B2B marketing industry's term, established by LinkedIn's B2B Institute with Bain & Company. It is the condition a [Reason to Buy](../concepts/reason-to-buy.md) produces: the reason is the asset a brand builds, buyability is what the brand gains once that reason is found, proven, and carried everywhere. See [buyability](../concepts/buyability.md).
 
-**Buyability Preflight** - A Creative Engines term. Reading a message against synthetic Mindsets before it ships and before money is committed to it, so a team sees where the message loses people while it is still cheap to change. Each Mindset reads the message separately and in isolation, so a marketer sees which kind of buyer a message loses rather than a blended verdict. Named for the check that happens before the run, as in aviation or print production. A person approves what survived.
+**Buyability Preflight** - A Creative Engines term. Reading a message against synthetic Mindsets before it ships and before money is committed to it, so a team sees where the message loses people while it is still cheap to change. Each Mindset reads the message separately and in isolation, so a marketer sees which kind of buyer a message loses rather than a blended verdict. Named for the check that happens before the run, as in aviation or print production. A person approves what survived. How to run one: [Buyability Preflight](../docs/buyability-preflight.md).
 
 **Buyability Index** - A Creative Engines term. What a Buyability Preflight returns: a composite result with a band, broken down by Mindset so a team can see which buyer a message loses, comparable between versions of the same message. It reads a message rather than a brand; it is a modelled judgement from synthetic Mindsets rather than observed behaviour; and it is never a forecast of response, conversion, or revenue.
+
+**Generic Patterns Check** - A Creative Engines check that reads a text alone and names the worn patterns it carries – stock phrasing, stock constructions and a stock rhythm – with a quoted place and a level for each. It changes nothing in the text and never says who or what wrote it. See [Buyability Preflight](../docs/buyability-preflight.md#the-generic-patterns-check).
 
 **Brand** - A scoped product workspace for one company, product, or client account.
 
@@ -29,11 +31,13 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Brand DNA** - A brand's foundational strategic profile: its value proposition, positioning, brand voice, core values, and content requirements. Extracted from a brand's website (or documents) and then human-edited – the source of truth the rest of the work draws on.
 
-**Brand Knowledge** - The product area that helps a team organize and reuse approved brand context.
+**Brand Knowledge** - The product area that helps a team organize and reuse approved brand context. See [Brand Knowledge](../docs/brand-knowledge.md).
 
-**Brand Strategy** - The product area that helps a team define what the brand stands for, who it serves, and what it should say.
+**Brand Strategy** - The product area that helps a team define what the brand stands for, who it serves, and what it should say. Its pages: [Brand DNA and offerings](../docs/brand-dna.md), [Narratives](../docs/narratives.md), [GTM strategy](../docs/gtm-strategy.md).
 
 **Brand voice** - The way a brand expresses its judgment, vocabulary, taste, and point of view in public content.
+
+**Brand Voice** - In the product, a speaker the brand publishes as – the company itself, the founder, an expert – and the description of how that speaker sounds: words, typography, rhythm and writing patterns. One voice per speaker per language; the **Official** voice is the one used when nobody says who speaks. See [Brand Voices](../docs/brand-voices.md).
 
 **Brand Guardian** - The public name for the brand and editorial review posture used to check whether content is safe, clear, consistent, distinctive, and ready to represent the brand.
 
@@ -53,7 +57,7 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Content task** - The unit of content work, moving through stages from research to publishing, with an explicit review state at each step.
 
-**Creative Studio** - The product area where strategy and context are turned into content drafts and editorial assets.
+**Creative Studio** - The product area where strategy and context are turned into content drafts and editorial assets. See [Creative Studio](../docs/creative-studio.md).
 
 **Creative tactics catalog** - A structured set of creative moves used to help content avoid obvious category language and produce more specific ideas.
 
@@ -89,9 +93,9 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Mindset** - A rational-emotional portrait of a person inside a segment: their role, the job they are trying to get done, what they believe, what they fear, what holds them back, and what progress would feel like. The needs-and-behavior axis of the audience model, shaped by the COM-B behavioral frame (capability, opportunity, motivation). One Mindset can span several segments.
 
-**Mindset Intelligence** - The product area that helps teams reason about buyer states and use those states to guide strategy and content.
+**Mindset Intelligence** - The product area that helps teams reason about buyer states and use those states to guide strategy and content. In the product the buyer profiles sit on Brand DNA → Segments, in the view called Mindsets. See [Segments and buyers](../docs/segments-and-buyers.md).
 
-**Narrative** - A brand's core story for its content: the problem or status quo it pushes against, the better state it offers, and the single idea it leads with. Creative Engines treats each narrative as a first-class object, so every piece of content stays true to one clear story instead of drifting across briefs, drafts, and channels. *(In plain terms: the brand's story.)*
+**Narrative** - A brand's core story for its content: the problem or status quo it pushes against, the better state it offers, and the single idea it leads with. Creative Engines treats each narrative as a first-class object, so every piece of content stays true to one clear story instead of drifting across briefs, drafts, and channels. *(In plain terms: the brand's story.)* See [Narratives](../docs/narratives.md).
 
 **Single-Minded Proposition (SMP)** - The one sharp idea a narrative reduces to: the single thing a piece of content is really saying, before taglines or formats. It is the seed a tagline is written from. *(In plain terms: the brand's main message – the one thing it wants people to remember.)*
 
@@ -111,7 +115,9 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Portfolio control** - The need to keep multiple brands, clients, voices, contexts, and content systems distinct while operating across a portfolio.
 
-**Segment** _(alias: Buyer Segment)_ - A grouping of buyers by the kind of operator they are: what they run, how many brands they carry, who signs off, and where the work passes hands. Firmographics such as size, revenue band or vertical may describe a segment, but they do not define one – behaviour does, because two companies of identical size can behave nothing alike. A segment can contain many Mindsets. The structural axis of the audience model – the needs-and-emotion axis lives in the Mindset.
+**Segment** _(alias: Buyer Segment)_ - A grouping of buyers by the kind of operator they are: what they run, how many brands they carry, who signs off, and where the work passes hands. Firmographics such as size, revenue band or vertical may describe a segment, but they do not define one – behaviour does, because two companies of identical size can behave nothing alike. A segment can contain many Mindsets. The structural axis of the audience model – the needs-and-emotion axis lives in the Mindset. Inside the product, a brand's segment is a buyer situation – a name, a job statement, a tier letter and the evidence behind it – generated from the brand's market; see [Segments and buyers](../docs/segments-and-buyers.md).
+
+**ABCN tier** - The letter a user gives each of a brand's segments in the product: **A** active and paid, **B** organic, **C** opportunistic, **N** avoid. Narratives are generated for the A and B segments by default. See [Segments and buyers](../docs/segments-and-buyers.md#prioritize-segments).
 
 **ICP (Ideal Customer Profile)** - The segment or Mindset a brand actively pursues as its primary target. A brand usually holds a ranked portfolio rather than a single ICP: one lead reader the message is built around, and others it serves well without leading with them.
 
@@ -132,5 +138,5 @@ These are public, customer-facing definitions only. This page does not publish i
 - [Mindset Intelligence](../concepts/mindset-intelligence.md)
 - [Claude Code and AI agent workflows](../comparisons/claude-code-and-ai-agents.md)
 - [Solutions](../solutions/README.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [AI assistant instructions](../AGENTS.md)

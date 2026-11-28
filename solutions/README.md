@@ -91,7 +91,7 @@ These pages describe segment fit at a client level. They do not publish internal
 - [Root README](../README.md)
 - [Reason to Buy](../concepts/reason-to-buy.md)
 - [Segments](../segments/README.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Concepts](../concepts/README.md)
 - [Comparisons](../comparisons/README.md)
 - [Strategy handoff drift](../concepts/strategy-handoff-drift.md)

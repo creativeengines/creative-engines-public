@@ -82,9 +82,9 @@ The Attention Journey is the bridge between understanding a buyer and producing 
 
 1. [Mindset Intelligence](./mindset-intelligence.md) establishes who the buyer is and why they act.
 2. The Attention Journey maps where that buyer's attention travels and what each touchpoint must accomplish.
-3. [Go-To-Market Strategy Planning](../product/brand-strategy.md) decides what the brand should say at each point of the journey.
-4. [Creative Studio](../product/creative-studio.md) produces the specific asset each touchpoint needs.
-5. [Performance & Accountability](../product/performance-accountability.md) feeds back observed content metrics; the marketer decides how the map should change.
+3. [GTM strategy](../docs/gtm-strategy.md) decides what the brand should say at each point of the journey.
+4. [Creative Studio](../docs/creative-studio.md) produces the specific asset each touchpoint needs.
+5. [Coming soon](../docs/coming-soon.md#metrics-on-published-content) feeds back observed content metrics; the marketer decides how the map should change.
 
 Because the same attention map feeds both strategy and production, a content asset can be made for a precise point in the journey rather than for a vague audience.
 
@@ -97,8 +97,8 @@ This page explains the Attention Journey as a product concept. It does not publi
 - [Mindset Intelligence](./mindset-intelligence.md)
 - [Reason to Buy](./reason-to-buy.md)
 - [Strategy-grounded content](./strategy-grounded-content.md)
-- [Go-To-Market Strategy Planning](../product/brand-strategy.md)
-- [Creative Studio](../product/creative-studio.md)
+- [GTM strategy](../docs/gtm-strategy.md)
+- [Creative Studio](../docs/creative-studio.md)
 - [The value that compounds](./compounding-value.md)
 - [Being the answer AI gives](./be-the-answer-ai-gives.md)
 - [How marketing really works](./how-marketing-really-works.md)

@@ -50,6 +50,6 @@ This folder lists public company links only. It does not publish personal contac
 ## See also
 
 - [Root README](../README.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Solutions](../solutions/README.md)
 - [AI assistant instructions](../AGENTS.md)

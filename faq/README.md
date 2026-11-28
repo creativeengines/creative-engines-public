@@ -15,7 +15,7 @@ This is the skeptic's FAQ. The AI-content category has over-promised for years, 
 
 **Creative Engines is a strategy-to-content marketing platform that finds the reason a brand's buyers choose it, pressure-tests it before spend, and carries it across everything the brand ships.** It is not an AI writing box and not a content factory. A writing tool produces text; Creative Engines models how a brand's buyers actually think, decides what should be said, produces content through a reviewed multi-agent creative process, and keeps every asset traceable to strategy. It is built for marketing teams, agencies, and founders to use – to make them sharper, not to replace them.
 
-New here? Start with the [Reason to Buy](../concepts/reason-to-buy.md), the [product overview](../product/README.md), or [who it is for](../solutions/README.md).
+New here? Start with the [Reason to Buy](../concepts/reason-to-buy.md), the [documentation](../docs/README.md), or [who it is for](../solutions/README.md).
 
 ---
 
@@ -153,7 +153,7 @@ Through content governance: one governed narrative every output is checked again
 
 ## Still have a question?
 
-This FAQ is a hub. For depth, follow the links in each answer, or start from the [product overview](../product/README.md), the [concepts](../concepts/README.md), the [comparisons](../comparisons/README.md), or [who it is for](../solutions/README.md). For privacy or legal questions, email privacy@creativeengines.ai or legal@creativeengines.ai.
+This FAQ is a hub. For depth, follow the links in each answer, or start from the [documentation](../docs/README.md), the [concepts](../concepts/README.md), the [comparisons](../comparisons/README.md), or [who it is for](../solutions/README.md). For privacy or legal questions, email privacy@creativeengines.ai or legal@creativeengines.ai.
 
 ## Public boundary
 
@@ -162,7 +162,7 @@ This page answers public buyer questions at a client level. It does not publish 
 ## See also
 
 - [Reason to Buy](../concepts/reason-to-buy.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Solutions](../solutions/README.md)
 - [Comparisons](../comparisons/README.md)
 - [Concepts](../concepts/README.md)

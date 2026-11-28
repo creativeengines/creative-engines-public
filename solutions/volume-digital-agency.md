@@ -15,16 +15,16 @@ The value here is craft that scales past the senior heads holding it – junior 
 
 For an independent agency, the sharp value sits in a few specific parts of the platform:
 
-- **Junior work rises toward the senior bar, without the founder in every review** – senior thinking carries into every client engagement through an editable strategy and narrative workbench, so the team doesn't wait on the founder to re-explain it. Grounded in [Brand Strategy](../product/brand-strategy.md).
-- **[Creative Studio](../product/creative-studio.md)** – a contested, multi-agent process lets the team explore and stress-test competing directions before anything reaches a client, so work stays distinctive rather than same-sounding.
-- **[Content Distribution](../product/content-distribution.md)** – plan, schedule, and govern content across several client brands from one place, so taking the next account does not mean rebuilding the system.
+- **Junior work rises toward the senior bar, without the founder in every review** – senior thinking carries into every client engagement through an editable strategy and narrative workbench, so the team doesn't wait on the founder to re-explain it. Grounded in [Narratives](../docs/narratives.md).
+- **[Creative Studio](../docs/creative-studio.md)** – a contested, multi-agent process lets the team explore and stress-test competing directions before anything reaches a client, so work stays distinctive rather than same-sounding.
+- **Content Distribution** – plan, schedule, and govern content across several client brands from one place, so taking the next account does not mean rebuilding the system.
 - **White-label [free brand audit](../concepts/free-brand-audit.md)** – a prospect's URL becomes a branded intelligence deck that pre-sells the agency's method in the pitch.
 
 Deep buyer research is infrastructure here rather than the headline; the lead value is strategy encoded and production scaled.
 
 ## How it works here
 
-Each client works in its own Brand workspace, keeping context, voice, and audience assumptions separate. The agency operates the platform for its clients while each client's brand truth stays isolated. Client Mindsets and an approved narrative set direction; [Creative Studio](../product/creative-studio.md) produces and reviews the work; and [Content Distribution](../product/content-distribution.md) runs it as governed content pillars and ad campaigns with an approval gate.
+Each client works in its own Brand workspace, keeping context, voice, and audience assumptions separate. The agency operates the platform for its clients while each client's brand truth stays isolated. Client Mindsets and an approved narrative set direction; [Creative Studio](../docs/creative-studio.md) produces and reviews the work; and Content Distribution runs it as governed content pillars and ad campaigns with an approval gate.
 
 ## What compounds
 
@@ -41,6 +41,6 @@ This page describes how Creative Engines serves the segment. It does not expose 
 ## See also
 
 - [Segment overview](../segments/volume-digital-agency.md)
-- [Brand Strategy](../product/brand-strategy.md)
+- [Narratives](../docs/narratives.md)
 - [Strategy handoff drift](../concepts/strategy-handoff-drift.md)
 - [Solutions](./README.md)

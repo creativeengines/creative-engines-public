@@ -15,16 +15,16 @@ The value here is continuity that carries – each client's voice and prior appr
 
 For a solo operator serving several clients, the sharp value sits in a few specific parts of the platform:
 
-- **Continuity that carries across clients** – each client's voice and prior approved decisions carry into new delivery, so one person's judgment serves many clients instead of being re-derived each time. Grounded in [Brand Strategy](../product/brand-strategy.md), an editable per-client strategy the operator shapes.
+- **Continuity that carries across clients** – each client's voice and prior approved decisions carry into new delivery, so one person's judgment serves many clients instead of being re-derived each time. Grounded in [Narratives](../docs/narratives.md), an editable per-client strategy the operator shapes.
 - **[Mindset Intelligence](../concepts/mindset-intelligence.md)** – the operator owns the buyer insight and can show it, rather than delegating research to an agency.
-- **[Content Distribution](../product/content-distribution.md)** – plan and schedule across several client brands from one calendar, with the operator as the final approval gate.
+- **Content Distribution** – plan and schedule across several client brands from one calendar, with the operator as the final approval gate.
 - **Per-client isolation** – each client, and the operator's own practice, works in its own Brand workspace, so each voice stays its own.
 
-Attribution that shows which strategy drove revenue – the evidence that justifies a retainer – is [on the roadmap](../product/performance-accountability.md); today the lead value is a scalable method and senior-sounding output.
+Attribution that shows which strategy drove revenue – the evidence that justifies a retainer – is on the roadmap; today the lead value is a scalable method and senior-sounding output.
 
 ## How it works here
 
-Each client, and the operator's own brand, works in its own Brand workspace. A free [brand audit](../concepts/free-brand-audit.md) can turn a prospect's URL into buyer Mindsets and sample content to win the engagement. Client Mindsets and an approved narrative set direction; [Creative Studio](../product/creative-studio.md) produces briefs, drafts, and client-facing material checked for voice; and [Content Distribution](../product/content-distribution.md) runs approved work as governed content pillars and ad campaigns.
+Each client, and the operator's own brand, works in its own Brand workspace. A free [brand audit](../concepts/free-brand-audit.md) can turn a prospect's URL into buyer Mindsets and sample content to win the engagement. Client Mindsets and an approved narrative set direction; [Creative Studio](../docs/creative-studio.md) produces briefs, drafts, and client-facing material checked for voice; and Content Distribution runs approved work as governed content pillars and ad campaigns.
 
 ## What compounds
 
@@ -41,6 +41,6 @@ This page describes how Creative Engines serves the segment. It does not expose 
 ## See also
 
 - [Segment overview](../segments/solo-service-practice.md)
-- [Brand Strategy](../product/brand-strategy.md)
+- [Narratives](../docs/narratives.md)
 - [The value that compounds](../concepts/compounding-value.md)
 - [Solutions](./README.md)
