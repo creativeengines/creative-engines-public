@@ -47,6 +47,6 @@ These pages describe system behavior and product philosophy. They do not describ
 ## See also
 
 - [Root README](../README.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Comparisons](../comparisons/README.md)
 - [Glossary](../glossary/README.md)

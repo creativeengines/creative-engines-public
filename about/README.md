@@ -43,7 +43,7 @@ The mission that ties them together: help teams create strategy and content base
 ## See also
 
 - [Reason to Buy](../concepts/reason-to-buy.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Solutions](../solutions/README.md)
 - [FAQ](../faq/README.md)
 - [Root README](../README.md)

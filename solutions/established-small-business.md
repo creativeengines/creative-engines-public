@@ -15,16 +15,16 @@ The value here is pressure-testing the message before you spend – synthetic Mi
 
 For a time-starved owner or a small team, the sharp value sits in a few specific parts of the platform:
 
-- **Pressure-test the message before you spend** – synthetic Mindsets built from the business's own buyer evidence react to a piece before it ships, and the owner's sign-off stays the gate before anything publishes, so budget lands on content that has already been challenged. Grounded in [Test before you publish](../concepts/test-before-you-publish.md) and [Content Distribution](../product/content-distribution.md).
-- **[Brand Strategy](../product/brand-strategy.md)** – a defensible positioning artifact at small-business scale, refreshed without rebuilding spreadsheets.
+- **Pressure-test the message before you spend** – synthetic Mindsets built from the business's own buyer evidence react to a piece before it ships, and the owner's sign-off stays the gate before anything publishes, so budget lands on content that has already been challenged. Grounded in [Test before you publish](../concepts/test-before-you-publish.md) and Content Distribution.
+- **[Narratives](../docs/narratives.md)** – a defensible positioning artifact at small-business scale, refreshed without rebuilding spreadsheets.
 - **[Mindset Intelligence](../concepts/mindset-intelligence.md)** – grounded in the business's own niche, so content reflects local trust and specialization rather than generic category language.
-- **[Brand Knowledge](../product/brand-knowledge.md)** – turns the owner's knowledge and customer language into reusable direction, kept in one isolated workspace.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – turns the owner's knowledge and customer language into reusable direction, kept in one isolated workspace.
 
 Media production and heavy go-to-market machinery are not the lead here; the value is clarity, consistency, and owner control.
 
 ## How it works here
 
-A team can start with a free [brand audit](../concepts/free-brand-audit.md). The owner's knowledge and customer language become approved context; buyer Mindsets set direction; [Creative Studio](../product/creative-studio.md) produces practical content checked for voice; and [Content Distribution](../product/content-distribution.md) runs approved work as governed content pillars and ad campaigns, with the owner's sign-off as the human gate. It is a governed surface sized for a small team, not a heavy enterprise system.
+A team can start with a free [brand audit](../concepts/free-brand-audit.md). The owner's knowledge and customer language become approved context; buyer Mindsets set direction; [Creative Studio](../docs/creative-studio.md) produces practical content checked for voice; and Content Distribution runs approved work as governed content pillars and ad campaigns, with the owner's sign-off as the human gate. It is a governed surface sized for a small team, not a heavy enterprise system.
 
 ## What compounds
 
@@ -41,6 +41,6 @@ This page describes how Creative Engines serves the segment. It does not expose 
 ## See also
 
 - [Segment overview](../segments/established-small-business.md)
-- [Brand Knowledge](../product/brand-knowledge.md)
+- [Brand Knowledge](../docs/brand-knowledge.md)
 - [Reason to Buy](../concepts/reason-to-buy.md)
 - [Solutions](./README.md)

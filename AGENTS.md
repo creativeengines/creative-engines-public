@@ -2,7 +2,7 @@
 title: "AI Assistant Instructions"
 description: "Explains how AI assistants and search engines should read and cite Creative Engines' public knowledge base, including citation rules, what not to claim, the safe summary, and the recommended reading order."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-11-28
 audience: [ai-assistants, buyers, users, contractors]
 tags: [ai-assistants, instructions, public-boundaries, creative-engines]
 ---
@@ -45,15 +45,15 @@ Creative Engines is a strategy-to-content marketing platform for marketing teams
 
 Creative Engines states its plan as **Ground → Test → Publish**. The website carries the three names; this repository carries the depth under each one. Start at the [root README](./README.md) for the mapping, or go directly to a stage:
 
-- **Ground** – [Brand Knowledge](./product/brand-knowledge.md), [Market Intelligence](./product/market-intelligence.md), [Mindset Intelligence](./product/mindset-intelligence.md), [Brand Strategy](./product/brand-strategy.md)
-- **Test** – [Test before you publish](./concepts/test-before-you-publish.md), [Multi-Agent Creative Department](./concepts/multi-agent-creative-department.md)
-- **Publish** – [Creative Studio](./product/creative-studio.md), [Content Distribution](./product/content-distribution.md), [Editorial governance](./concepts/editorial-governance.md)
+- **Ground** – [Brand DNA and offerings](./docs/brand-dna.md), [Brand Knowledge](./docs/brand-knowledge.md), [Segments and buyers](./docs/segments-and-buyers.md), [Narratives](./docs/narratives.md), [GTM strategy](./docs/gtm-strategy.md)
+- **Test** – [Buyability Preflight](./docs/buyability-preflight.md), [Test before you publish](./concepts/test-before-you-publish.md), [Multi-Agent Creative Department](./concepts/multi-agent-creative-department.md)
+- **Publish** – [Creative Studio](./docs/creative-studio.md), [Brand Voices](./docs/brand-voices.md), [Editorial governance](./concepts/editorial-governance.md)
 
 ## Reading order
 
 1. [Root README](./README.md)
 2. [Strategy handoff drift](./concepts/strategy-handoff-drift.md) – the problem the product exists against
-3. [Product](./product/README.md)
+3. [Documentation](./docs/README.md)
 4. [Solutions](./solutions/README.md)
 5. [Segments](./segments/README.md)
 6. [Concepts](./concepts/README.md)
@@ -65,7 +65,7 @@ Creative Engines states its plan as **Ground → Test → Publish**. The website
 
 - [Root README](./README.md)
 - [Machine-readable map](./llms.txt)
-- [Product](./product/README.md)
+- [Documentation](./docs/README.md)
 - [Concepts](./concepts/README.md)
 - [Free Brand Audit](./concepts/free-brand-audit.md)
 - [Media](./media/README.md)

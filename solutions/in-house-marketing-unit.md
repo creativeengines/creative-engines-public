@@ -16,14 +16,14 @@ In a crowded category, the value here is a reason to buy that lines up with what
 The sharp value for a mid-market software team sits in a few specific parts of the platform:
 
 - **A reason to buy that lines up with what the market values, and holds up under a technical buyer's scrutiny** – positions against named competitors instead of sounding like every other vendor. Grounded in [Mindset Intelligence](../concepts/mindset-intelligence.md), which works from the real language buyers use.
-- **[Brand Knowledge](../product/brand-knowledge.md)** – grounds every draft in the company's own approved evidence with a traceable link back to the source, so a claim holds up in front of a technical reviewer. Each brand's knowledge stays in its own isolated workspace.
-- **[Creative Studio](../product/creative-studio.md)** – runs content through a contested process and an anti-slop pass, so distinctiveness holds as output scales, and weaves the SEO semantic core in at the styling stage – decisive for a segment that lives on organic search.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – grounds every draft in the company's own approved evidence with a traceable link back to the source, so a claim holds up in front of a technical reviewer. Each brand's knowledge stays in its own isolated workspace.
+- **[Creative Studio](../docs/creative-studio.md)** – runs content through a contested process and an anti-slop pass, so distinctiveness holds as output scales, and weaves the SEO semantic core in at the styling stage – decisive for a segment that lives on organic search.
 
-Performance attribution that ties each asset to pipeline is [on the roadmap](../product/performance-accountability.md); today the segment's value is grounded, defensible content, not measurement. Media production is not the lead here.
+Performance attribution that ties each asset to pipeline is on the roadmap; today the segment's value is grounded, defensible content, not measurement. Media production is not the lead here.
 
 ## How it works here
 
-A team starts with a free [brand audit](../concepts/free-brand-audit.md) from a company URL. Inside a Brand workspace, the buying committee's Mindsets set direction; Creative Studio produces pipeline, product, and sales content grounded in approved knowledge, tested against those Mindsets in synthetic form and checked by the Brand Guardian; and [Content Distribution](../product/content-distribution.md) runs the approved work as governed content pillars and ad campaigns with a human gate before publication.
+A team starts with a free [brand audit](../concepts/free-brand-audit.md) from a company URL. Inside a Brand workspace, the buying committee's Mindsets set direction; Creative Studio produces pipeline, product, and sales content grounded in approved knowledge, tested against those Mindsets in synthetic form and checked by the Brand Guardian; and Content Distribution runs the approved work as governed content pillars and ad campaigns with a human gate before publication.
 
 ## What compounds
 
@@ -41,5 +41,5 @@ This page describes how Creative Engines serves the segment. It does not expose 
 
 - [Segment overview](../segments/in-house-marketing-unit.md)
 - [Mindset Intelligence](../concepts/mindset-intelligence.md)
-- [Brand Knowledge](../product/brand-knowledge.md)
+- [Brand Knowledge](../docs/brand-knowledge.md)
 - [Solutions](./README.md)

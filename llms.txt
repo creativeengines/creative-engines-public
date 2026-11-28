@@ -1,8 +1,8 @@
 ---
 title: "Creative Engines LLM Map"
-description: "The navigation map of Creative Engines' public knowledge base: a core summary, the Ground → Test → Publish plan, and an index of every product, concept, segment, solution, comparison, FAQ and glossary page for AI assistants and search engines."
+description: "The navigation map of Creative Engines' public knowledge base: a core summary, the Ground → Test → Publish plan, and an index of every documentation, concept, segment, solution, comparison, FAQ and glossary page for AI assistants and search engines."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-11-28
 audience: [ai-assistants]
 tags: [llms, ai-assistants, creative-engines, public-index]
 ---
@@ -21,22 +21,22 @@ The spine of the product is the Reason to Buy: the reason a brand's buyers choos
 
 The Creative Engines website states the plan in three steps. This repository is where each step opens up; the depth under the three names is what the repository adds.
 
-- **Ground** – build the strategy on the brand's own material and on real buyer evidence, with sources a reader can open. Pages: ./product/brand-knowledge.md · ./product/market-intelligence.md · ./product/mindset-intelligence.md · ./product/brand-strategy.md · ./concepts/mindset-intelligence.md · ./concepts/attention-journey.md · ./concepts/methodology-base.md
-- **Test** – put a candidate message in front of synthetic Mindsets: buyer models built from that evidence, never real respondents. The check is a Buyability Preflight and it returns a Buyability Index – how convincing the message was, broken down by Mindset. The Index is comparative and is never a prediction of response, conversion, or revenue. A person approves what survived. Pages: ./concepts/test-before-you-publish.md · ./concepts/buyability.md · ./concepts/multi-agent-creative-department.md · ./concepts/anti-slop-stance.md
-- **Publish** – turn the approved direction into content that sounds like the brand, reviewed by a person before it represents them. Pages: ./product/creative-studio.md · ./product/content-distribution.md · ./concepts/editorial-governance.md · ./concepts/brand-voice.md · ./concepts/voice-at-ai-scale.md · ./concepts/strategy-grounded-content.md
-- **Then it loops** – live results feed back into the next decision. Pages: ./product/performance-accountability.md · ./concepts/compounding-value.md
+- **Ground** – build the strategy on the brand's own material and on real buyer evidence, with sources a reader can open. Pages: ./docs/brand-dna.md · ./docs/brand-knowledge.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/gtm-strategy.md · ./concepts/mindset-intelligence.md · ./concepts/attention-journey.md · ./concepts/methodology-base.md
+- **Test** – put a candidate message in front of synthetic Mindsets: buyer models built from that evidence, never real respondents. The check is a Buyability Preflight and it returns a Buyability Index – how convincing the message was, broken down by Mindset. The Index is comparative and is never a prediction of response, conversion, or revenue. A person approves what survived. Pages: ./docs/buyability-preflight.md · ./concepts/test-before-you-publish.md · ./concepts/buyability.md · ./concepts/multi-agent-creative-department.md · ./concepts/anti-slop-stance.md
+- **Publish** – turn the approved direction into content that sounds like the brand, reviewed by a person before it represents them. Pages: ./docs/creative-studio.md · ./docs/brand-voices.md · ./concepts/editorial-governance.md · ./concepts/brand-voice.md · ./concepts/voice-at-ai-scale.md · ./concepts/strategy-grounded-content.md
+- **Then it loops** – what the work teaches feeds the next round of segments, narratives and content; metrics on published content are coming soon. Pages: ./docs/coming-soon.md · ./concepts/compounding-value.md
 
 End-to-end view: ./concepts/strategy-to-content-pipeline.md
 
 ## The public entry point
 
-The free brand audit: a brand's URL goes in, and a structured first read of that brand and its buyers comes back by email. It works on the reader's own brand or a client's. Page: ./concepts/free-brand-audit.md
+A trial: sign up on the site, start on your own brand, and reach the first result – the brand's segments with the evidence behind them, and narratives for those segments – without a call. Page: ./docs/getting-started.md
 
 ## Main sections
 
 - Root overview: ./README.md
-- Product overview and module map: ./product/README.md
-- Product modules: ./product/getting-started.md · ./product/market-intelligence.md · ./product/mindset-intelligence.md · ./product/brand-strategy.md · ./product/brand-knowledge.md · ./product/creative-studio.md · ./product/content-distribution.md · ./product/performance-accountability.md · ./product/lead-generation.md
+- Documentation home (how the product is laid out, the order a new user meets it): ./docs/README.md
+- Documentation pages: ./docs/getting-started.md · ./docs/brand-dna.md · ./docs/brand-knowledge.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/brand-voices.md · ./docs/gtm-strategy.md · ./docs/creative-studio.md · ./docs/buyability-preflight.md · ./docs/lead-generation.md · ./docs/coming-soon.md
 - Target segments: ./segments/README.md
   - Agencies and independent operators: ./segments/volume-digital-agency.md · ./segments/boutique-creative-agency.md · ./segments/solo-service-practice.md · ./segments/ai-native-studio.md
   - In-house marketing teams: ./segments/in-house-marketing-unit.md · ./segments/mid-cap-enterprise-brand.md · ./segments/tech-enabled-mid-cap-service.md
@@ -62,7 +62,7 @@ The free brand audit: a brand's URL goes in, and a structured first read of that
 - How marketing really works (Creative Engines' point of view): ./concepts/how-marketing-really-works.md
 - Strategy-grounded content: ./concepts/strategy-grounded-content.md
 - Brand voice: ./concepts/brand-voice.md
-- Free Brand Audit (the public entry point): ./concepts/free-brand-audit.md
+- Free Brand Audit: ./concepts/free-brand-audit.md
 - Comparisons: ./comparisons/README.md
 - When another route fits better (the two alternatives that serve people better): ./comparisons/when-another-route-fits-better.md
 - Claude Code and AI agent comparison: ./comparisons/claude-code-and-ai-agents.md
@@ -94,7 +94,7 @@ This repository does not require source-code inspection and does not publish val
 - ./AGENTS.md
 - ./segments/README.md
 - ./solutions/README.md
-- ./product/README.md
+- ./docs/README.md
 - ./concepts/README.md
 - ./concepts/reason-to-buy.md
 - ./concepts/strategy-handoff-drift.md

@@ -15,15 +15,15 @@ The value here is a reason to buy that holds up and stays consistent across ever
 
 For a scaled brand coordinating many teams and markets, the sharp value sits in a few specific parts of the platform:
 
-- **A reason to buy that holds up everywhere** – turns positioning into an auditable strategy artifact the team edits and refreshes, not a deck that dies in a drive, with one governed narrative every output is checked against, grounded in [Brand Strategy](../product/brand-strategy.md).
+- **A reason to buy that holds up everywhere** – turns positioning into an auditable strategy artifact the team edits and refreshes, not a deck that dies in a drive, with one governed narrative every output is checked against, grounded in [Narratives](../docs/narratives.md).
 - **[Mindset Intelligence](../concepts/mindset-intelligence.md)** – powers messaging from the real language of buyers across markets, so local and regional work stops running on inconsistent assumptions.
-- **[Brand Knowledge](../product/brand-knowledge.md)** – keeps brand truth, positioning, and source material in one isolated, governed place, so claims hold up under executive and finance scrutiny.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – keeps brand truth, positioning, and source material in one isolated, governed place, so claims hold up under executive and finance scrutiny.
 
-Pipeline attribution that ties spend to revenue per narrative is the evidence this segment ultimately wants, and it is [on the roadmap](../product/performance-accountability.md); today the value is a governed, auditable strategy and consistent execution. Media production is not the lead here.
+Pipeline attribution that ties spend to revenue per narrative is the evidence this segment ultimately wants, and it is on the roadmap; today the value is a governed, auditable strategy and consistent execution. Media production is not the lead here.
 
 ## How it works here
 
-A team can start with a free [brand audit](../concepts/free-brand-audit.md). Each brand, market, or business unit works in its own Brand workspace, keeping context separate. Prioritized Mindsets and one governed narrative set direction; [Creative Studio](../product/creative-studio.md) produces the assets each market needs, tested on synthetic Mindsets and checked by the Brand Guardian; and [Content Distribution](../product/content-distribution.md) runs the approved work as governed content pillars and ad campaigns with a mandatory human gate.
+A team can start with a free [brand audit](../concepts/free-brand-audit.md). Each brand, market, or business unit works in its own Brand workspace, keeping context separate. Prioritized Mindsets and one governed narrative set direction; [Creative Studio](../docs/creative-studio.md) produces the assets each market needs, tested on synthetic Mindsets and checked by the Brand Guardian; and Content Distribution runs the approved work as governed content pillars and ad campaigns with a mandatory human gate.
 
 ## What compounds
 
@@ -40,6 +40,6 @@ This page describes how Creative Engines serves the segment. It does not expose 
 ## See also
 
 - [Segment overview](../segments/mid-cap-enterprise-brand.md)
-- [Brand Strategy](../product/brand-strategy.md)
+- [Narratives](../docs/narratives.md)
 - [Strategy handoff drift](../concepts/strategy-handoff-drift.md)
 - [Solutions](./README.md)

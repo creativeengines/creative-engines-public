@@ -46,5 +46,5 @@ This page describes the public content philosophy. It does not publish internal 
 - [How marketing really works](./how-marketing-really-works.md)
 - [Being the answer AI gives](./be-the-answer-ai-gives.md)
 - [The value that compounds](./compounding-value.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Comparisons](../comparisons/README.md)

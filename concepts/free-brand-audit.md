@@ -47,6 +47,6 @@ This page describes the public entry point. It does not publish qualification lo
 - [Concepts](./README.md)
 - [Mindset Intelligence](./mindset-intelligence.md)
 - [Attention Journey](./attention-journey.md)
-- [Lead Generation](../product/lead-generation.md)
+- [Lead Generation](../docs/lead-generation.md)
 - [Test before you publish](./test-before-you-publish.md)
 - [Media](../media/README.md)

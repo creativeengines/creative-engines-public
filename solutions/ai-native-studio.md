@@ -15,16 +15,16 @@ The value here is strategy staying the visible, scarce layer above fast producti
 
 For a technical studio that already generates well, the sharp value sits in a few specific parts of the platform:
 
-- **Strategy as the visible, scarce layer above fast production** – competing creative directions get explored and contested before anything ships, an architecture a technical founder recognizes, via [Creative Studio](../product/creative-studio.md).
-- **[Brand Strategy](../product/brand-strategy.md)** – a client-facing strategy and narrative deliverable, so the studio sells thinking, not just output.
+- **Strategy as the visible, scarce layer above fast production** – competing creative directions get explored and contested before anything ships, an architecture a technical founder recognizes, via [Creative Studio](../docs/creative-studio.md).
+- **[Narratives](../docs/narratives.md)** – a client-facing strategy and narrative deliverable, so the studio sells thinking, not just output.
 - **[Mindset Intelligence](../concepts/mindset-intelligence.md)** – grounded buyer understanding rather than stereotypes, which is what shows the studio's work is strategy-informed.
-- **[Brand Knowledge](../product/brand-knowledge.md)** – closes the brand-understanding gaps that fast production tends to surface, with each client's context kept isolated.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – closes the brand-understanding gaps that fast production tends to surface, with each client's context kept isolated.
 
 Creative Engines does not duplicate the studio's own media generation; it sits above it as the governance and intelligence layer.
 
 ## How it works here
 
-A free [brand audit](../concepts/free-brand-audit.md) shows the intelligence layer in action from a URL. Each client works in its own Brand workspace; Mindsets, narrative, and approved context set direction above the studio's existing generation workflows; [Creative Studio](../product/creative-studio.md) produces and reviews work with synthetic Mindsets and the Brand Guardian; and [Content Distribution](../product/content-distribution.md) runs approved work as governed content pillars and ad campaigns with a human gate.
+A free [brand audit](../concepts/free-brand-audit.md) shows the intelligence layer in action from a URL. Each client works in its own Brand workspace; Mindsets, narrative, and approved context set direction above the studio's existing generation workflows; [Creative Studio](../docs/creative-studio.md) produces and reviews work with synthetic Mindsets and the Brand Guardian; and Content Distribution runs approved work as governed content pillars and ad campaigns with a human gate.
 
 ## What compounds
 

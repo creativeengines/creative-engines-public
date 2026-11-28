@@ -48,4 +48,4 @@ This page explains category positioning at a client level. It does not publish e
 - [Anti-slop stance](../concepts/anti-slop-stance.md)
 - [Editorial governance](../concepts/editorial-governance.md)
 - [Brand voice](../concepts/brand-voice.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)

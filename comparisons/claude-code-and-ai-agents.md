@@ -128,4 +128,4 @@ This page explains the public positioning and client-facing logic. It does not p
 - [Anti-slop stance](../concepts/anti-slop-stance.md)
 - [Editorial governance](../concepts/editorial-governance.md)
 - [Mindset Intelligence](../concepts/mindset-intelligence.md)
-- [Strategy-grounded content production](../product/creative-studio.md)
+- [Strategy-grounded content production](../docs/creative-studio.md)

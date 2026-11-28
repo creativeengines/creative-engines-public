@@ -63,5 +63,5 @@ These pages explain category positioning at a client level, not competitor analy
 - [Strategy-to-Content Pipeline](../concepts/strategy-to-content-pipeline.md)
 - [Multi-Agent Creative Department](../concepts/multi-agent-creative-department.md)
 - [Attention Journey](../concepts/attention-journey.md)
-- [Product](../product/README.md)
+- [Documentation](../docs/README.md)
 - [Solutions](../solutions/README.md)
