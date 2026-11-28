@@ -36,7 +36,7 @@ A trial: sign up on the site, start on your own brand, and reach the first resul
 
 - Root overview: ./README.md
 - Documentation home (how the product is laid out, the order a new user meets it): ./docs/README.md
-- Documentation pages: ./docs/getting-started.md · ./docs/brand-dna.md · ./docs/brand-knowledge.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/brand-voices.md · ./docs/gtm-strategy.md · ./docs/creative-studio.md · ./docs/buyability-preflight.md · ./docs/lead-generation.md · ./docs/coming-soon.md
+- Documentation pages: ./docs/getting-started.md · ./docs/brand-dna.md · ./docs/brand-knowledge.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/brand-voices.md · ./docs/gtm-strategy.md · ./docs/creative-studio.md · ./docs/buyability-preflight.md · ./docs/prospect-brands.md · ./docs/coming-soon.md
 - Target segments: ./segments/README.md
   - Agencies and independent operators: ./segments/volume-digital-agency.md · ./segments/boutique-creative-agency.md · ./segments/solo-service-practice.md · ./segments/ai-native-studio.md
   - In-house marketing teams: ./segments/in-house-marketing-unit.md · ./segments/mid-cap-enterprise-brand.md · ./segments/tech-enabled-mid-cap-service.md

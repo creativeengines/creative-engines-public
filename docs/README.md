@@ -59,7 +59,8 @@ records; a chat makes and changes them.
    saved, and the library that keeps it.
 9. [Buyability Preflight](./buyability-preflight.md) – a simulated reader from one of the brand's segments reads a
    message before it ships; the Generic Patterns Check finds worn wording.
-10. [Lead Generation](./lead-generation.md) – the widget that collects leads on your own site.
+10. [Prospect Brands](./prospect-brands.md) – a form on your own website that opens a prospective client's brand
+    as a workspace and sends the prospect a preview of their brand.
 11. [Coming soon](./coming-soon.md) – what is announced in the product and not yet available.
 
 ## The pages
@@ -75,7 +76,7 @@ records; a chat makes and changes them.
 | [gtm-strategy.md](./gtm-strategy.md) | The GTM Strategies page, a strategy's Overview, Media Mix and Timeline |
 | [creative-studio.md](./creative-studio.md) | The brief in the chat, what the agent reads before it writes, the content library and its cards, carousels, branded graphics, short video clips, checks on a finished text |
 | [buyability-preflight.md](./buyability-preflight.md) | Starting a Preflight, the statement-by-statement flags, the whole-text verdicts, the Generic Patterns Check, the Preflights list |
-| [lead-generation.md](./lead-generation.md) | The lead widget and the form snippet, the leads list, the report each lead arrives with |
+| [prospect-brands.md](./prospect-brands.md) | The website form and the form snippet, the list of submissions, the preview each prospect receives |
 | [coming-soon.md](./coming-soon.md) | Channel setup, content metrics and the dashboard |
 
 ## How the parts connect

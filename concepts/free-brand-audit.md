@@ -4,7 +4,7 @@ description: "The free brand audit is Creative Engines' public entry point: a br
 status: Current
 last_updated: 2026-08-15
 audience: [buyers, agencies, partners, ai-assistants]
-tags: [concepts, free-brand-audit, entry-point, lead-generation, creative-engines]
+tags: [concepts, free-brand-audit, entry-point, prospect-brands, creative-engines]
 ---
 
 # Free Brand Audit
@@ -47,6 +47,6 @@ This page describes the public entry point. It does not publish qualification lo
 - [Concepts](./README.md)
 - [Mindset Intelligence](./mindset-intelligence.md)
 - [Attention Journey](./attention-journey.md)
-- [Lead Generation](../docs/lead-generation.md)
+- [Prospect Brands](../docs/prospect-brands.md)
 - [Test before you publish](./test-before-you-publish.md)
 - [Media](../media/README.md)

@@ -190,5 +190,5 @@ logic or configuration steps that a user does not see.
 - [Brand DNA and offerings](./brand-dna.md)
 - [Brand Knowledge](./brand-knowledge.md)
 - [Segments and buyers](./segments-and-buyers.md)
-- [Lead Generation](./lead-generation.md)
+- [Prospect Brands](./prospect-brands.md)
 - [Strategy-to-Content Pipeline](../concepts/strategy-to-content-pipeline.md)
