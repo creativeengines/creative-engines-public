@@ -1,46 +1,53 @@
 ---
-title: "Solution: Creative Engines for fractional CMOs and solo marketing practices"
-description: "Explains how Creative Engines fits fractional CMOs and solo marketing practices, using per-client Brand workspaces, Mindset Intelligence, and Brand Strategy to deliver senior-looking, on-brand work across multiple clients without the operator becoming a bottleneck."
+title: "Solution: Creative Engines for fractional CMOs and freelancers"
+description: "How Creative Engines fits a fractional CMO or freelancer: several client brands in one account, each on its own strategy, with buyer evidence to answer the client and a second reader before the client sees the draft."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
-tags: [solutions, solo-service-practice, product-fit, creative-engines]
+tags: [solutions, solo-service-practice, fractional-cmos-and-freelancers, product-fit, creative-engines]
 ---
 
-# The Creative Engines solution for fractional CMOs and solo marketing practices
+# The Creative Engines solution for fractional CMOs and freelancers
 
-The value here is continuity that carries – each client's voice and prior approved decisions carry into new delivery, so senior-looking, on-brand work holds across several clients without the operator becoming the bottleneck for every brief. For the full buyer picture, see the [segment page](../segments/solo-service-practice.md).
+The value here is running several client brands, each on its own strategy, without being the strategist, the writer, the checker and the bottleneck at once. For the full buyer picture, see the [segment page](../segments/solo-service-practice.md). This team belongs to the
+audience **fractional CMOs and freelancers**.
 
-## What matters most for this segment
+## What matters most for this team
 
-For a solo operator serving several clients, the sharp value sits in a few specific parts of the platform:
+- **[Segments and buyers](../docs/segments-and-buyers.md)** – who buys the client's brand, in the buyers' own words,
+  with a source behind every claim, so the question "why this audience and this message" is answered with evidence.
+- **[Narratives](../docs/narratives.md) and [Brand Voices](../docs/brand-voices.md)** – each brand's narrative, voice
+  and rules set once, with no re-pasting into a chat for every task.
+- **[Creative Studio](../docs/creative-studio.md)** – the post, the carousel, the banner and the short video from one
+  brief.
+- **[Buyability Preflight](../docs/buyability-preflight.md)** – a second reader goes through the draft before the
+  client sees it.
 
-- **Continuity that carries across clients** – each client's voice and prior approved decisions carry into new delivery, so one person's judgment serves many clients instead of being re-derived each time. Grounded in [Narratives](../docs/narratives.md), an editable per-client strategy the operator shapes.
-- **[Mindset Intelligence](../concepts/mindset-intelligence.md)** – the operator owns the buyer insight and can show it, rather than delegating research to an agency.
-- **Content Distribution** – plan and schedule across several client brands from one calendar, with the operator as the final approval gate.
-- **Per-client isolation** – each client, and the operator's own practice, works in its own Brand workspace, so each voice stays its own.
-
-Attribution that shows which strategy drove revenue – the evidence that justifies a retainer – is on the roadmap; today the lead value is a scalable method and senior-sounding output.
+Attribution that shows which strategy drove revenue – the evidence that justifies a retainer – is on the roadmap; today the lead value is a method that scales across clients.
 
 ## How it works here
 
-Each client, and the operator's own brand, works in its own Brand workspace. A free [brand audit](../concepts/free-brand-audit.md) can turn a prospect's URL into buyer Mindsets and sample content to win the engagement. Client Mindsets and an approved narrative set direction; [Creative Studio](../docs/creative-studio.md) produces briefs, drafts, and client-facing material checked for voice; and Content Distribution runs approved work as governed content pillars and ad campaigns.
+One account holds a sealed workspace for each client. A client who already has a strategy brings it in as documents, and every draft is written from them; the operator sets that strategy beside what buyers say in each segment's evidence. The Brand DNA overview, the buyer profiles and the plan each export as a document the client can read without the operator.
 
 ## What compounds
 
-Each client's context and the operator's own method accumulate as reusable, governed intelligence, so the practice holds more clients without the work turning into shallow templates – and the operator's authority content stops losing to client work every week.
+Each client's context and the operator's own method accumulate in the client's workspace, so the practice holds more clients without the work turning into templates.
 
-## See it on a brand
+## Try it on a brand
 
-The free [brand audit](../concepts/free-brand-audit.md) turns a prospect's URL into buyer Mindsets and a sample of strategy-grounded content – a fast, senior-looking artifact to win an engagement.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
+own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
+walks through it.
 
 ## Public boundary
 
-This page describes how Creative Engines serves the segment. It does not expose internal prioritization, financial assumptions, named accounts, research mechanics, or protected methodology.
+This page describes how Creative Engines serves this team at a client level. It does not expose internal
+prioritization, financial assumptions, named accounts, research mechanics, or protected methodology.
 
 ## See also
 
 - [Segment overview](../segments/solo-service-practice.md)
-- [Narratives](../docs/narratives.md)
-- [The value that compounds](../concepts/compounding-value.md)
+- [Fractional CMOs and freelancers](../segments/README.md#fractional-cmos-and-freelancers)
+- [Brand voice](../concepts/brand-voice.md)
 - [Solutions](./README.md)

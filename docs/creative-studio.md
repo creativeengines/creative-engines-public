@@ -2,9 +2,9 @@
 title: "Creative Studio – content made in the chat"
 description: "How to brief and write content in the Creative Engines chat: the New dialog, what the agent reads before it writes, the content library and its cards, carousels and banners in the brand's style, short video clips, and the checks you can run on a finished text."
 status: Current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 audience: [users, buyers, partners, ai-assistants]
-tags: [docs, creative-studio, chat, brief, content-library, carousel, branded-graphics, banner, short-video, generic-patterns-check, buyability-preflight]
+tags: [docs, creative-studio, chat, brief, content-library, carousel, branded-graphics, banner, short-video, worn-patterns, buyability-preflight]
 ---
 
 # Creative Studio – content made in the chat
@@ -108,7 +108,7 @@ narration, and each one takes a few minutes. The script is kept with the piece a
 
 Two checks read a finished text when you ask for them in the chat:
 
-- the [Generic Patterns Check](./buyability-preflight.md#the-generic-patterns-check) names the worn wording in it;
+- the agent lists the [worn patterns](./buyability-preflight.md#worn-patterns-on-their-own) in it;
 - a [Buyability Preflight](./buyability-preflight.md) lets a reader from one of the brand's segments read it and shows
   where that reader stumbles.
 

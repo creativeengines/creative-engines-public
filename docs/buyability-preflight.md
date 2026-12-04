@@ -1,10 +1,10 @@
 ---
 title: "Buyability Preflight – read a message with the buyers' eyes before it ships"
-description: "How to run a Buyability Preflight in the Creative Engines chat, read its statement-by-statement flags and its whole-text verdicts, run the Generic Patterns Check for worn wording, and find every background run on the Preflights page."
+description: "How to run a Buyability Preflight in the Creative Engines chat, read its statement-by-statement flags and its whole-text verdicts, read the worn patterns in its wording, also on their own, and find every background run on the Preflights page."
 status: Current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 audience: [users, buyers, partners, ai-assistants]
-tags: [docs, buyability-preflight, buyability, generic-patterns-check, simulated-buyers, objections, worn-phrasing, preflights, narratives, chat]
+tags: [docs, buyability-preflight, buyability, worn-patterns, simulated-buyers, objections, worn-phrasing, preflights, narratives, chat]
 ---
 
 # Buyability Preflight – read a message with the buyers' eyes before it ships
@@ -17,15 +17,15 @@ at a stage of the buyer's journey you choose. It reads the message statement by 
 tells you where it stumbled, what it kept, how it placed the brand and what it would do next. A level it shows means
 "worth a look", never how many people would react. What to change is always your decision.
 
-The Generic Patterns Check, on the same page, reads a text alone and names the worn patterns in it – the habits that
-make a reader think "written on autopilot".
+A Preflight also lists the worn patterns in a text – the habits that make a reader think "written on autopilot" – and
+the agent can read a text for them alone, without a reader.
 
 **What it helps you decide.** Which statements to rewrite before a page, an ad or a post goes out; which segment a
 sharp message is really for; and how far to clean a text of stock wording.
 
 ## Where this is in the product
 
-- You start a Preflight or a Generic Patterns Check in the **chat**, on a narrative, a page or a message.
+- You start a Preflight, or ask for the worn patterns alone, in the **chat**, on a narrative, a page or a message.
 - In a narrative's **Improve** chat, the agent's first report offers both, for a narrative that has statements.
 - Content → **Preflights** lists the brand's background runs, these checks among them.
 
@@ -67,7 +67,7 @@ never a number or a percentage. There are five flags:
 - **not about this reader's problem** – the statement is about a trouble or a goal this reader does not have.
 
 A flag comes with a short reason where one was given, in the form "Statement 4 – empty promise · high". The reading
-also lists the worn patterns of the whole text, as the Generic Patterns Check below does.
+also lists the worn patterns of the whole text, the same reading as [the worn patterns on their own](#worn-patterns-on-their-own) below.
 
 **What you get back – the whole text.** The reader then retells what it read, and the verdicts are drawn from that:
 
@@ -102,9 +102,9 @@ piece before it ships, and rewrite from the flags.
 **Next.** Change the text where the reader stumbled and run the Preflight again on the new version, or ask the agent to
 rework the text from the flags and verdicts. The Preflight itself changes nothing in the text.
 
-## The Generic Patterns Check
+## Worn patterns on their own
 
-The Generic Patterns Check finds the worn patterns a text carries – stock phrasing, stock constructions and a stock
+Asked for the worn patterns alone, the agent finds the worn patterns a text carries – stock phrasing, stock constructions and a stock
 rhythm. It reads the text alone: no segment and no simulated buyer take part, and it judges how worn a pattern reads to
 a broad audience, not to one particular buyer.
 
@@ -129,7 +129,7 @@ sentences where they carry the brewing steps.
 
 ## The Preflights list
 
-Content → **Preflights** lists the brand's background runs, newest first – the Preflights and Generic Patterns Checks
+Content → **Preflights** lists the brand's background runs, newest first – the Preflights and the worn-patterns readings
 among them, next to the other runs of the brand, such as segment generation and narrative writing. The columns are
 **Pipeline**, **Status**, **Started via**, **Error**, **Started**, **Took**, and **Session**, with a button that opens
 the chat a run started from. The status reads **Draft** (queued), **In progress**, **Published** (completed) or
@@ -137,7 +137,7 @@ the chat a run started from. The status reads **Draft** (queued), **In progress*
 
 ## Questions users ask
 
-- *Is this a focus group?* It works like a small focus group made of your own segments, with one difference: each
+- *Is this a focus group?* No. Each segment's reader is a model built from what buyers say in public, and each
   reader reads alone. There is no vote and no blended score, so you see which reader stumbles, and where.
 - *Does a good reading mean the copy will convert?* No. The reading flags places worth a second look; it does not
   predict results. Use it to enter a live test with a better hypothesis, not to skip the test.
@@ -150,7 +150,7 @@ the chat a run started from. The status reads **Draft** (queued), **In progress*
   reader who is deciding whether to take one up.
 - *What does the Preflight not tell me?* Whether a real reader would understand the text the way the simulated one
   does, or what the market will do. It finds what could stand in a reader's way.
-- *Is the Generic Patterns Check a detector of AI-written text?* No. It never says who or what wrote a text. It names
+- *Is the worn-patterns reading a detector of AI-written text?* No. It never says who or what wrote a text. It names
   worn patterns, and a person can write in them as easily as a machine.
 - *Have you measured the simulated readers against real buyers?* No accuracy figure is published. A Preflight is a
   modeled judgment, not observed behavior, and a way to compare versions of a message, not a forecast of what the

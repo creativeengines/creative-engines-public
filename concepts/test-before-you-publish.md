@@ -1,63 +1,76 @@
 ---
 title: "Test before you publish"
-description: "Explains how Creative Engines puts a message in front of synthetic Mindsets before it ships, what a Buyability Index is and is not, and why catching a flat or misread message in rehearsal beats catching it in the market."
+description: "Explains how Creative Engines has a simulated buyer from one of the brand's segments read a message before it ships, what the reading shows, what a Buyability Index is and is not, and why catching a weak line in rehearsal beats catching it with the ad budget."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
-tags: [concepts, audience-testing, synthetic-mindsets, buyability, buyability-preflight, creative-engines]
+tags: [concepts, test-before-you-publish, simulated-buyer, buyability, buyability-preflight, buyability-index, creative-engines]
 ---
 
 # Test before you publish
 
-This is the **Test** step of Creative Engines' three-step plan, and the conviction under it is simple: a message should be put in front of the people it is for before it ships, not after it underperforms.
+**In Creative Engines, a simulated buyer from one of the brand's own segments reads a message before it ships and
+before money is committed to it, and flags what could stand in the buyer's way – statement by statement, while the
+text is still cheap to change.** This is the Test step of Research. Write. Test. Publish., and the check is called a
+[Buyability Preflight](../docs/buyability-preflight.md).
 
-## The cost of shipping blind
+## The cost of testing with the ad budget
 
-Most content goes out untested. A piece that misses burns the spend quietly; a piece that misreads the room can turn into a public misstep. Either way the team finds out only after the audience already has, when the fix is expensive and the impression is made.
+Most teams test a message by launching it: a few angles, a few audiences, a real budget, and two weeks of waiting. An
+ad network is an expensive proofreader. It charges for every reader, and it never says which line was wrong, so the
+next round swaps the image or the audience and the words stay. The fix is usually in the words, not the budget.
 
-Testing has always been the answer, and it has always been the step that gets cut. Real audience research is slow, expensive, and arrives after the decision has been made, so in practice a launch rides on whoever argued best in the room.
+## What a simulated buyer is
 
-## What a synthetic Mindset is
+The reader is one of the brand's [segments](./segments-and-buyers.md): a situation in which someone buys, built from
+what buyers in that situation say in public, with the quotes behind it open to the team. You also say how much this
+reader already knows: it has heard the brand's name and knows the problem; it knows the solutions on the market; or it
+has seen the site and is deciding. One run is one segment at one stage.
 
-A **synthetic Mindset** is a buyer model built from real public buyer evidence: what people in that position say they are trying to do, what they believe, what they fear, and what would have to be true before they act.
+The word *simulated* is doing deliberate work. The reader is a model, never a real customer, survey respondent or
+interviewee, and nothing it produces is a market result. Each segment's reader reads alone: there is no panel, no vote
+and no blended score, so a team sees which reader stumbles, and where.
 
-The word *synthetic* is doing deliberate work. These are models, never real customers, survey respondents, or interviewees, and nothing they produce is a market result. Naming that plainly is what makes the step honest, and it is why the human approval gate is never removed: a person decides what survived.
+## What the reading shows
 
-The Mindsets that react to the work are the same ones that shaped it upstream, which is why the reaction is specific to the intended audience rather than a generic readability check.
+- **The message, statement by statement.** Each statement can carry a flag, at the level high or possible: unclear,
+  repeat, empty promise, number without source, not about this reader's problem. A flag comes with a short reason.
+- **What the reader took away.** The reader retells the message: which statements it kept, changed or lost, what kind
+  of company it took the brand for, what it did not catch, what it would do next, and whether it felt the message was
+  meant for it.
+- **Worn patterns in the wording.** The stock phrasing, constructions and rhythm that make a reader think "written on
+  autopilot", each with one quoted place.
 
-## What the test asks
-
-Before a piece is approved, it can be put in front of those Mindsets and asked what a real panel would be asked:
-
-- What did you understand this to be saying?
-- What did you feel reading it?
-- What was unclear, or made you stop?
-- What would you need to see before you believed it?
-- Have you heard this before from someone else?
-
-That last question matters more than it looks. Sameness is not a style problem – it is the reason a category stops being able to charge a premium – and it is easiest to catch in the reaction of someone who has already read nine versions of it.
+**An example.** A coffee roaster runs its launch message past the segment "bought an espresso machine and cannot get a
+decent shot". Statement 2 comes back as "empty promise · high": better coffee is promised with nothing behind it. The
+reader lost statement 5, and it took the roaster for a supplier to cafés.
 
 ## The Buyability Index
 
-The check is a **Buyability Preflight**, and what it returns is a **Buyability Index**: how convincing the message was, broken down by Mindset.
-
-The reading is comparative. It exists to help a team choose between candidate messages – this angle held up, that one did not – and to show where a claim needs proof it does not yet have. It is never a prediction of response, conversion, click-through, or revenue, and it should never be quoted as one. A model can tell you a message landed flat with the buyer-type it was written for. It cannot tell you what the market will do.
+What a Preflight returns is a **Buyability Index**: a reading you can compare between two versions of one message,
+broken down by segment, before either one runs. It reads a message, not a brand, and it is a modeled judgment, not a
+forecast. It is never a prediction of response, conversion, click-through or revenue, and it should never be quoted
+as one. See [Buyability](./buyability.md).
 
 ## Why it matters
 
-Catching a weak or risky piece before launch is the difference between a quiet edit and a public one. It turns publishing from a gamble into a rehearsed decision, and it moves the argument from taste to evidence: instead of the most senior opinion in the room deciding which message ships, the message that survived contact with the buyer does.
+A reading is the rehearsal before the live test: test small before you go big. It finds the lines worth a second look
+while they are cheap to fix, so the version a team takes into a live test is the strongest one it has. It also moves
+the argument in the room from taste to reasons – a team walks into the budget review with a reading, not an opinion.
 
-It also changes what approval means. A person still signs off on everything that represents the brand – but they sign off on work that has already been challenged, rather than on a first guess.
+It changes what approval means, too. A person still signs off on everything that represents the brand, but on work
+that has already been read by the buyer it was written for.
 
 ## Public boundary
 
-This page explains a product philosophy and what a reader gets. It does not describe how synthetic Mindsets are constructed, what evidence sources they draw on, how a panel is assembled or run, or how a Buyability Index is produced, scaled, or weighted.
+This page explains what a reader gets from a Preflight. It does not describe how a simulated buyer is built, which
+sources it draws on, or how a reading or a Buyability Index is produced or weighted.
 
 ## See also
 
-- [Multi-Agent Creative Department](./multi-agent-creative-department.md)
-- [Mindset Intelligence](./mindset-intelligence.md)
+- [Buyability Preflight – how to run it](../docs/buyability-preflight.md)
+- [Buyability](./buyability.md)
+- [Segments and the buyers inside them](./segments-and-buyers.md)
 - [Reason to Buy](./reason-to-buy.md)
 - [Anti-slop stance](./anti-slop-stance.md)
-- [Free Brand Audit](./free-brand-audit.md)
 - [Concepts](./README.md)

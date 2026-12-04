@@ -1,45 +1,51 @@
 ---
 title: "Solution: Creative Engines for tech-enabled service companies at scale"
-description: "Explains why Creative Engines fits tech-enabled mid-cap service companies best, using mindset intelligence and brand knowledge to turn operational expertise into credible, grounded market positioning."
+description: "How Creative Engines fits a tech-enabled service company: operational expertise turned into grounded market language, buyer evidence for one shared read of the buyer, and drafts that start from approved facts."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
-tags: [solutions, tech-enabled-mid-cap-service, product-fit, creative-engines]
+tags: [solutions, tech-enabled-mid-cap-service, in-house-teams, product-fit, creative-engines]
 ---
 
 # The Creative Engines solution for tech-enabled service companies at scale
 
-The value here is grounded, credible positioning – a reason to buy that holds up in a technical, credibility-driven category, turning deep operational expertise into market language that shows how the service is genuinely different from a simpler provider. For the full buyer picture, see the [segment page](../segments/tech-enabled-mid-cap-service.md).
+The value here is grounded, credible positioning – deep operational expertise turned into market language that shows how the service differs from a simpler provider. For the full buyer picture, see the [segment page](../segments/tech-enabled-mid-cap-service.md). This team belongs to the
+audience **in-house marketing teams**.
 
-## What matters most for this segment
+## What matters most for this team
 
-For an operator-led service company, the sharp value sits in a few specific parts of the platform:
+- **[Segments and buyers](../docs/segments-and-buyers.md)** – one grounded read of the buyer for sales, customer
+  success and marketing, from what buyers say in public.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – expertise held across engineering, operations and customer
+  success uploaded as documents, so public content reflects the real depth of the service.
+- **[Narratives](../docs/narratives.md)** – authority through search and trust: each narrative shows how many
+  searches a month its phrases get.
 
-- **A read on the buyer that holds up under scrutiny** – gives sales, customer success, and marketing one grounded read of the buyer, so the market understands what separates this company from a generic service provider, grounded in [Mindset Intelligence](../concepts/mindset-intelligence.md).
-- **[Brand Knowledge](../docs/brand-knowledge.md)** – turns internal operational expertise into reusable, grounded context, kept in its own isolated workspace, so public content finally reflects the real depth of the service.
-- **[Narratives](../docs/narratives.md)** and **Content Distribution** – build authority through trust signals and search: grounded long-form, thought leadership, and an SEO semantic core, which is how service buyers form trust.
-
-Evidence that specific narratives drive margin-accretive acquisition is on the roadmap; today the value is credibility and grounded positioning. Media production is not the lead here.
+Evidence that specific narratives drive revenue is on the roadmap; today the value is credibility and grounded positioning.
 
 ## How it works here
 
-A team can start with a free [brand audit](../concepts/free-brand-audit.md). Inside a Brand workspace, expertise held across engineering, operations, and customer success is organized into approved knowledge; Mindsets set direction; [Creative Studio](../docs/creative-studio.md) produces market-facing assets tested on synthetic Mindsets and checked by the Brand Guardian; and Content Distribution runs the approved work as governed content pillars and ad campaigns with a human gate.
+Inside a Brand workspace, the team uploads what it knows as documents; segments and a narrative for each set the direction; the agent writes market-facing pieces from the brand's records and says which ones it used; a simulated buyer reads a draft on request; and a person approves every piece.
 
 ## What compounds
 
-Operational knowledge stops living only in meetings and private documents and becomes a reusable market-language asset, and positioning holds across the handoffs between engineering, operations, growth, and marketing.
+Operational knowledge stops living only in meetings and private documents and becomes reusable market language, and positioning holds across the handoffs between engineering, operations, growth and marketing.
 
-## See it on a brand
+## Try it on a brand
 
-The free [brand audit](../concepts/free-brand-audit.md) turns a company URL into buyer Mindsets and a sample of strategy-grounded content – the fastest way to see the fit.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
+own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
+walks through it.
 
 ## Public boundary
 
-This page describes how Creative Engines serves the segment. It does not expose internal prioritization, financial assumptions, named accounts, research mechanics, or protected methodology.
+This page describes how Creative Engines serves this team at a client level. It does not expose internal
+prioritization, financial assumptions, named accounts, research mechanics, or protected methodology.
 
 ## See also
 
 - [Segment overview](../segments/tech-enabled-mid-cap-service.md)
-- [Brand Knowledge](../docs/brand-knowledge.md)
-- [Mindset Intelligence](../concepts/mindset-intelligence.md)
+- [In-house marketing teams](../segments/README.md#in-house-marketing-teams)
+- [Strategy-grounded content](../concepts/strategy-grounded-content.md)
 - [Solutions](./README.md)

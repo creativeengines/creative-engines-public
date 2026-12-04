@@ -1,90 +1,86 @@
 ---
 title: "Solutions"
-description: "How Creative Engines fits each kind of operator – agencies running several client brands, in-house marketing teams, and founder-led brands – by reordering the same core strengths around each one's situation."
+description: "How Creative Engines fits each kind of marketing team – agencies that run many client brands, in-house marketing teams, and fractional CMOs and freelancers – by putting the same platform's strongest parts first for each one."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
-tags: [solutions, segment-solutions, product-fit, creative-engines]
+tags: [solutions, segment-solutions, product-fit, agencies, in-house-teams, fractional-cmos-and-freelancers, creative-engines]
 ---
 
 # Solutions
 
-This folder explains how Creative Engines serves specific public target segments.
+**Every kind of marketing team can use every part of Creative Engines; what differs is which few parts carry the
+value.** This folder maps each kind of team to those parts. The pages lead with what matters most for that team
+rather than listing every module, and everything ladders into one outcome – a [Reason to Buy](../concepts/reason-to-buy.md):
+the reason a brand's buyers choose it, found in their own words, read by a simulated buyer before spend, and carried
+across everything the brand ships.
 
-The structure is segment-first. Each page maps one segment to what it gains from Creative Engines, the modules and capabilities that matter most to it, and how the product serves it today. The pages are deliberately polarized: they lead with the few parts of the platform that carry the value for that segment, rather than listing every module. Everything ladders into one outcome – a [Reason to Buy](../concepts/reason-to-buy.md): the reason a brand's buyers choose it, found in their own words, pressure-tested before spend, and carried across everything the brand ships.
+Each solution page has a companion [segment page](../segments/README.md) that describes the buyer in full.
 
-Creative Engines is most relevant when a team needs more than faster writing. It is relevant when content depends on strategy, buyer understanding, brand context, editorial governance, and repeated execution. Each solution page has a companion [segment page](../segments/README.md) that describes the buyer in full. The grouping is by the kind of operator you are, so you can find yourself quickly.
+## Agencies
 
-## Agencies and independent operators
+*Every client's buyers, messaging and content in its own workspace.*
 
-- [Volume digital agencies](./volume-digital-agency.md) – **the reader Creative Engines is built around first.** Includes agencies whose clients sit in regulated verticals.
+- [Volume digital agencies](./volume-digital-agency.md) – includes agencies whose clients sit in regulated verticals.
 - [Boutique creative and strategy agencies](./boutique-creative-agency.md)
-- [Fractional CMOs and solo marketing practices](./solo-service-practice.md)
 - [AI-native creative studios](./ai-native-studio.md)
 
 ## In-house marketing teams
 
-- [In-house marketing teams with real authority](./in-house-marketing-unit.md)
+*One brand, many writers, one message.*
+
+- [In-house marketing teams](./in-house-marketing-unit.md)
 - [Established mid-sized and enterprise brands](./mid-cap-enterprise-brand.md)
 - [Tech-enabled service companies at scale](./tech-enabled-mid-cap-service.md)
 
-## Founder-led businesses
+## Fractional CMOs and freelancers
 
-- [Founder-led premium and DTC brands](./mid-market-dtc.md)
-- [Established small businesses](./established-small-business.md)
-- [Post-earliest-stage startups](./startup.md)
+*Run several client brands, each on its own strategy.*
 
-## What the fit is not, for any segment
+- [Fractional CMOs and freelancers](./solo-service-practice.md)
 
-Three boundaries hold across every page in this folder, so they are stated once here rather than repeated on each page:
+## How Creative Engines shows up for every team
+
+- **The way in is sign-up and a 7-day trial** – every function open, your own brand and one more, no card. Enter a
+  brand's website, approve the drafted Brand DNA, and generate the brand's segments with their evidence and a
+  narrative for each. See [Getting started](../docs/getting-started.md).
+- **Buyer understanding comes with its evidence.** Each [segment](../concepts/segments-and-buyers.md) is a buying
+  situation with what buyers in it said in public – the source, the country and the date of every statement.
+- **Each brand has a sealed workspace.** An agency or a freelancer switches between client brands in one account;
+  nothing loaded, generated or written for one brand is shown in another.
+- **A person approves every step.** The platform proposes segments, narratives and drafts, and a person approves them;
+  nothing ships before that.
+
+## The through-line
+
+The same few differentiators recur, in a different order per team:
+
+- **A sealed workspace per client brand** leads for agencies and for fractional CMOs and freelancers.
+- **Buyer evidence with its sources** leads the pitch for agencies and the client conversation for fractional CMOs.
+- **Voice and rules set once, read at every draft** leads for in-house teams and branding agencies.
+- **A [Buyability Preflight](../docs/buyability-preflight.md) before spend** leads for in-house teams and colors every
+  agency review.
+- **One brief, every format** leads for freelancers and volume agencies.
+
+A solution page that lists every module shows no difference; the ordering above is what makes each team's story
+distinct.
+
+## What the fit is not, for any team
 
 - Not a replacement for a team's strategy, creative judgment, or professional review.
 - Not a claim that more content is automatically better.
 - Not a generic AI-writing layer detached from brand context and buyer understanding.
 
-## How to read these pages
-
-Each solution page follows the same shape: what matters most for the segment (the specific modules and capabilities that carry the value, and what is not the lead), how the solution works there, and what compounds the longer it runs.
-
-The pages do not expose internal priority markers, protected methods, implementation details, private research mechanics, private sale details, or financial estimates.
-
-## How Creative Engines shows up for a segment
-
-Across every segment, the product fit follows a consistent shape:
-
-- **A free brand audit is the entry point.** A prospect drops in a company URL and receives an auto-generated brand-intelligence deck – the brand's buyer Mindsets, contrasting buyer portraits, and a sample narrative with sample content – before any sales conversation. See [Free Brand Audit](../concepts/free-brand-audit.md).
-- **Depth comes from the Mindsets.** Each segment's content is built on deep rational-emotional buyer [Mindsets](../concepts/mindset-intelligence.md) – jobs, forces, emotions, sensitivities – not persona labels.
-- **Agencies operate it; the brand owns its truth.** For agency and studio segments, the lead-facing deck can carry the agency's own logo and colors, and each client works in its own governed brand workspace – so the agency operates the platform while each client's brand truth stays its own.
-- **Brand-safety-sensitive buyers get control.** A mandatory human approval gate before publication, plus per-stage automatic, hybrid, or manual execution modes, fit brand-safety-sensitive segments.
-- **The market is bifurcating, and the fit follows it.** Enterprises still buy full-service agencies; mid-market brings work in-house; smaller teams self-serve with AI; and agencies shift from doing the work to strategy, curation, and AI operations. Creative Engines is built to support each side of that split.
-
-## Shared operating question
-
-Creative Engines helps teams answer:
-
-> What market are we targeting, what do buyers believe, what should we say, how do we package it, and how do we prove it safely with AI?
-
-## The through-line
-
-Read down the solution pages and the same few differentiators recur – but in a different order per segment, and that ordering is the whole point. Each segment buys the same platform for a different first reason:
-
-- **Encode the method / auditable strategy** leads for agencies, fractional operators and enterprise brands.
-- **Voice fidelity from verbatim audience language** leads for founder-led, DTC, and boutique-agency work.
-- **Separation, IP protection, and traceability** lead for enterprise buyers, in-house teams, boutiques, and agencies working in regulated verticals.
-- **Narrative divergence and [pre-flight audience testing](../concepts/test-before-you-publish.md)** lead for startups, and color founder-led brands.
-- **Multi-client governance** leads for agencies, fractional practices and studios.
-- **SEO and authority long-form** leads for in-house teams, tech-enabled service and premium small-business brands.
-- **Owner sign-off and one governed place** lead for established small businesses.
-
-A solution page that lists every module shows no difference; the ordering above is what makes each segment's story distinct.
-
 ## When another route fits better
 
-There are three sensible ways to run marketing work with AI, and this is one of them. The other two – running it by hand in an AI chat, and building your own system in an agent environment – are described on [When another route fits better](../comparisons/when-another-route-fits-better.md).
+There are three sensible ways to run marketing work with AI, and this is one of them. The other two – running it by
+hand in an AI chat, and building your own system in an agent environment – are described on
+[When another route fits better](../comparisons/when-another-route-fits-better.md).
 
 ## Public boundary
 
-These pages describe segment fit at a client level. They do not publish internal priority markers, scoring, private research mechanics, or financial estimates.
+These pages describe team fit at a client level. They do not publish internal priority markers, scoring, private
+research mechanics, or financial estimates.
 
 ## See also
 
@@ -94,4 +90,3 @@ These pages describe segment fit at a client level. They do not publish internal
 - [Documentation](../docs/README.md)
 - [Concepts](../concepts/README.md)
 - [Comparisons](../comparisons/README.md)
-- [Strategy handoff drift](../concepts/strategy-handoff-drift.md)

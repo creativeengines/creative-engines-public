@@ -37,7 +37,7 @@ This page explains a product philosophy. It does not describe how AI visibility 
 - [Reason to Buy](./reason-to-buy.md)
 - [Strategy-grounded content](./strategy-grounded-content.md)
 - [Attention Journey](./attention-journey.md)
-- [Mindset Intelligence](./mindset-intelligence.md)
+- [Segments and the buyers inside them](./segments-and-buyers.md)
 - [Anti-slop stance](./anti-slop-stance.md)
 - [How marketing really works](./how-marketing-really-works.md)
 - [Concepts](./README.md)

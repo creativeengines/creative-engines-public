@@ -2,7 +2,7 @@
 title: "Creative Engines for established mid-sized and enterprise brands"
 description: "Defines the mid-cap and enterprise brand segment – multi-market companies with real marketing operations but no bespoke brand-intelligence system – and explains why Creative Engines fits their buyer intelligence and governance needs."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
 tags: [segments, mid-cap-enterprise-brand, buyer-intelligence, creative-engines]
 ---
@@ -62,19 +62,22 @@ The decision often begins in marketing but becomes cross-functional when content
 
 ## Why does Creative Engines fit?
 
-- Gives every piece a reason to buy that holds up across markets, grounded in a specific buyer [Mindset](../concepts/mindset-intelligence.md) and a clear strategic purpose rather than generic category language.
+- Gives every piece a reason to buy that holds up across markets, grounded in a specific [segment](../concepts/segments-and-buyers.md), with what its buyers said, and a clear strategic purpose rather than generic category language.
 - Preserves brand knowledge, buyer understanding, and editorial decisions across teams that otherwise depend on scattered documents, agency memory, and senior review.
 - Grounds drafts in the company's own approved brand knowledge and customer evidence, with a traceable link back to the source, so claims hold up under executive and finance scrutiny.
 - Holds positioning and brand voice consistent from brief to draft to review, so the message survives every handoff and stays coherent across locations and business units.
-- Works as one governed surface above the existing stack and systems of record rather than another disconnected point tool, with a human review gate that protects senior judgment.
+- Works as one governed surface above the existing stack and systems of record rather than another disconnected point tool, with a person's approval on every piece, which protects senior judgment.
 
 ## Strategic interpretation
 
 The fit is strongest where the team needs to turn strategy, buyer beliefs, brand context, and expert judgment into a reason to buy that holds up and stays consistent across markets and business units. Creative Engines supports that by grounding the reason to buy in evidence and keeping it consistent across production and every function, rather than acting as a content factory – which suits a brand that needs enterprise-grade thinking without enterprise-grade internal infrastructure. See the [anti-slop stance](../concepts/anti-slop-stance.md), [editorial governance](../concepts/editorial-governance.md), and [strategy-grounded content](../concepts/strategy-grounded-content.md).
 
-## See it on a brand
+## Try it on a brand
 
-The free [brand audit](../concepts/free-brand-audit.md) turns a company URL into a set of buyer Mindsets and a sample of strategy-grounded content – the fastest way to see the fit.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
+own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
+walks through it.
 
 ## Public boundary
 
@@ -83,6 +86,6 @@ This page describes the public buyer segment and how Creative Engines helps it. 
 ## See also
 
 - [Segments](./README.md)
-- [Mindset Intelligence](../concepts/mindset-intelligence.md)
+- [Segments and buyers](../concepts/segments-and-buyers.md)
 - [Strategy-grounded content](../concepts/strategy-grounded-content.md)
 - [Segment-specific solution](../solutions/mid-cap-enterprise-brand.md)

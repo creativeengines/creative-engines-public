@@ -51,7 +51,7 @@ The website frames the enemy plainly: generic AI output that sounds like everyon
 
 Creative Engines treats AI slop as more than weak prose. Generic content often comes from generic creative moves: familiar hooks, predictable structures, overused metaphors, vague claims, and safe category language.
 
-The product uses a catalog of 268 creative tactics, organized into 12 categories, along with review habits to push work toward more specific, brand-owned ideas. Publicly describable influences include bisociation, distinctive assets, creative effectiveness research, and structured creative problem solving.
+The product uses a catalog of 250 creative tactics, organized into nine categories, along with review habits to push work toward more specific, brand-owned ideas. Publicly describable influences include bisociation, distinctive assets, creative effectiveness research, and structured creative problem solving.
 
 The point is not to force every asset to be unusual. The point is to prevent AI-assisted work from defaulting to the easiest pattern.
 
@@ -73,7 +73,7 @@ This page explains the anti-slop stance as a product philosophy. It does not pub
 ## See also
 
 - [Concepts](./README.md)
-- [Multi-Agent Creative Department](./multi-agent-creative-department.md)
+- [One assembled methodology](./assembled-methodology.md)
 - [The Methodology Base](./methodology-base.md)
 - [Editorial governance](./editorial-governance.md)
 - [Strategy-grounded content](./strategy-grounded-content.md)

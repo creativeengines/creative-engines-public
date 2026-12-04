@@ -1,92 +1,91 @@
 ---
 title: "Creative Engines LLM Map"
-description: "The navigation map of Creative Engines' public knowledge base: a core summary, the Ground → Test → Publish plan, and an index of every documentation, concept, segment, solution, comparison, FAQ and glossary page for AI assistants and search engines."
+description: "The navigation map of Creative Engines' public knowledge base: a core summary, the seven modules grouped as Research, Write, Test, Publish, and an index of every documentation, concept, segment, solution, comparison, case, FAQ and glossary page for AI assistants and search engines."
 status: Current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 audience: [ai-assistants]
 tags: [llms, ai-assistants, creative-engines, public-index]
 ---
 
 # Creative Engines
 
-Creative Engines is a strategy-to-content marketing platform for marketing teams, agencies, and founders.
+Creative Engines is a strategic marketing platform for agencies and marketing teams: content and ads made to sell, with buyer research and message testing.
 
 ## Core summary
 
-Creative Engines exists against a specific failure: a brand's approved strategy lives in decks and in people's heads, and every handoff – a new team member, a freelancer, an AI chat – rebuilds it from memory, so what gets published drifts away from what was agreed. Creative Engines helps a team ground the strategy in the brand's own material and in real buyer evidence it can open, test a message on synthetic Mindsets before it is published, and publish content that holds the approved direction. A person approves what survived the test; nothing publishes without them. A performance loop feeds back how the work performed. Creative Engines improves the odds rather than guaranteeing a result, and keeps the marketer's judgment in charge. It is not a generic AI writing tool and not a content factory.
+Creative Engines carries one methodology from start to finish: find a brand's buyers in what they say in public, set the narrative for each segment, make the content and the ads in every format, and let a simulated buyer read the draft before you publish. Inside the methodology are many tested methods, and an AI agent calls the one each task needs; Creative Engines writes with several leading AI models. A person approves every step, and nothing ships before that. Each brand has its own sealed workspace, and no brand's content trains a public AI model. It is not a generic AI writing tool, not a wrapper on one chat model and not a content factory. Creative Engines improves the odds rather than guaranteeing a result.
 
-The spine of the product is the Reason to Buy: the reason a brand's buyers choose it, grounded in the buyers' own words through Mindset Intelligence, tested before the spend, and carried across everything the brand publishes. The B2B marketing industry's term for the condition that reason produces is buyability – how ready a brand is to be bought. Creative Engines extends it to the level of a single message with two of its own terms: a Buyability Preflight puts a message in front of synthetic Mindsets before spend, and a Buyability Index is the comparative result it returns.
+The spine of the product is the Reason to Buy: the reason a brand's buyers choose it, found in the buyers' own words and carried across everything the brand publishes. The B2B marketing industry's term for the condition that reason produces is buyability – how ready a brand is to be bought, a term established by LinkedIn's B2B Institute with Bain & Company. Creative Engines extends it to a single message with two terms of its own: a Buyability Preflight has a simulated buyer from one of the brand's segments read a message before it ships and before money is committed, and a Buyability Index is the reading it returns – comparable between versions of one message, broken down by segment, a modeled judgment and never a forecast of conversion.
 
-## The plan: Ground → Test → Publish
+## The chain: Research. Write. Test. Publish.
 
-The Creative Engines website states the plan in three steps. This repository is where each step opens up; the depth under the three names is what the repository adds.
+- **Research** – Market Intelligence, Segments and buyers, Brand Strategy, Brand Knowledge. Pages: ./docs/brand-dna.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/brand-voices.md · ./docs/gtm-strategy.md · ./docs/brand-knowledge.md · ./concepts/segments-and-buyers.md · ./concepts/attention-journey.md · ./concepts/methodology-base.md
+- **Write** – Creative Studio: posts, ads, carousels, banners and short video from one brief. Pages: ./docs/creative-studio.md · ./concepts/assembled-methodology.md · ./concepts/brand-voice.md · ./concepts/voice-at-ai-scale.md · ./concepts/strategy-grounded-content.md
+- **Test** – Buyability Preflight: a simulated buyer from one of the brand's segments reads the draft statement by statement, retells what it took away, and the worn patterns in the wording are listed. Pages: ./docs/buyability-preflight.md · ./concepts/test-before-you-publish.md · ./concepts/buyability.md · ./concepts/anti-slop-stance.md
+- **Publish** – Content Distribution: content pillars, a calendar and statuses; a person approves each piece and posts its package. Pages: ./docs/content-distribution.md · ./concepts/editorial-governance.md
+- **Then it loops** – what the work teaches feeds the next round; metrics on published content are coming soon. Pages: ./docs/coming-soon.md · ./concepts/compounding-value.md
 
-- **Ground** – build the strategy on the brand's own material and on real buyer evidence, with sources a reader can open. Pages: ./docs/brand-dna.md · ./docs/brand-knowledge.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/gtm-strategy.md · ./concepts/mindset-intelligence.md · ./concepts/attention-journey.md · ./concepts/methodology-base.md
-- **Test** – put a candidate message in front of synthetic Mindsets: buyer models built from that evidence, never real respondents. The check is a Buyability Preflight and it returns a Buyability Index – how convincing the message was, broken down by Mindset. The Index is comparative and is never a prediction of response, conversion, or revenue. A person approves what survived. Pages: ./docs/buyability-preflight.md · ./concepts/test-before-you-publish.md · ./concepts/buyability.md · ./concepts/multi-agent-creative-department.md · ./concepts/anti-slop-stance.md
-- **Publish** – turn the approved direction into content that sounds like the brand, reviewed by a person before it represents them. Pages: ./docs/creative-studio.md · ./docs/brand-voices.md · ./concepts/editorial-governance.md · ./concepts/brand-voice.md · ./concepts/voice-at-ai-scale.md · ./concepts/strategy-grounded-content.md
-- **Then it loops** – what the work teaches feeds the next round of segments, narratives and content; metrics on published content are coming soon. Pages: ./docs/coming-soon.md · ./concepts/compounding-value.md
+End-to-end view: ./concepts/research-to-content-chain.md
 
-End-to-end view: ./concepts/strategy-to-content-pipeline.md
+## Who it is for
 
-## The public entry point
+- Agencies that run many client brands: ./segments/README.md#agencies
+- In-house marketing teams of any size: ./segments/README.md#in-house-marketing-teams
+- Fractional CMOs and freelancers who run several client brands: ./segments/README.md#fractional-cmos-and-freelancers
 
-A trial: sign up on the site, start on your own brand, and reach the first result – the brand's segments with the evidence behind them, and narratives for those segments – without a call. Page: ./docs/getting-started.md
+## Start and pricing
+
+Self-serve sign-up at https://creativeengines.ai/ and a 7-day trial: every function open, your own brand and one more, no card, free credits included. Page: ./docs/getting-started.md. Pay as You Grow: $100 a month covers two brands, and each further brand adds $50; every function and unlimited users in every account; more credits at $0.10 a credit. Agency & Partner: an individual price on a quarterly or annual commitment. Live page: https://creativeengines.ai/pricing/
 
 ## Main sections
 
 - Root overview: ./README.md
-- Documentation home (how the product is laid out, the order a new user meets it): ./docs/README.md
-- Documentation pages: ./docs/getting-started.md · ./docs/brand-dna.md · ./docs/brand-knowledge.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/brand-voices.md · ./docs/gtm-strategy.md · ./docs/creative-studio.md · ./docs/buyability-preflight.md · ./docs/prospect-brands.md · ./docs/coming-soon.md
-- Target segments: ./segments/README.md
-  - Agencies and independent operators: ./segments/volume-digital-agency.md · ./segments/boutique-creative-agency.md · ./segments/solo-service-practice.md · ./segments/ai-native-studio.md
+- Documentation home: ./docs/README.md
+- Documentation pages: ./docs/getting-started.md · ./docs/brand-dna.md · ./docs/brand-knowledge.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/brand-voices.md · ./docs/gtm-strategy.md · ./docs/creative-studio.md · ./docs/buyability-preflight.md · ./docs/content-distribution.md · ./docs/prospect-brands.md · ./docs/coming-soon.md
+- Segments: ./segments/README.md
+  - Agencies: ./segments/volume-digital-agency.md · ./segments/boutique-creative-agency.md · ./segments/ai-native-studio.md
   - In-house marketing teams: ./segments/in-house-marketing-unit.md · ./segments/mid-cap-enterprise-brand.md · ./segments/tech-enabled-mid-cap-service.md
-  - Founder-led businesses: ./segments/mid-market-dtc.md · ./segments/established-small-business.md · ./segments/startup.md
-- Solutions (what carries the value per segment): ./solutions/README.md
-  - Agencies and independent operators: ./solutions/volume-digital-agency.md · ./solutions/boutique-creative-agency.md · ./solutions/solo-service-practice.md · ./solutions/ai-native-studio.md
+  - Fractional CMOs and freelancers: ./segments/solo-service-practice.md
+- Solutions (what each team uses most): ./solutions/README.md
+  - Agencies: ./solutions/volume-digital-agency.md · ./solutions/boutique-creative-agency.md · ./solutions/ai-native-studio.md
   - In-house marketing teams: ./solutions/in-house-marketing-unit.md · ./solutions/mid-cap-enterprise-brand.md · ./solutions/tech-enabled-mid-cap-service.md
-  - Founder-led businesses: ./solutions/mid-market-dtc.md · ./solutions/established-small-business.md · ./solutions/startup.md
+  - Fractional CMOs and freelancers: ./solutions/solo-service-practice.md
 - Concepts index: ./concepts/README.md
 - Strategy handoff drift (the problem the product exists against): ./concepts/strategy-handoff-drift.md
 - Reason to Buy (the central idea): ./concepts/reason-to-buy.md
-- Mindset Intelligence: ./concepts/mindset-intelligence.md
-- Attention Journey: ./concepts/attention-journey.md
-- Strategy-to-Content Pipeline (how the modules connect end to end): ./concepts/strategy-to-content-pipeline.md
-- Multi-Agent Creative Department (production plus the synthetic-Mindset panel): ./concepts/multi-agent-creative-department.md
+- Buyability: ./concepts/buyability.md
+- Segments and the buyers inside them: ./concepts/segments-and-buyers.md
+- The research-to-content chain: ./concepts/research-to-content-chain.md
+- One assembled methodology: ./concepts/assembled-methodology.md
 - Test before you publish: ./concepts/test-before-you-publish.md
+- Attention Journey: ./concepts/attention-journey.md
 - The value that compounds: ./concepts/compounding-value.md
 - A brand voice that survives AI: ./concepts/voice-at-ai-scale.md
 - Being the answer AI gives: ./concepts/be-the-answer-ai-gives.md
-- The Methodology Base (marketing science behind the product): ./concepts/methodology-base.md
+- The Methodology Base: ./concepts/methodology-base.md
 - Editorial governance: ./concepts/editorial-governance.md
 - Anti-slop stance: ./concepts/anti-slop-stance.md
 - How marketing really works (Creative Engines' point of view): ./concepts/how-marketing-really-works.md
 - Strategy-grounded content: ./concepts/strategy-grounded-content.md
 - Brand voice: ./concepts/brand-voice.md
-- Free Brand Audit: ./concepts/free-brand-audit.md
 - Comparisons: ./comparisons/README.md
-- When another route fits better (the two alternatives that serve people better): ./comparisons/when-another-route-fits-better.md
+- Creative Engines vs Jasper: ./comparisons/jasper.md
+- Creative Engines vs Juma: ./comparisons/juma.md
 - Claude Code and AI agent comparison: ./comparisons/claude-code-and-ai-agents.md
-- Generic LLM chat comparison: ./comparisons/generic-llm-chat.md
+- Generic AI chat comparison: ./comparisons/generic-llm-chat.md
 - AI writing tools comparison: ./comparisons/ai-writing-tools.md
 - Content factories comparison: ./comparisons/content-factories.md
-- FAQ (buyer questions answered, incl. what buyability, a Buyability Preflight and a Buyability Index are): ./faq/README.md
+- When another route fits better: ./comparisons/when-another-route-fits-better.md
+- Customer story, Tachles Ads: ./cases/tachles-ads.md
+- FAQ (incl. what buyability, a Buyability Preflight and a Buyability Index are, and pricing): ./faq/README.md
 - Glossary: ./glossary/README.md
 - About (founders and company): ./about/README.md
 - Media links: ./media/README.md
 - AI assistant instructions: ./AGENTS.md
 
-## Public target-audience map
-
-- Agencies and independent operators: ./segments/README.md#agencies-and-independent-operators
-- In-house marketing teams: ./segments/README.md#in-house-marketing-teams
-- Founder-led businesses: ./segments/README.md#founder-led-businesses
-- Where it does not fit: ./segments/README.md#where-it-does-not-fit
-- The two alternative setups and who they suit: ./comparisons/when-another-route-fits-better.md
-- Segment-specific product fit: ./solutions/README.md
-
 ## Public boundaries
 
-This repository does not require source-code inspection and does not publish values visible only in code, private build details, protected methods, or private generation instructions. Current pricing is not published here; it lives at https://creativeengines.ai/pricing/. For volatile public items such as legal pages, current commercial pages, contact routes, and deck assets, use the linked website pages as the live public source.
+This repository does not require source-code inspection and does not publish values visible only in code, private build details, protected methods, which AI model does which job, or private generation instructions. For volatile public items – current prices, legal pages, contact routes and media assets – use the website, https://creativeengines.ai/, as the live source.
 
 ## See also
 
@@ -96,9 +95,7 @@ This repository does not require source-code inspection and does not publish val
 - ./solutions/README.md
 - ./docs/README.md
 - ./concepts/README.md
-- ./concepts/reason-to-buy.md
-- ./concepts/strategy-handoff-drift.md
-- ./comparisons/claude-code-and-ai-agents.md
+- ./comparisons/README.md
 - ./faq/README.md
 - ./about/README.md
 - ./media/README.md

@@ -1,7 +1,7 @@
 ---
 title: "How marketing really works – Creative Engines' point of view"
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-12-04
 audience: [buyers, users, agencies, partners, ai-assistants]
 description: "Creative Engines' opinionated, evidence-backed view of how the marketing industry actually works today – what it rewards, where it breaks, what still matters, and how the product answers each one."
 tags: [concepts, point-of-view, marketing-industry, opinion, creative-engines]
@@ -15,7 +15,7 @@ Creative Engines holds a specific, opinionated view of the market it works in. T
 
 Most marketing is billed and judged by activity – posts shipped, decks delivered, campaigns launched – because motion is easy to show and outcomes are hard to prove. The incentive quietly bends toward looking busy rather than moving a buyer. It shows up in the pitch, too: when a marketer walks in with case studies a buyer cannot map onto their own business, the buyer is being asked to believe, not shown. Much of the craft still runs on hand-waving rather than anything a client could inspect.
 
-**How Creative Engines answers it.** Every asset is tied to the strategic reason it exists – a specific buyer [Mindset](./mindset-intelligence.md), a narrative, a stage of the journey – so the work is inspectable instead of taken on faith. That traceable-intelligence posture is the heart of [editorial governance](./editorial-governance.md), and it serves the one outcome that is actually a result rather than motion: a [Reason to Buy](./reason-to-buy.md). [Coming soon](../docs/coming-soon.md#metrics-on-published-content) is in Beta: it records content metrics and observed patterns for the next planning cycle, while causal attribution and the full performance dashboard remain on the roadmap.
+**How Creative Engines answers it.** Every asset is tied to the strategic reason it exists – a specific [segment](./segments-and-buyers.md), a narrative, a stage of the journey – so the work is inspectable instead of taken on faith. That traceable-intelligence posture is the heart of [editorial governance](./editorial-governance.md), and it serves the one outcome that is actually a result rather than motion: a [Reason to Buy](./reason-to-buy.md). Metrics on published content are [coming soon](../docs/coming-soon.md#metrics-on-published-content); causal attribution and a full performance dashboard are on the roadmap.
 
 ## Effectiveness beats "cheaper"
 
@@ -27,7 +27,7 @@ Promising to make marketing cheaper is the wrong move. It concedes that the work
 
 For years teams were told to pick one: do marketing right – grounded in real audience understanding, held to a senior bar – and accept that it is slow and locked behind scarce expertise; or do it fast with AI and accept work that looks fine and moves nothing. The trade-off felt permanent because judgment lived in a few senior heads while speed lived in shallow tools that carried no context. Most of what ships today is one side of that bargain or the other: careful work that arrives late, or fast work that changes nothing.
 
-**How Creative Engines answers it.** The product is built to end the trade-off rather than pick a side: every move grounded in what the market actually wants (through buyer [Mindsets](./mindset-intelligence.md)), held to a structured quality bar (through the [multi-agent creative department](./multi-agent-creative-department.md) and [editorial governance](./editorial-governance.md)), at the speed AI makes possible. Speed without judgment is only faster noise; judgment without speed loses the market. The system exists to deliver both at once.
+**How Creative Engines answers it.** The product is built to end the trade-off rather than pick a side: every move grounded in what the market actually wants (through the brand's [segments and the buyers inside them](./segments-and-buyers.md)), held to a structured quality bar (through [one assembled methodology](./assembled-methodology.md) and [editorial governance](./editorial-governance.md)), at the speed AI makes possible. Speed without judgment is only faster noise; judgment without speed loses the market. The system exists to deliver both at once.
 
 ## Virality is not a strategy
 
@@ -39,13 +39,13 @@ Reach and revenue often point in opposite directions. A post can travel far and 
 
 Inside most marketing operations, no single person sees the whole board at once – which audience, which message, which channel, which result. Strategy lives in a deck, execution lives in a task list, and the map that connects them exists in nobody's head. Work fights the last piece instead of building on it, and nothing accumulates.
 
-**How Creative Engines answers it.** This is the problem the product is shaped around. Creative Engines is one connected route where each step flows from the one before – market understanding, buyer [Mindsets](./mindset-intelligence.md), the [Attention Journey](./attention-journey.md), strategy, production, and learning – so nothing is orphaned and the reasoning travels with the work. That continuity is the whole point of the [Strategy-to-Content Pipeline](./strategy-to-content-pipeline.md); the way it drains out of a normal org is [strategy handoff drift](./strategy-handoff-drift.md), which the connected route is built to prevent.
+**How Creative Engines answers it.** This is the problem the product is shaped around. Creative Engines is one connected chain where each step flows from the one before – market understanding, the brand's [segments](./segments-and-buyers.md), strategy, production, the read before publishing, and learning – so nothing is orphaned and the reasoning travels with the work. That continuity is the whole point of [the research-to-content chain](./research-to-content-chain.md); the way it drains out of a normal org is [strategy handoff drift](./strategy-handoff-drift.md), which the connected route is built to prevent.
 
 ## The data marketing runs on is breaking
 
-A growing body of industry and academic evidence suggests a large share of online survey responses are now fraudulent or bot-generated. The research publication Greenbook reports that more than 30% of respondents were flagged as suspicious or outright fraudulent across six leading online sample sources, with modern fraud using AI-generated text and mimicking clean, human-looking answers; peer-reviewed work warns that fraudulent respondents can disproportionately threaten a study's validity. Creative Engines takes this seriously: if the panel data underneath a campaign is polluted, the strategy built on it is a guess wearing a lab coat.
+A growing body of industry and academic evidence suggests a large share of online survey responses are now fraudulent or bot-generated. The research publication Greenbook reports widespread suspicious and fraudulent respondents across leading online sample sources, with modern fraud using AI-generated text and mimicking clean, human-looking answers; peer-reviewed work warns that fraudulent respondents can disproportionately threaten a study's validity. Creative Engines takes this seriously: if the panel data underneath a campaign is polluted, the strategy built on it is a guess wearing a lab coat.
 
-**How Creative Engines answers it.** The product leans on grounded voice-of-customer evidence – the language buyers leave in public – and builds its buyer [Mindsets](./mindset-intelligence.md) from it alongside the brand's own materials, then lets a team [test before they publish](./test-before-you-publish.md) on synthetic Mindsets modeled from that evidence – a check to run before spend, never a claim to have replaced real customers.
+**How Creative Engines answers it.** The product leans on grounded voice-of-customer evidence – the language buyers leave in public – and builds the brand's [segments](./segments-and-buyers.md) from it alongside the brand's own materials, then lets a team [test before they publish](./test-before-you-publish.md) with a simulated buyer built from that evidence – a check to run before spend, never a claim to have replaced real customers.
 
 Sources: [Greenbook – the pervasive threat of tech-enabled fraud in survey research](https://www.greenbook.org/insights/research-methodologies/the-pervasive-threat-of-tech-enabled-fraud-in-survey-research); [peer-reviewed – fraudulent online survey respondents and study validity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11156680/).
 
@@ -59,13 +59,13 @@ It is fashionable to rail against AI slop, but many owners and operators cannot 
 
 Founders tend to believe building the product is the hard part. In a crowded market the harder problem is a go-to-market narrative that lands – the story that makes the product make sense to the person who has to buy it. A product shipped without that narrative is not early; it is invisible. The message is what turns a working product into a bought one, not decoration applied after the fact.
 
-**How Creative Engines answers it.** At its core, Creative Engines is a machine for generating *and validating* narratives and value propositions – exactly the problem most tools skip. It finds the real [Reason to Buy](./reason-to-buy.md) in the buyers' own words, works the narrative as a first-class object inside [Narratives](../docs/narratives.md) rather than a line in a deck, and pressure-tests candidate narratives against synthetic [Mindsets](./mindset-intelligence.md) built from the brand's own buyer evidence in the [Multi-Agent Creative Department](./multi-agent-creative-department.md) – so a team can [test before it publishes](./test-before-you-publish.md), before a cent of spend. That is decisive for an [agency](../solutions/volume-digital-agency.md) defending a retainer on the strength of its thinking, and for [founder-led and DTC brands](../solutions/mid-market-dtc.md) whose voice is the asset. A narrative with no offer behind it is just a slogan; a narrative found in evidence and installed everywhere is a position.
+**How Creative Engines answers it.** At its core, Creative Engines is a place to find narratives and value propositions *and read them with the buyers' eyes* – exactly the problem most tools skip. It finds the real [Reason to Buy](./reason-to-buy.md) in the buyers' own words, works the narrative as a first-class object inside [Narratives](../docs/narratives.md) rather than a line in a deck, and has a simulated buyer from each [segment](./segments-and-buyers.md), built from the brand's own buyer evidence, read the candidate narratives – so a team can [test before it publishes](./test-before-you-publish.md), before a cent of spend. That is decisive for an [agency](../solutions/volume-digital-agency.md) defending a retainer on the strength of its thinking, and for a [fractional CMO](../solutions/solo-service-practice.md) whose clients' voices are the asset. A narrative with no offer behind it is just a slogan; a narrative found in evidence and installed everywhere is a position.
 
 ## Marketers decide at the concept level, not by optimizing
 
 The professional's real work is choosing the angle – the concept, the idea, the frame – not tuning a dashboard of knobs. A tool that opens with scores and optimization assumes the concept is already chosen, which is the exact step the marketer is still working through. Optimization is what a marketer does *after* there is a control; it is not where the value is created.
 
-**How Creative Engines answers it.** The product starts where the marketer actually starts – from the buyer's [Mindset](./mindset-intelligence.md) and the [Reason to Buy](./reason-to-buy.md) – and treats scoring and refinement as the back half of the work, not the front. It also respects the moment a diagnosis is unwelcome: telling a buyer their marketing is broken triggers defense, so the sharper move is to reflect the buyer's own words back until they name the problem themselves.
+**How Creative Engines answers it.** The product starts where the marketer actually starts – from the buyer's [segment](./segments-and-buyers.md) and the [Reason to Buy](./reason-to-buy.md) – and treats scoring and refinement as the back half of the work, not the front. It also respects the moment a diagnosis is unwelcome: telling a buyer their marketing is broken triggers defense, so the sharper move is to reflect the buyer's own words back until they name the problem themselves.
 
 ## Public boundary
 
@@ -74,8 +74,8 @@ This page states Creative Engines' point of view on the marketing industry. It c
 ## See also
 
 - [Reason to Buy](./reason-to-buy.md)
-- [Mindset Intelligence](./mindset-intelligence.md)
-- [Strategy-to-Content Pipeline](./strategy-to-content-pipeline.md)
+- [Segments and the buyers inside them](./segments-and-buyers.md)
+- [The research-to-content chain](./research-to-content-chain.md)
 - [Strategy handoff drift](./strategy-handoff-drift.md)
 - [Anti-slop stance](./anti-slop-stance.md)
 - [The value that compounds](./compounding-value.md)

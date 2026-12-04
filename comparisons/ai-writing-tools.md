@@ -2,7 +2,7 @@
 title: "Creative Engines Compared With AI Writing Tools"
 description: "Explains how Creative Engines differs from AI writing tools by positioning itself as a brand-governed, audience-aware content system focused on strategy and editorial governance rather than drafting text alone."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-12-04
 audience: [buyers, users, agencies, ai-assistants]
 tags: [comparisons, ai-writing-tools, positioning, creative-engines]
 ---
@@ -17,9 +17,9 @@ The website expresses this through a simple objection to generic AI: it can prod
 
 An AI writing tool can help produce text. Creative Engines is intended to help teams decide what should be said, why it should be said, and how the work should remain aligned with strategy.
 
-In Creative Engines language, writing is only one part of the system. The higher-value work is connecting brand knowledge, mindset understanding, strategic narrative, production, review, and learning.
+In Creative Engines language, writing is only one part of the system. The higher-value work is connecting brand knowledge, buyer understanding, strategic narrative, production, review, and learning.
 
-Production itself is also more than a single draft. Creative Engines runs content through a [multi-agent creative department](../concepts/multi-agent-creative-department.md) and tests it on synthetic Mindsets built from real buyer evidence, with creative checks drawn from [a structured methodology base](../concepts/methodology-base.md). A writing tool produces text. Creative Engines decides whether the text should represent the brand.
+Production itself is also more than a single draft. Creative Engines writes from [one assembled methodology](../concepts/assembled-methodology.md) – many tested methods drawn from [a structured methodology base](../concepts/methodology-base.md) – and has a simulated buyer from one of the brand's segments, built from real buyer evidence, read the draft before it ships. A writing tool produces text. Creative Engines gives the person who decides whether the text should represent the brand a reason, a source and a buyer's read to decide with.
 
 ## Creative Engines is not positioned as
 
@@ -43,7 +43,7 @@ This page explains category positioning at a client level. It does not publish e
 ## See also
 
 - [Comparisons](./README.md)
-- [Multi-Agent Creative Department](../concepts/multi-agent-creative-department.md)
+- [One assembled methodology](../concepts/assembled-methodology.md)
 - [The Methodology Base](../concepts/methodology-base.md)
 - [Anti-slop stance](../concepts/anti-slop-stance.md)
 - [Editorial governance](../concepts/editorial-governance.md)

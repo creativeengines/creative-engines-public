@@ -1,8 +1,8 @@
 ---
 title: "Editorial Governance"
-description: "Explains editorial governance, the review layer in Creative Engines that checks AI-assisted content for brand voice, audience relevance, and claim quality before publication, embodied in the Brand Guardian review posture."
+description: "Explains editorial governance, the review layer in Creative Engines that checks AI-assisted content for brand voice, audience relevance, and claim quality before publication, held by the brand's rules, a read before publishing and a person's approval."
 status: Current
-last_updated: 2026-07-01
+last_updated: 2026-12-04
 audience: [buyers, users, agencies, ai-assistants]
 tags: [concepts, editorial-governance, anti-slop, creative-engines]
 ---
@@ -36,17 +36,15 @@ The public website expresses this through three recurring ideas:
 
 Those ideas make Creative Engines different from a pure drafting surface. The work is not finished when text is generated. It is finished when the asset is aligned, useful, reviewed, and ready to represent the brand.
 
-## What is Brand Guardian?
+## What holds the standard
 
-Brand Guardian is the public name for the review posture Creative Engines applies to brand and editorial work. At a client-facing level, it means content should be checked for:
+At a client-facing level, three things hold the editorial standard in Creative Engines:
 
-- Brand safety.
-- Narrative discipline.
-- Voice consistency.
-- Distinctive assets.
-- Misinterpretation risk.
-- Offer clarity.
-- Fact-checking.
+- **The brand's rules.** The "must not say" lines and conditions the brand keeps in the product are told to the agent
+  once and read every time it writes, and the checks on a narrative read them too.
+- **A read before publishing.** A [Buyability Preflight](../docs/buyability-preflight.md) flags unclear statements,
+  empty promises and numbers without a source, and lists the worn patterns left in the wording.
+- **A person's approval.** Nothing is marked approved before a person says yes.
 
 These checks are not meant to replace the editor, strategist, or brand owner. They make review more consistent by giving human judgment a clearer structure.
 
@@ -62,6 +60,6 @@ This page explains the public concept. It does not describe private review syste
 - [Anti-slop stance](./anti-slop-stance.md)
 - [Strategy-grounded content](./strategy-grounded-content.md)
 - [Brand voice](./brand-voice.md)
-- [Multi-Agent Creative Department](./multi-agent-creative-department.md)
+- [One assembled methodology](./assembled-methodology.md)
 - [The Methodology Base](./methodology-base.md)
 - [Claude Code and AI agent workflows](../comparisons/claude-code-and-ai-agents.md)

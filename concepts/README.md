@@ -1,8 +1,8 @@
 ---
 title: "Concepts"
-description: "Index of Creative Engines' public concept pages explaining its strategy-first approach, mindset intelligence, brand voice, and editorial governance behind AI-assisted content."
+description: "Index of Creative Engines' public concept pages: the Reason to Buy and buyability, segments and the buyers inside them, the research-to-content chain, one assembled methodology, testing before publishing, brand voice and editorial governance."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-12-04
 audience: [buyers, users, partners, ai-assistants]
 tags: [concepts, public-methodology, creative-engines]
 ---
@@ -21,7 +21,7 @@ Creative Engines uses these concepts to explain why the product is different fro
 ## What Creative Engines believes
 
 - [A brand voice that survives AI](./voice-at-ai-scale.md) - adopt AI without losing the voice that makes a brand recognizable.
-- [Test before you publish](./test-before-you-publish.md) - a message should be tested on synthetic Mindsets before it ships, not after it underperforms.
+- [Test before you publish](./test-before-you-publish.md) - a simulated buyer from one of the brand's segments reads a message before it ships, not after it underperforms.
 - [Being the answer AI gives](./be-the-answer-ai-gives.md) - as buyers ask AI instead of searching, a brand has to be present in the answer itself.
 - [The value that compounds](./compounding-value.md) - why the work gets stronger the longer a brand works in one place, as its truth, governance, and results-learning compound.
 - [Anti-slop stance](./anti-slop-stance.md) - the fight against low-effort, interchangeable AI content.
@@ -29,14 +29,13 @@ Creative Engines uses these concepts to explain why the product is different fro
 
 ## How it works
 
-- [Strategy-to-Content Pipeline](./strategy-to-content-pipeline.md) - how the modules connect end to end, from market understanding to published content and back.
-- [Mindset Intelligence](./mindset-intelligence.md) - understanding buyers by what they believe, not just who they are.
-- [Attention Journey](./attention-journey.md) - how a buyer's attention travels across touchpoints and media channels.
-- [Multi-Agent Creative Department](./multi-agent-creative-department.md) - how content is produced and tested on synthetic Mindsets before release.
+- [The research-to-content chain](./research-to-content-chain.md) - seven modules in one chain: Research. Write. Test. Publish.
+- [Segments and the buyers inside them](./segments-and-buyers.md) - understanding buyers by what they believe, not just who they are.
+- [Attention Journey](./attention-journey.md) - how a buyer's attention travels across touchpoints and media channels; the computed map is on the roadmap.
+- [One assembled methodology](./assembled-methodology.md) - many tested methods inside one methodology, and an agent that calls the one each task needs.
 - [The Methodology Base](./methodology-base.md) - the marketing science and creative methodology behind the product.
 - [Editorial governance](./editorial-governance.md) - keeping AI-assisted content aligned, accountable, and safe to publish.
 - [Strategy-grounded content](./strategy-grounded-content.md) - content shaped by audience understanding, brand context, and a clear purpose.
-- [Free Brand Audit](./free-brand-audit.md) - the public entry point: a URL goes in, a structured first read comes back.
 - [Strategy handoff drift](./strategy-handoff-drift.md) - the loss of strategy as thinking moves into briefs, drafts, and reviews, and across channels (absorbs "one story, every channel").
 - [Brand voice](./brand-voice.md) - the recognizable signature of a brand's creative choices.
 
