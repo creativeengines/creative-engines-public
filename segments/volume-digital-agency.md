@@ -2,14 +2,14 @@
 title: "Creative Engines for volume digital agencies"
 description: "Why Creative Engines fits a digital agency running several client brands at once, where the owner is still the last set of eyes and context thins out at every handoff – including agencies whose clients sit in regulated verticals."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
 tags: [segments, volume-digital-agency, buyer-intelligence, creative-engines]
 ---
 
 # Creative Engines for volume digital agencies
 
-**This is the reader Creative Engines is built around first.**
+**Agencies are the first audience Creative Engines is built for.**
 
 Agencies large enough to manage serious clients and complex strategy, yet still close enough to delivery that margin, quality, and the return on senior talent matter every week. These shops hold strategy, creative, account, innovation, finance, and delivery functions under one roof, compete against holding-company groups, boutiques, AI-native studios, and clients' own in-house teams, and carry a standing need to scale output quality without flattening the method that makes their work distinct.
 
@@ -71,10 +71,10 @@ The decision is founder-led or strategy-led, but creative authority and finance 
 
 ## Why does Creative Engines fit?
 
-- Junior work rises toward the senior bar because approved context and review carry the standard, by acting as a strategy-preservation and client-intelligence layer that turns senior judgment into reusable briefs, client-specific [Mindsets](../concepts/mindset-intelligence.md), and reviewable content operations instead of a content factory.
+- Junior work rises toward the senior bar because approved context and review carry the standard, by acting as a strategy-preservation and client-intelligence layer that turns senior judgment into reusable briefs, client-specific [segments](../concepts/segments-and-buyers.md), and reviewable content operations instead of a content factory.
 - Grounds drafts in approved brand and client context with a traceable link back to the source, so claims hold up in the pitch room and in front of a client.
 - Holds positioning and brand voice consistent from brief to draft to handoff, so the agency's distinctiveness survives every step rather than drifting toward generic output.
-- Keeps a human review gate that protects creative and strategic judgment, so the agency scales quality without lowering the craft bar.
+- Keeps a person's approval on every piece, which protects creative and strategic judgment, so the agency scales quality without lowering the craft bar.
 - Works as one governed surface above the existing stack rather than another disconnected point tool that needs constant upkeep.
 
 ## If the agency works in a regulated vertical
@@ -83,7 +83,7 @@ Some agencies are built around one regulated or craft vertical – pharmaceutica
 
 - The agency holds strong patterns from many similar clients, and often has no structured way to turn those patterns into intelligence the whole team can draw on.
 - Clients expect domain fluency and practical, defensible guidance rather than generic creative language, and the work routinely passes through a formal review cycle before it reaches market.
-- What changes in practice: each client's material stays separated, approvals leave a trail, and content is checked against the agency's own configured safety and claim rules **before** it enters that review cycle.
+- What changes in practice: each client's material stays separated, a person approves every piece, and the agency's own safety and claim rules are read every time the agent writes, so a draft reaches that review cycle already following them.
 
 **The vertical's own compliance, medical or legal review remains the authority.** Nothing here shortens it, replaces it, or predicts its outcome – the work simply arrives at review already speaking the vertical's language.
 
@@ -91,9 +91,12 @@ Some agencies are built around one regulated or craft vertical – pharmaceutica
 
 The fit is strongest where the agency needs to turn strategy, buyer beliefs, brand context, and expert judgment into repeatable content work without flattening its method into generic AI output. Creative Engines supports that by grounding the agency's method and craft bar in approved context and carrying them through review into every client engagement, rather than acting as a content factory. See the [anti-slop stance](../concepts/anti-slop-stance.md), [editorial governance](../concepts/editorial-governance.md), and [strategy-grounded content](../concepts/strategy-grounded-content.md).
 
-## See it on a brand
+## Try it on a brand
 
-The free [brand audit](../concepts/free-brand-audit.md) turns a company URL into a set of buyer Mindsets and a sample of strategy-grounded content – the fastest way to see the fit.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
+own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
+walks through it.
 
 ## Public boundary
 
@@ -102,6 +105,6 @@ This page describes the public buyer segment and how Creative Engines helps it. 
 ## See also
 
 - [Segments](./README.md)
-- [Mindset Intelligence](../concepts/mindset-intelligence.md)
+- [Segments and buyers](../concepts/segments-and-buyers.md)
 - [Strategy-grounded content](../concepts/strategy-grounded-content.md)
 - [Segment-specific solution](../solutions/volume-digital-agency.md)

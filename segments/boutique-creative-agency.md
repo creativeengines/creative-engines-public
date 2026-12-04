@@ -2,7 +2,7 @@
 title: "Creative Engines for boutique creative and strategy agencies"
 description: "Explains why Creative Engines fits boutique creative and strategy agencies (roughly 5-30 people), tying buyer intelligence and governed brand voice to founder-led judgment across client work and pitching."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
 tags: [segments, boutique-creative-agency, buyer-intelligence, creative-engines]
 ---
@@ -57,19 +57,22 @@ The founder or senior strategic leader usually makes the call, but the creative 
 
 ## Why does Creative Engines fit?
 
-- Scales the agency founder's taste and judgment past one person's review desk – junior work rises toward the shop's senior bar, by tying every piece to a specific buyer [Mindset](../concepts/mindset-intelligence.md) and a clear strategic purpose, so the work speaks to real client and buyer motivation instead of generic category language.
-- Keeps client context, brand voice, buyer Mindsets, and approved strategic choices visible through briefs, drafts, and review, so the founder's and strategist's reasoning follows the work instead of getting lost at handoff.
+- Scales the agency founder's taste and judgment past one person's review desk – junior work rises toward the shop's senior bar, by tying every piece to a specific [segment](../concepts/segments-and-buyers.md), with what its buyers said, and a clear strategic purpose, so the work speaks to real client and buyer motivation instead of generic category language.
+- Keeps client context, brand voice, the client's segments, and approved strategic choices visible through briefs, drafts, and review, so the founder's and strategist's reasoning follows the work instead of getting lost at handoff.
 - Holds positioning and voice consistent from brief to draft to review, so the agency's distinctive style survives every handoff and high-output run rather than drifting toward a generic AI look.
-- Keeps a human review gate that protects senior judgment, so the team scales output without lowering the bar.
+- Keeps a person's approval on every piece, which protects senior judgment, so the team scales output without lowering the bar.
 - Works as one governed surface above the existing stack rather than another disconnected point tool, giving the agency reusable thinking it can apply across clients.
 
 ## Strategic interpretation
 
 The fit is strongest where the agency needs to turn strategy, buyer beliefs, brand context, and senior judgment into repeatable work without becoming a cheaper, generic production shop. Creative Engines supports that by grounding the agency founder's taste and judgment in approved context and review, and letting junior work rise toward the shop's senior bar across production, rather than acting as a content factory, so the agency produces more without becoming generic and keeps the taste and judgment clients pay for. See the [anti-slop stance](../concepts/anti-slop-stance.md), [editorial governance](../concepts/editorial-governance.md), and [strategy-grounded content](../concepts/strategy-grounded-content.md).
 
-## See it on a brand
+## Try it on a brand
 
-The free [brand audit](../concepts/free-brand-audit.md) turns a company URL into a set of buyer Mindsets and a sample of strategy-grounded content – the fastest way to see the fit.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
+own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
+walks through it.
 
 ## Public boundary
 
@@ -78,6 +81,6 @@ This page describes the public buyer segment and how Creative Engines helps it. 
 ## See also
 
 - [Segments](./README.md)
-- [Mindset Intelligence](../concepts/mindset-intelligence.md)
+- [Segments and buyers](../concepts/segments-and-buyers.md)
 - [Strategy-grounded content](../concepts/strategy-grounded-content.md)
 - [Segment-specific solution](../solutions/boutique-creative-agency.md)

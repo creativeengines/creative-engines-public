@@ -1,8 +1,8 @@
 ---
 title: "Attention Journey"
-description: "Explains Creative Engines' Attention Journey concept, which maps where a buyer's attention travels across touchpoints and media channels for a given Mindset, replacing the generic awareness-consideration-decision funnel."
+description: "Explains the Attention Journey, Creative Engines' way of reading where a buyer's attention travels across touchpoints and media channels, instead of a generic awareness-consideration-decision funnel; the computed map is on the roadmap."
 status: Current
-last_updated: 2026-08-13
+last_updated: 2026-12-04
 audience: [buyers, users, strategists, partners, ai-assistants]
 tags: [concepts, attention-journey, customer-journey-map, media-channels, creative-engines]
 ---
@@ -13,16 +13,16 @@ The Attention Journey is the Creative Engines concept for mapping where a buyer'
 
 Most teams describe the buyer path as a generic funnel: awareness, consideration, decision. That model is easy to draw but hard to use, because it does not say where a specific buyer is paying attention, in what order, or in what state of mind. Creative Engines treats the customer journey as a map of attention, not a row of funnel stages.
 
-This page describes the approach Creative Engines takes to the customer journey: treating it as a route through attention rather than a generic funnel.
+This page describes the approach Creative Engines takes to the customer journey: treating it as a route through attention rather than a generic funnel. Today a marketer reasons the journey out with the segments, the buyer profiles and the 70+ media channels the product holds; the Attention Journey as a computed map in the product is on the roadmap.
 
-## From Mindset to journey
+## From segment to journey
 
-A [Mindset](./mindset-intelligence.md) explains who a buyer is and why they would care, resist, trust, or ignore a message. The Attention Journey takes that buyer state and follows it across the real surfaces where attention is won or lost.
+A [segment and the buyers inside it](./segments-and-buyers.md) explain who a buyer is and why they would care, resist, trust, or ignore a message. The Attention Journey takes that buyer state and follows it across the real surfaces where attention is won or lost.
 
-For a given Mindset, the journey describes:
+For a given buyer, the journey describes:
 
 - Which touchpoints the buyer encounters, and in what sequence.
-- Which media channels carry attention at each step, drawn from a working map of 74 channels across owned, earned, paid, and partnership media, such as search, social feeds, peer communities, video, email, review sites, events, and word of mouth.
+- Which media channels carry attention at each step, across owned, earned, paid, and partnership media – such as search, social feeds, peer communities, video, email, review sites, events, and word of mouth.
 - What the buyer is paying attention to at that moment, and what they are filtering out.
 - What they currently believe when they arrive at that touchpoint.
 - What emotion is in play, and what tension needs to resolve before they move forward.
@@ -39,13 +39,13 @@ The Attention Journey draws on established ways of thinking about buyer behavior
 - The **AIDAL funnel** - Awareness, Interest, Desire, Action, Loyalty – used as the backbone that sequences the journey from first attention through to retention.
 - A **five-rung awareness ladder** - unaware, problem-aware, solution-aware, product-aware, and most-aware – used to place each piece of content at the buyer's actual level of readiness, so the message meets the buyer where they are.
 
-Creative Engines treats these as inputs to a structured map, not as reading material. The approach organizes the buyer's jobs, moments, beliefs, and emotions as nodes and edges in a graph of attention, sequenced across the AIDAL stages, so a team can reason about the whole route instead of guessing channel by channel.
+Creative Engines treats these as inputs to a structured map, not as reading material, so a team can reason about the whole route instead of guessing channel by channel.
 
 ## Routing attention like a navigation system
 
 A useful way to picture the Attention Journey is a navigation system planning a drive. A navigator does not just mark the start and the destination. It weighs the whole route: time, distance, effort, cost, and even toll roads, and then proposes the path most likely to arrive well.
 
-Creative Engines approaches attention the same way. Across the graph of touchpoints and channels, the aim is to reason about the route a buyer's attention is most likely to take and where the brand should invest:
+Creative Engines approaches attention the same way. Across the touchpoints and channels, the aim is to reason about the route a buyer's attention is most likely to take and where the brand should invest:
 
 - **Time** maps to how long attention takes to move toward a decision.
 - **Effort** maps to how much work the buyer must do at each step.
@@ -62,25 +62,25 @@ Mapping attention this way lets a team see:
 
 - Where attention is most likely to be earned, and where it is most likely to be lost.
 - Which touchpoint is doing real persuasion work, and which is only assumed to.
-- Which channels deserve a content asset, and which are noise for this Mindset.
+- Which channels deserve a content asset, and which are noise for this buyer.
 - Where a single weak step quietly breaks an otherwise strong journey.
 
 ## How attention actually behaves
 
-A map is only as good as its read on how attention moves. A few principles shape every Attention Journey Creative Engines builds:
+A map is only as good as its read on how attention moves. A few principles shape how Creative Engines reads an attention journey:
 
 - **Attention moves in cognitive steps, not funnel stages.** The real measure of a message is how many reframes it takes to move a buyer from where they stand to ready to act. Every extra step is a place attention leaks out, so the work is to remove steps, not to add clever ones.
 - **Proof belongs to closers, not openers.** A buyer at the top of the journey is still recognizing a problem, not comparing options; leading with numbers there answers a question no one has asked yet. The emotional hook earns the first step of attention, and the evidence earns the last.
 - **The medium governs the move.** Algorithmic channels – paid, social feeds – reward borrowing an established structure and pouring a fresh idea into it. Non-algorithmic ones – email, a landing page – give a borrowed trend no lift at all. The same idea has to travel differently depending on the surface carrying it.
 - **The hero message sets the category, and the category picks the competitors.** A single loud claim about one slice of a product quietly files the whole brand under a category, and that category decides who the buyer compares it against. Choosing the message is choosing the competitive set, whether a team means to or not.
-- **A diagnosis only sells after the buyer has named the symptom.** An unsolicited "here is what is wrong with you" triggers a defense before it earns a hearing; the same insight lands the moment the buyer says it first. Attention has to be met at the belief the buyer already holds, described in a [Mindset](./mindset-intelligence.md), not the belief a brand wishes they held.
+- **A diagnosis only sells after the buyer has named the symptom.** An unsolicited "here is what is wrong with you" triggers a defense before it earns a hearing; the same insight lands the moment the buyer says it first. Attention has to be met at the belief the buyer already holds, as the segment's evidence records it, not the belief a brand wishes they held.
 - **Positioning that needs three lines has already lost the window.** If a buyer cannot hold the point in one breath, the positioning work is not finished. The journey is won by the message a buyer can repeat, not the one a brand can defend.
 
 ## Where the Attention Journey sits in the system
 
 The Attention Journey is the bridge between understanding a buyer and producing content for them. It connects the early and later parts of the Creative Engines flow:
 
-1. [Mindset Intelligence](./mindset-intelligence.md) establishes who the buyer is and why they act.
+1. [Segments and buyers](./segments-and-buyers.md) establish who the buyer is and why they act.
 2. The Attention Journey maps where that buyer's attention travels and what each touchpoint must accomplish.
 3. [GTM strategy](../docs/gtm-strategy.md) decides what the brand should say at each point of the journey.
 4. [Creative Studio](../docs/creative-studio.md) produces the specific asset each touchpoint needs.
@@ -94,7 +94,7 @@ This page explains the Attention Journey as a product concept. It does not publi
 
 ## See also
 
-- [Mindset Intelligence](./mindset-intelligence.md)
+- [Segments and the buyers inside them](./segments-and-buyers.md)
 - [Reason to Buy](./reason-to-buy.md)
 - [Strategy-grounded content](./strategy-grounded-content.md)
 - [GTM strategy](../docs/gtm-strategy.md)

@@ -1,45 +1,53 @@
 ---
-title: "Solution: Creative Engines for growing B2B software companies"
-description: "Explains how Creative Engines fits growing B2B software companies, using mindset intelligence and Brand Knowledge to ground content in approved evidence for technical buyers and defensible competitive positioning."
+title: "Solution: Creative Engines for in-house marketing teams"
+description: "How Creative Engines fits an in-house marketing team: one brand, many writers, one message – the brand's buyers, narrative, voice and rules in one place every writer and every draft starts from."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
-tags: [solutions, in-house-marketing-unit, product-fit, creative-engines]
+tags: [solutions, in-house-marketing-unit, in-house-teams, product-fit, creative-engines]
 ---
 
-# The Creative Engines solution for growing B2B software companies
+# The Creative Engines solution for in-house marketing teams
 
-In a crowded category, the value here is a reason to buy that lines up with what the market actually values and holds up under a technical buyer's scrutiny – content that sounds like the one company they should choose, grounded in evidence that backs it up. For the full buyer picture, see the [segment page](../segments/in-house-marketing-unit.md).
+The value here is one brand, many writers, one message: the brand's buyers, its story, its voice and its rules in one place that every writer, freelancer and AI draft starts from, and a reason to buy that holds up under a technical buyer's scrutiny. For the full buyer picture, see the [segment page](../segments/in-house-marketing-unit.md). This team belongs to the
+audience **in-house marketing teams**.
 
-## What matters most for this segment
+## What matters most for this team
 
-The sharp value for a mid-market software team sits in a few specific parts of the platform:
+- **[Narratives](../docs/narratives.md) and the brand's rules** – the narrative for each segment, with the reason behind
+  it, and one list of the lines the brand must never say, read every time a draft is written.
+- **[Brand Knowledge](../docs/brand-knowledge.md)** – product documents, price lists and decks, so a draft starts from
+  approved facts, not from features the AI made up.
+- **[Buyability Preflight](../docs/buyability-preflight.md)** – the launch page read by each segment the team aims at,
+  before the budget is committed.
+- **[Segments and buyers](../docs/segments-and-buyers.md)** – real customer language becomes a position against the
+  alternatives buyers actually weigh; each narrative shows how many searches a month its phrases get.
 
-- **A reason to buy that lines up with what the market values, and holds up under a technical buyer's scrutiny** – positions against named competitors instead of sounding like every other vendor. Grounded in [Mindset Intelligence](../concepts/mindset-intelligence.md), which works from the real language buyers use.
-- **[Brand Knowledge](../docs/brand-knowledge.md)** – grounds every draft in the company's own approved evidence with a traceable link back to the source, so a claim holds up in front of a technical reviewer. Each brand's knowledge stays in its own isolated workspace.
-- **[Creative Studio](../docs/creative-studio.md)** – runs content through a contested process and an anti-slop pass, so distinctiveness holds as output scales, and weaves the SEO semantic core in at the styling stage – decisive for a segment that lives on organic search.
-
-Performance attribution that ties each asset to pipeline is on the roadmap; today the segment's value is grounded, defensible content, not measurement. Media production is not the lead here.
+Performance attribution that ties each asset to pipeline is on the roadmap; today the value is grounded, consistent content, not measurement.
 
 ## How it works here
 
-A team starts with a free [brand audit](../concepts/free-brand-audit.md) from a company URL. Inside a Brand workspace, the buying committee's Mindsets set direction; Creative Studio produces pipeline, product, and sales content grounded in approved knowledge, tested against those Mindsets in synthetic form and checked by the Brand Guardian; and Content Distribution runs the approved work as governed content pillars and ad campaigns with a human gate before publication.
+The team starts with one decision on one brand and widens it across the team. Segments and a narrative for each set the direction; the agent writes from the brand's approved documents and says which records it used; a simulated buyer reads the launch line before the budget is committed; and a person approves every piece. Larger teams get roles, SSO and a security review on the Agency & Partner plan.
 
 ## What compounds
 
-The company's positioning, product knowledge, and buyer understanding accumulate in one governed place, so each brief starts from richer context and every technical claim becomes reusable. The governed voice holds as more of the work is produced with AI.
+The company's positioning, product knowledge and buyer understanding accumulate in one place, so each brief starts from richer context and the voice holds as more of the work is written with AI.
 
-## See it on a brand
+## Try it on a brand
 
-The free [brand audit](../concepts/free-brand-audit.md) turns a company URL into buyer Mindsets and a sample of strategy-grounded content – the fastest way to see the fit before a sales conversation.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
+own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
+walks through it.
 
 ## Public boundary
 
-This page describes how Creative Engines serves the segment. It does not expose internal prioritization, financial assumptions, named accounts, research mechanics, or protected methodology.
+This page describes how Creative Engines serves this team at a client level. It does not expose internal
+prioritization, financial assumptions, named accounts, research mechanics, or protected methodology.
 
 ## See also
 
 - [Segment overview](../segments/in-house-marketing-unit.md)
-- [Mindset Intelligence](../concepts/mindset-intelligence.md)
-- [Brand Knowledge](../docs/brand-knowledge.md)
+- [In-house marketing teams](../segments/README.md#in-house-marketing-teams)
+- [Reason to Buy](../concepts/reason-to-buy.md)
 - [Solutions](./README.md)

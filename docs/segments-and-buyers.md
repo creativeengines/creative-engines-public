@@ -2,7 +2,7 @@
 title: "Segments and buyers – who the brand is talking to"
 description: "How to generate a brand's segments in Creative Engines, rank them by tier, check the evidence behind each, read the functional jobs, and generate, edit and validate the brand's buyer profiles."
 status: Current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, segments, buyers, buyer-profiles, mindsets, functional-jobs, evidence, tiers, abcn, voice-of-customer, audience]
 ---
@@ -178,7 +178,7 @@ illustrative avatar – an AI-generated picture of a fictional person, used as t
 tell apart. The profiles are not tied to a segment; read them as first hypotheses about who buys, and correct them
 from what you know about real customers.
 
-## View, edit and validate a buyer profile
+## View, edit and confirm a buyer profile
 
 **Steps**
 
@@ -270,6 +270,6 @@ profiles are generated, scored, prioritized or improved, or which sources the re
 - [Documentation home](./README.md)
 - [Narratives](./narratives.md)
 - [Buyability Preflight](./buyability-preflight.md)
-- [Mindset Intelligence concept](../concepts/mindset-intelligence.md)
+- [Segments and the buyers inside them – the concept](../concepts/segments-and-buyers.md)
 - [Reason to Buy](../concepts/reason-to-buy.md)
 - [Segments](../segments/README.md)

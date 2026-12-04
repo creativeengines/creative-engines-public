@@ -2,7 +2,7 @@
 title: "Getting started – your account, your organization, your first brand"
 description: "How to start with Creative Engines: signing up and signing in, naming your organization, inviting colleagues, creating a brand, a worked first day, and how the workspace and the chat work."
 status: Current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 audience: [users, buyers, ai-assistants]
 tags: [docs, getting-started, trial, sign-up, organization, members, brand, workspace, chat, memory]
 ---
@@ -22,6 +22,10 @@ first; and what material to have ready before the first run.
 ## Start with a trial
 
 **Where:** the public site, creativeengines.ai, leads to sign-up at app.creativeengines.ai/signup.
+
+**What it gives.** 7 days with every function open, for your own brand and one more brand. No card is asked to start,
+and free credits are included. After the trial, Pay as You Grow continues by card, month to month: $100 a month covers
+two brands, and each further brand adds $50 ([pricing](https://creativeengines.ai/pricing/)).
 
 **Steps**
 
@@ -191,4 +195,4 @@ logic or configuration steps that a user does not see.
 - [Brand Knowledge](./brand-knowledge.md)
 - [Segments and buyers](./segments-and-buyers.md)
 - [Prospect Brands](./prospect-brands.md)
-- [Strategy-to-Content Pipeline](../concepts/strategy-to-content-pipeline.md)
+- [The research-to-content chain](../concepts/research-to-content-chain.md)

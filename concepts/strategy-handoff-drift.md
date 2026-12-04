@@ -1,8 +1,8 @@
 ---
 title: "Strategy Handoff Drift"
-description: "Strategy handoff drift is the loss of approved strategy as work passes from the people who hold it into briefs, drafts, channels and AI tools – what causes it, why cheap production made it worse, what it costs an agency, an in-house team and a founder, and why the fix has to live at generation time."
+description: "Strategy handoff drift is the loss of approved strategy as work passes from the people who hold it into briefs, drafts, channels and AI tools – what causes it, why cheap production made it worse, what it costs an agency, an in-house team and a fractional CMO or freelancer, and why the fix has to live at generation time."
 status: Current
-last_updated: 2026-08-15
+last_updated: 2026-12-04
 audience: [agencies, buyers, users, ai-assistants]
 tags: [concepts, strategy-handoff-drift, cost-of-inaction, narrative-consistency, agencies, creative-engines]
 ---
@@ -31,9 +31,9 @@ Strategy lives in decks, calls, client history and senior judgment, while execut
 
 Drift is not new. What changed is the economics on either side of it: producing content became close to free, while the audience's willingness to respond kept falling. The gap between those two lines is where drift now does its damage.
 
-> The figures below were opened at their primary sources and verified on 2026-08-14. Numbers date. The current version of this argument, with the figures the company stands behind today, is on the [Creative Engines website](https://creativeengines.ai).
+> The figures below were opened at their primary sources; each carries its source. Numbers date. The current version of this argument, with the figures the company stands behind today, is on the [Creative Engines website](https://creativeengines.ai).
 
-**Production went to near-zero.** A second of generated video lists at **$0.10** on OpenAI's developer pricing – Sora 2, 720p, standard tier. Batch processing takes it to $0.05 per second; the higher 1080p tier runs to $0.70. Google's Gemini API lists Veo 3 Standard with audio at $0.40 per second – a different tier structure, the same order of magnitude. These are list prices for a single generation, and a finished asset takes several passes, so the true cost of usable work is a multiple of the figure. The point is not the exact number. It is that the cost of *making* something stopped being the constraint – so the scarce input is no longer the skill to produce a thing, it is the grounds for deciding what to say. And grounds are precisely what does not survive a handoff unless they are attached to the work as openable sources rather than held in someone's memory.
+**Production went to near-zero.** The cost of generating text, images and video kept falling, and a finished asset now costs a fraction of what it did. The point is not an exact number. It is that the cost of *making* something stopped being the constraint – so the scarce input is no longer the skill to produce a thing, it is the grounds for deciding what to say. And grounds are precisely what does not survive a handoff unless they are attached to the work as openable sources rather than held in someone's memory.
 
 The trend under the price is steeper than the price itself. *The Price of Progress: Price Performance and the Future of AI* (arXiv 2511.23455, March 2026), built on Artificial Analysis and Epoch AI data, finds that the price of reaching a given level of benchmark performance has fallen roughly **5× to 10× per year** across knowledge, reasoning, maths and software-engineering benchmarks. The same paper records a countertrend worth stating: running the newest frontier models is getting *more* expensive, 3× to 18× per year, as models grow and reasoning demands rise. Both are true. Capability that was expensive last year is cheap this year, while the leading edge keeps costing more.
 
@@ -43,7 +43,7 @@ If every team has the same production capability, output volume cannot be the di
 
 **And the open web filled up.** Graphite sampled 55,400 English-language URLs from Common Crawl and classified roughly **half of new articles published in the first quarter of 2026 – 49.9% – as mostly AI-generated**, a share that has hovered around half since early 2025. Worth weighing: this is a detector's classification, not a disclosure, and it measures the web at large rather than marketing specifically. Read carefully, it is not a scandal – it is a description of the room a brand now publishes into. It changes what counts as a passing grade: when half the room is machine-made, "this reads fine" no longer distinguishes anything. The only check that still separates a brand's piece from the room's average is knowing that it lands with a specific buyer, established before publication rather than inferred from the numbers afterwards.
 
-**The audience is responding less.** Socialinsider's 2026 social media benchmarks record a **62% year-over-year fall in likes on X**, and the decline is not confined to one platform: TikTok's engagement rate by followers fell from 3.70% to **2.60%**, a 10% drop, with comments down 24%; Instagram likes fell 15% and comments 20%; Facebook views fell 17%; X's engagement rate went from 0.13% to 0.10%. Worth weighing: Socialinsider sells social analytics, so a declining-engagement story also markets its product, and per-platform sample sizes are not published. Likes are a shallow measure on their own, which is why the pattern across platforms matters more than any single figure.
+**The audience is responding less.** Socialinsider's 2026 social media benchmarks record a **62% year-over-year fall in likes on X**. Worth weighing: Socialinsider sells social analytics, so a declining-engagement story also markets its product, and per-platform sample sizes are not published. Likes are a shallow measure on their own.
 
 The consequence is arithmetic. When each piece earns less, the cost of a piece that misses rises against everything else a team could have published instead. Testing a message before it ships stops being a refinement anyone can postpone.
 
@@ -67,7 +67,7 @@ Drift rarely produces a crisis. It produces a slow, deniable decline, and it lan
 
 **For an in-house team.** Volume goes up while distinctiveness goes down, until the brand's content is interchangeable with the category's. Senior people spend their weeks rewriting instead of deciding. Because nothing compounds, the budget conversation turns into an activity report – pieces shipped, campaigns launched – rather than evidence that the team's judgment was worth funding. The hardest part is that each individual asset passes review; the failure is only visible in aggregate, and by then it is a year of spend.
 
-**For a founder.** More activity inherits the same unexamined premise. A message that was never tested gets multiplied across channels, contributors and ad spend, and the multiplication is what makes it expensive – the cost of being wrong scales with the effort spent being wrong efficiently. The founder's own voice, usually the actual asset, gets averaged toward the category mean by every hand it passes through.
+**For a fractional CMO or freelancer.** More activity inherits the same unexamined premise. A message that was never tested gets multiplied across channels, contributors and ad spend, and the multiplication is what makes it expensive – the cost of being wrong scales with the effort spent being wrong efficiently. Each client's own voice, usually the actual asset, gets averaged toward the category mean by every hand and every chat it passes through, and the operator is the only one who notices.
 
 The common thread: none of these show up as a single bad decision anyone could point at. That is what makes drift worth naming.
 
@@ -89,7 +89,7 @@ The reasoning survived if the production work can still answer:
 
 ## How Creative Engines answers it
 
-The three-step plan is the answer to the three directions drift runs. **Ground** keeps the strategy attached to the brand's own material and to buyer evidence a reader can open, so a handoff inherits sources rather than someone's recollection. **Test** puts a message in front of [synthetic Mindsets](./test-before-you-publish.md) before it ships, so a piece that has drifted is caught in rehearsal. **Publish** produces from the approved direction with a person approving what represents the brand.
+Research. Write. Test. Publish. is the answer to the directions drift runs. **Research** keeps the strategy attached to the brand's own material and to buyer evidence a reader can open, so a handoff inherits sources rather than someone's recollection. **Write** starts every draft from the brand's records – its buyers, its narrative, its voice and its rules – instead of from someone's memory of them. **Test** has a [simulated buyer](./test-before-you-publish.md) from one of the brand's segments read a message before it ships, so a piece that has drifted is caught in rehearsal. **Publish** plans the approved work by channel and topic, with a person approving what represents the brand.
 
 None of that removes the human. It removes the requirement that a specific human be in the room every time.
 
@@ -103,8 +103,8 @@ This page describes a public buyer problem and the shape of the product's answer
 - [The value that compounds](./compounding-value.md)
 - [Strategy-grounded content](./strategy-grounded-content.md)
 - [Reason to Buy](./reason-to-buy.md)
-- [Multi-Agent Creative Department](./multi-agent-creative-department.md)
-- [Strategy-to-Content Pipeline](./strategy-to-content-pipeline.md)
+- [One assembled methodology](./assembled-methodology.md)
+- [The research-to-content chain](./research-to-content-chain.md)
 - [The Methodology Base](./methodology-base.md)
 - [Brand voice](./brand-voice.md)
 - [How marketing really works](./how-marketing-really-works.md)

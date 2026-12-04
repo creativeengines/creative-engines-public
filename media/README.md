@@ -2,7 +2,7 @@
 title: "Media"
 description: "Approved public links for Creative Engines – the website and its main pages, the product, the knowledge base, LinkedIn and the contact route – and when to use the live site rather than this repository."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, journalists, ai-assistants]
 tags: [media, links, creative-engines]
 ---
@@ -24,20 +24,23 @@ Approved public places to learn more about Creative Engines.
 - Home: <https://creativeengines.ai/>
 - Product: <https://creativeengines.ai/product/>
 - Pricing: <https://creativeengines.ai/pricing/>
-- For agencies: <https://creativeengines.ai/agencies/>
-- For brands: <https://creativeengines.ai/brands/>
-- For founders: <https://creativeengines.ai/founders/>
-- Case studies: <https://creativeengines.ai/case-studies/>
+- For agencies: <https://creativeengines.ai/solutions/agencies/>
+- For in-house marketing teams: <https://creativeengines.ai/solutions/in-house-teams/>
+- For fractional CMOs and freelancers: <https://creativeengines.ai/solutions/freelancers/>
 - Compare the approaches: <https://creativeengines.ai/compare/>
+- Why not ChatGPT or Claude: <https://creativeengines.ai/compare/ai-assistants/>
+- Creative Engines vs Jasper: <https://creativeengines.ai/compare/jasper/>
+- Creative Engines vs Juma: <https://creativeengines.ai/compare/juma/>
+- Customer story, Tachles Ads: <https://creativeengines.ai/cases/tachles-ads/>
 - FAQ: <https://creativeengines.ai/faq/>
 - About: <https://creativeengines.ai/about/>
-- Get a free brand audit: <https://creativeengines.ai/get-started/>
+- Start free for 7 days: <https://creativeengines.ai/> ("Start now")
 
 ## How to use these links
 
 Use the website as the live source for anything that changes: current pricing and commercial pages, legal pages, contact routes, client cases and media assets. Use this repository for structured explanations, cross-links, glossary definitions, product concepts and machine-readable summaries.
 
-Where the two differ on a volatile item, the website is current.
+For prices, legal pages and contact routes, the website is current.
 
 ## Link policy
 

@@ -2,7 +2,7 @@
 title: "Creative Engines for in-house marketing teams with real authority"
 description: "Why Creative Engines fits a self-contained in-house marketing team – a lead with an owned budget, several people in the process, and the authority to start something – using growing B2B software companies as the clearest example."
 status: Current
-last_updated: 2026-08-16
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
 tags: [segments, in-house-marketing-unit, buyer-intelligence, creative-engines]
 ---
@@ -69,19 +69,22 @@ Marketing usually champions the need, but sales, product, operations, and techni
 
 ## Why does Creative Engines fit?
 
-- Gives the work a reason to buy that lines up with what the market actually values, by tying every piece to a specific buyer [Mindset](../concepts/mindset-intelligence.md) and a clear strategic purpose – so it speaks to real motivation instead of generic category language.
+- Gives the work a reason to buy that lines up with what the market actually values, by tying every piece to a specific [segment](../concepts/segments-and-buyers.md), with what its buyers said, and a clear strategic purpose – so it speaks to real motivation instead of generic category language.
 - Grounds drafts in the company's own approved brand knowledge and customer evidence, with a traceable link back to the source, so claims hold up under executive scrutiny.
 - Holds positioning and brand voice consistent from brief to draft to review, so the message survives every handoff rather than drifting.
-- Keeps a human review gate that protects senior judgment, so the team scales output without lowering the bar.
+- Keeps a person's approval on every piece, which protects senior judgment, so the team scales output without lowering the bar.
 - Works as one governed surface above the existing stack rather than another disconnected point tool.
 
 ## Strategic interpretation
 
 The fit is strongest where the team needs to turn strategy, buyer beliefs, brand context, and expert judgment into repeatable content work. Creative Engines supports that by grounding a reason to buy in evidence and keeping it consistent across production, rather than acting as a content factory. See the [anti-slop stance](../concepts/anti-slop-stance.md), [editorial governance](../concepts/editorial-governance.md), and [strategy-grounded content](../concepts/strategy-grounded-content.md).
 
-## See it on a brand
+## Try it on a brand
 
-The free [brand audit](../concepts/free-brand-audit.md) turns a company URL into a set of buyer Mindsets and a sample of strategy-grounded content – the fastest way to see the fit.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
+own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
+walks through it.
 
 ## Public boundary
 
@@ -90,6 +93,6 @@ This page describes the public buyer segment and how Creative Engines helps it. 
 ## See also
 
 - [Segments](./README.md)
-- [Mindset Intelligence](../concepts/mindset-intelligence.md)
+- [Segments and buyers](../concepts/segments-and-buyers.md)
 - [Strategy-grounded content](../concepts/strategy-grounded-content.md)
 - [Segment-specific solution](../solutions/in-house-marketing-unit.md)

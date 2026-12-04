@@ -2,15 +2,15 @@
 title: "Creative Engines documentation"
 description: "The Creative Engines user documentation: how the product is laid out, the order a new user meets it, and one page per part of the product – what to click, what to enter, and what you get back."
 status: Current
-last_updated: 2026-11-28
+last_updated: 2026-12-04
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, user-documentation, how-it-works, product-map, creative-engines]
 ---
 
 # Creative Engines documentation
 
-Creative Engines is a marketing platform that helps a marketer, an agency or a founder go from a brand's website to
-content its buyers understand: who buys and why, the stories that move them, the voice the brand speaks in, and the
+Creative Engines is a strategic marketing platform that helps an agency, an in-house marketing team or a fractional
+CMO or freelancer go from a brand's website to content and ads its buyers understand: who buys and why, the stories that move them, the voice the brand speaks in, and the
 posts, articles, emails and carousels written from all of that. These pages describe the product from the user's
 side – where you go, what you click, what you enter and what you get back. They describe what you see and do. They do
 not describe how the platform works inside.
@@ -30,7 +30,7 @@ You sign in at app.creativeengines.ai. The left menu holds the sections of one b
 |---|---|---|
 | Dashboard | the brand's dashboard – the page reads **Dashboard coming soon** | [Coming soon](./coming-soon.md) |
 | Brand DNA | Overview · Documents · Segments · Offers · Narratives · Brand Voices | [Brand DNA and offerings](./brand-dna.md), [Brand Knowledge](./brand-knowledge.md), [Segments and buyers](./segments-and-buyers.md), [Narratives](./narratives.md), [Brand Voices](./brand-voices.md) |
-| Strategy | Channels · GTM Strategies | [Coming soon](./coming-soon.md) for Channels – the page reads **Publishing channels coming soon**; [GTM strategy](./gtm-strategy.md) |
+| Strategy | Channels · GTM Strategies · Rubrics · Content Grid · Calendar | [Coming soon](./coming-soon.md) for Channels – the page reads **Publishing channels coming soon**; [GTM strategy](./gtm-strategy.md); [Content Distribution](./content-distribution.md) |
 | Content | Preflights · Content | [Buyability Preflight](./buyability-preflight.md), [Creative Studio](./creative-studio.md) |
 
 Above the menu sits the brand switcher. Each brand is a sealed workspace: what you load, generate and write for one
@@ -58,10 +58,12 @@ records; a chat makes and changes them.
 8. [Creative Studio](./creative-studio.md) – the chat where content is briefed, researched, written, reviewed and
    saved, and the library that keeps it.
 9. [Buyability Preflight](./buyability-preflight.md) – a simulated reader from one of the brand's segments reads a
-   message before it ships; the Generic Patterns Check finds worn wording.
-10. [Prospect Brands](./prospect-brands.md) – a form on your own website that opens a prospective client's brand
+   message before it ships and lists the worn patterns in its wording.
+10. [Content Distribution](./content-distribution.md) – content pillars, the content grid, the calendar and the status
+    of every piece; downloading the approved piece to post it.
+11. [Prospect Brands](./prospect-brands.md) – a form on your own website that opens a prospective client's brand
     as a workspace and sends the prospect a preview of their brand.
-11. [Coming soon](./coming-soon.md) – what is announced in the product and not yet available.
+12. [Coming soon](./coming-soon.md) – what is announced in the product and not yet available.
 
 ## The pages
 
@@ -75,7 +77,8 @@ records; a chat makes and changes them.
 | [brand-voices.md](./brand-voices.md) | The official voice in one click, a voice from a speaker's own texts, the voice card, changing a voice, how the agent picks a voice |
 | [gtm-strategy.md](./gtm-strategy.md) | The GTM Strategies page, a strategy's Overview, Media Mix and Timeline |
 | [creative-studio.md](./creative-studio.md) | The brief in the chat, what the agent reads before it writes, the content library and its cards, carousels, branded graphics, short video clips, checks on a finished text |
-| [buyability-preflight.md](./buyability-preflight.md) | Starting a Preflight, the statement-by-statement flags, the whole-text verdicts, the Generic Patterns Check, the Preflights list |
+| [buyability-preflight.md](./buyability-preflight.md) | Starting a Preflight, the statement-by-statement flags, the whole-text verdicts, the worn patterns on their own, the Preflights list |
+| [content-distribution.md](./content-distribution.md) | Content pillars (rubrics), the content grid, the calendar in two views, status and approval, posting an approved piece |
 | [prospect-brands.md](./prospect-brands.md) | The website form and the form snippet, the list of submissions, the preview each prospect receives |
 | [coming-soon.md](./coming-soon.md) | Channel setup, content metrics and the dashboard |
 
@@ -96,7 +99,7 @@ them. Segments say who buys and why. Narratives say what the brand tells each se
 it and how. The go-to-market plan says where and how often. The chat then writes each piece for one
 segment, one narrative, one voice and one channel; a reader from that segment can read it before you approve it; and
 you download the approved piece and post it. For the reasoning behind this order, see the
-[Strategy-to-Content Pipeline](../concepts/strategy-to-content-pipeline.md).
+[The research-to-content chain](../concepts/research-to-content-chain.md).
 
 ## Data ownership and isolation
 

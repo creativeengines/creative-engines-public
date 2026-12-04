@@ -1,8 +1,8 @@
 ---
 title: "The value that compounds – why the work gets stronger over time"
-description: "Explains how Creative Engines' value compounds over time as a brand's accumulated context, editorial governance, and campaign feedback make each content cycle stronger and cheaper than the last."
+description: "Explains how Creative Engines' value compounds over time as a brand's accumulated context, rules and what each round teaches make the next content cycle start better informed."
 status: Current
-last_updated: 2026-08-13
+last_updated: 2026-12-04
 audience: [buyers, partners, ai-assistants]
 tags: [concepts, compounding-value, system-of-record, governance, brand-truth, creative-engines]
 ---
@@ -13,11 +13,11 @@ A brand adopts Creative Engines for the painkiller: a reason buyers pick it, pro
 
 ## What compounds
 
-As a brand works in Creative Engines, its truth accumulates in one place – Brand DNA, narrative, the audience and Mindset model, and the editorial standards every output is checked against – and three kinds of value build on top of it:
+As a brand works in Creative Engines, its truth accumulates in one place – Brand DNA, narratives, the segments and their buyers, the brand's rules and voices – and three kinds of value build on top of it:
 
 - **One place the brand's thinking lives.** Strategic context stops scattering across decks and inboxes and starts living in one governed place the team and any collaborating agency both work from. Nobody has to reconstruct the strategy for the next brief – the reasoning is already there, and every new piece of work makes the shared context richer.
-- **A gate the brand can trust.** Every output is checked against the brand's own truth before it ships, so a senior stakeholder gets an audit trail and accountability rather than a leap of faith. The more the brand publishes, the more that governed consistency is worth: the voice holds, the claims hold, the position holds.
-- **Content that learns.** Observed performance patterns across messages and buyer-types feed into the marketer's next planning cycle, so each round starts with accumulated evidence rather than a blank page.
+- **A gate the brand can trust.** Every draft is written from the brand's own records and names the ones it used, and a person approves it before it ships, so a senior stakeholder gets accountability rather than a leap of faith. The more the brand publishes, the more that governed consistency is worth: the voice holds, the claims hold, the position holds.
+- **Content that learns.** What each round teaches – which messages held up in a Preflight, which narratives the team kept, which segments it ranked out – feeds the marketer's next planning cycle, so each round starts from accumulated evidence rather than a blank page. Metrics on published content are [coming soon](../docs/coming-soon.md#metrics-on-published-content).
 
 ## Why it matters to the buyer
 
@@ -41,7 +41,7 @@ This page explains, at a client level, how value accumulates over time. It does 
 - [Reason to Buy](./reason-to-buy.md)
 - [Editorial governance](./editorial-governance.md)
 - [Brand voice](./brand-voice.md)
-- [Strategy-to-Content Pipeline](./strategy-to-content-pipeline.md)
+- [The research-to-content chain](./research-to-content-chain.md)
 - [Anti-slop stance](./anti-slop-stance.md)
 - [Attention Journey](./attention-journey.md)
 - [Concepts](./README.md)
