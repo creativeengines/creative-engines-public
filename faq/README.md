@@ -202,7 +202,7 @@ guaranteed rankings or AI citations.
 ## Price and getting started
 
 ### Can I try Creative Engines before committing?
-**Yes. Sign up and start free for 7 days with every function open, for your own brand and one more.** No card is
+**Yes. Sign up and start free for 7 days with every function open, for one brand – your own or a client's.** No card is
 asked, and free credits are included. Sign up at [creativeengines.ai](https://creativeengines.ai/).
 
 ### What does Creative Engines cost?

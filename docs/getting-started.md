@@ -23,7 +23,7 @@ first; and what material to have ready before the first run.
 
 **Where:** the public site, creativeengines.ai, leads to sign-up at app.creativeengines.ai/signup.
 
-**What it gives.** 7 days with every function open, for your own brand and one more brand. No card is asked to start,
+**What it gives.** 7 days with every function open, for one brand – your own or a client's. No card is asked to start,
 and free credits are included. After the trial, Pay as You Grow continues by card, month to month: $100 a month covers
 two brands, and each further brand adds $50 ([pricing](https://creativeengines.ai/pricing/)).
 

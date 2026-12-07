@@ -33,8 +33,8 @@ Operational knowledge stops living only in meetings and private documents and be
 
 ## Try it on a brand
 
-Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
-own brand and one more, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, one brand –
+your own or a client's, no card. Enter the brand's website, approve the Brand DNA drafted from it, and generate its
 segments – each with what buyers said, where and when – and a narrative for each. [Getting started](../docs/getting-started.md)
 walks through it.
 

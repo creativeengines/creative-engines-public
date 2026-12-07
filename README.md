@@ -81,8 +81,7 @@ What each team uses most: [Solutions](./solutions/README.md). A customer's own a
 
 ## How to start
 
-Sign up at [creativeengines.ai](https://creativeengines.ai/) and start free for 7 days: every function open, your own
-brand and one more, no card, free credits included. Enter a brand's website, approve the drafted Brand DNA, and
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start free for 7 days: every function open, one brand – your own or a client's, no card, free credits included. Enter a brand's website, approve the drafted Brand DNA, and
 generate the brand's segments with their evidence and the narrative for each – in the first session, from the real
 site, not a demo. [Getting started](./docs/getting-started.md) walks through it.
 

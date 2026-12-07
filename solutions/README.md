@@ -41,7 +41,7 @@ Each solution page has a companion [segment page](../segments/README.md) that de
 
 ## How Creative Engines shows up for every team
 
-- **The way in is sign-up and a 7-day trial** – every function open, your own brand and one more, no card. Enter a
+- **The way in is sign-up and a 7-day trial** – every function open, one brand – your own or a client's, no card. Enter a
   brand's website, approve the drafted Brand DNA, and generate the brand's segments with their evidence and a
   narrative for each. See [Getting started](../docs/getting-started.md).
 - **Buyer understanding comes with its evidence.** Each [segment](../concepts/segments-and-buyers.md) is a buying

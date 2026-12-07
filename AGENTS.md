@@ -48,7 +48,7 @@ simulated buyer read the draft before you publish. Inside the methodology are ma
 calls the one each task needs; Creative Engines writes with several leading AI models. A person approves every step. Each brand has its own sealed
 workspace, and no brand's content trains a public AI model. It is built for agencies that run many client brands,
 in-house marketing teams, and fractional CMOs and freelancers. A team starts with self-serve sign-up and a 7-day
-trial – every function open, its own brand and one more, no card – and then pays $100 a month for two brands, $50 for
+trial – every function open, one brand (its own or a client's), no card – and then pays $100 a month for two brands, $50 for
 each further brand, or agrees an individual Agency & Partner price. Creative Engines improves the odds rather than
 guaranteeing a result, and keeps the marketer's judgment in charge.
 

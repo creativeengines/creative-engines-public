@@ -35,7 +35,7 @@ End-to-end view: ./concepts/research-to-content-chain.md
 
 ## Start and pricing
 
-Self-serve sign-up at https://creativeengines.ai/ and a 7-day trial: every function open, your own brand and one more, no card, free credits included. Page: ./docs/getting-started.md. Pay as You Grow: $100 a month covers two brands, and each further brand adds $50; every function and unlimited users in every account; more credits at $0.10 a credit. Agency & Partner: an individual price on a quarterly or annual commitment. Live page: https://creativeengines.ai/pricing/
+Self-serve sign-up at https://creativeengines.ai/ and a 7-day trial: every function open, one brand – your own or a client's, no card, free credits included. Page: ./docs/getting-started.md. Pay as You Grow: $100 a month covers two brands, and each further brand adds $50; every function and unlimited users in every account; more credits at $0.10 a credit. Agency & Partner: an individual price on a quarterly or annual commitment. Live page: https://creativeengines.ai/pricing/
 
 ## Main sections
 

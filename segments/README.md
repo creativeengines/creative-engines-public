@@ -71,8 +71,8 @@ in an agent environment – are described on [When another route fits better](..
 
 ## Try it on a brand
 
-Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, your
-own brand and one more, no card. [Getting started](../docs/getting-started.md) walks through the first day.
+Sign up at [creativeengines.ai](https://creativeengines.ai/) and start the 7-day trial: every function open, one brand –
+your own or a client's, no card. [Getting started](../docs/getting-started.md) walks through the first day.
 
 ## Public boundary
 
