@@ -2,7 +2,7 @@
 title: "Buyability Preflight – read a message with the buyers' eyes before it ships"
 description: "How to run a Buyability Preflight in the Creative Engines chat, read its statement-by-statement flags and its whole-text verdicts, read the worn patterns in its wording, also on their own, and find every background run on the Preflights page."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, buyability-preflight, buyability, worn-patterns, simulated-buyers, objections, worn-phrasing, preflights, narratives, chat]
 ---
@@ -29,8 +29,10 @@ sharp message is really for; and how far to clean a text of stock wording.
 - In a narrative's **Improve** chat, the agent's first report offers both, for a narrative that has statements.
 - Content → **Preflights** lists the brand's background runs, these checks among them.
 
-Neither check runs by itself: it runs when you ask for it in the chat, or accept the offer in a narrative's Improve
-chat.
+On a text of your own, neither check runs by itself: it runs when you ask for it in the chat, or accept the offer in a
+narrative's Improve chat. Every piece the [Creative Studio](./creative-studio.md) makes passes both on its way to you:
+the worst worn patterns are fixed before you see the piece, and a reader from the piece's Segment leaves its notes
+beside it.
 
 ## Run a Buyability Preflight
 

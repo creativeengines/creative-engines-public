@@ -2,7 +2,7 @@
 title: "One assembled methodology"
 description: "Creative Engines carries one methodology from buyer research to the approved piece: many tested methods inside, an agent that calls the one each task needs, several leading AI models, a simulated buyer's read and a person's approval."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [buyers, users, partners, ai-assistants]
 tags: [concepts, methodology, tested-methods, creative-studio, ai-models, anti-slop, creative-engines]
 ---
@@ -26,7 +26,7 @@ simulated buyer from one of the brand's segments read it statement by statement 
 wording. It shows where a buyer stops; it never forecasts how a piece will convert. A person approves every piece.
 
 The piece can be a long-form article, a social post or thread, a multi-slide carousel with its branded pictures, a
-banner, a newsletter or a mail, landing-page copy, a case study, or a short silent video clip animated from images –
+banner, a newsletter or a mail, landing-page copy, a case study, or the script of a story, a reel, a video or a slide deck –
 in the brand's language, or in another language when the brief names one. See [Creative Studio](../docs/creative-studio.md).
 
 ## Why it matters

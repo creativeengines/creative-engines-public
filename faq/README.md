@@ -1,7 +1,7 @@
 ---
 title: "Creative Engines FAQ – the skeptic's questions, answered"
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [buyers, users, agencies, partners, ai-assistants]
 description: "Straight answers about what Creative Engines is, who it is for, what buyability, a Buyability Preflight and a Buyability Index are, how it differs from ChatGPT, AI writing tools and do-it-yourself agent setups, how it keeps brand data apart, what it costs and how to start."
 tags: [faq, questions, answers, buyability, buyability-preflight, buyability-index, pricing, trial, objection-handling, ai-marketing-platform, creative-engines]
@@ -185,7 +185,9 @@ session, on the real site, not a demo. [Getting started](../docs/getting-started
 See [Content Distribution](../docs/content-distribution.md).
 
 ### Can Creative Engines make pictures and video?
-**Yes.** Banners and carousels in the brand's colors and logo, and short video clips animated from still images. See
+**Pictures, yes; footage, as a script.** Banners and carousels are drawn in the brand's colors and logo. For a story,
+a reel, a video or a slide deck the Creative Studio writes the script – the words on screen, what is in each frame or
+slide, the call to action – and the footage or the slides are made by a person or another tool. See
 [Creative Studio](../docs/creative-studio.md).
 
 ### Does Creative Engines connect to my CRM or ad account?
