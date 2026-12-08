@@ -2,7 +2,7 @@
 title: "Brand Voices – who the brand speaks as, and how each speaker sounds"
 description: "How to create the official Brand Voice in Creative Engines in one click, build a voice from a speaker's own texts, read and change the voice card, and how the agent picks the voice a piece is written in."
 status: Current
-last_updated: 2026-11-28
+last_updated: 2026-12-08
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, brand-voices, brand-voice, official-voice, speaker, tone-of-voice, typography, rhythm, writing-patterns, founder-voice]
 ---
@@ -70,7 +70,8 @@ Click a card. The header carries the name, the **Official** mark, the language a
 - **Rhythm** – measured values shown as scales: reading ease, sentence length, the share of short and of long
   sentences, paragraph length, the share of one-sentence paragraphs, and how often the speaker reaches for a writing
   pattern. A small tick on each scale marks the language's average. Reading ease is shown only for languages where it
-  can be measured. Before any text is analyzed, the scales show the language's average, with a note.
+  can be measured. Before any text is analyzed, the scales show the language's average, with a note. A measure the
+  voice does not hold yet is an empty scale marked *Not enough to tell yet*; drag it to set a value.
 - **Writing patterns** – one list: the writing techniques the speaker reaches for most come first, and the ones the
   voice never uses come last, in red. Each line shows how often the speaker uses the technique; change it on the bar,
   or remove the line with its cross. Hover over the **(i)** next to a name to read what the technique is.
@@ -98,7 +99,10 @@ is. A voice made before Brand Voices carries the mark **earlier format**: keep u
 
 ## What the agent does with voices
 
-It takes the voice you name, otherwise the official one. When a piece is in another language, it takes the named
+For a piece of content, the Brief names the speaker, and the piece is written in that speaker's voice. A brand with one
+speaker needs no question; a speaker with no voice yet gets the offer to build one in the chat before anything is
+written ([Creative Studio](./creative-studio.md)). For anything else it writes in the chat, it takes the voice you
+name, otherwise the official one. When a piece is in another language, it takes the named
 speaker's voice in that language; with no speaker named, the brand's voice in that language when there is exactly one;
 otherwise the official voice, and it says that it writes in another language. Ask it which voices the brand has and
 how one of them writes, and it answers from the cards.
@@ -112,7 +116,7 @@ company voice were copied to this card when it was created.
 ## Questions users ask
 
 - *Can I make the brand speak as the founder?* Yes. Create a voice for the founder from the founder's own texts and
-  name it in the brief; with no voice named, the agent takes the brand's official voice.
+  name the founder as the speaker in your request.
 - *How many texts does a voice need?* At least 12 texts and 2,000 words in all. The official voice in one click needs
   none, and is a supposition until you give it texts.
 - *We already have a tone-of-voice guide.* Paste it into the voice's **Improve** chat. The agent writes each rule into

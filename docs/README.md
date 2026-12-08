@@ -2,7 +2,7 @@
 title: "Creative Engines documentation"
 description: "The Creative Engines user documentation: how the product is laid out, the order a new user meets it, and one page per part of the product – what to click, what to enter, and what you get back."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, user-documentation, how-it-works, product-map, creative-engines]
 ---
@@ -76,7 +76,7 @@ records; a chat makes and changes them.
 | [narratives.md](./narratives.md) | Generating narratives from segments, offers or your own text, the narrative card, Improve, search demand, the brand's rules |
 | [brand-voices.md](./brand-voices.md) | The official voice in one click, a voice from a speaker's own texts, the voice card, changing a voice, how the agent picks a voice |
 | [gtm-strategy.md](./gtm-strategy.md) | The GTM Strategies page, a strategy's Overview, Media Mix and Timeline |
-| [creative-studio.md](./creative-studio.md) | The brief in the chat, what the agent reads before it writes, the content library and its cards, carousels, branded graphics, short video clips, checks on a finished text |
+| [creative-studio.md](./creative-studio.md) | What the Studio makes, the Brief you agree to in one step, the material a piece stands on, the checks before you see it, the notes beside it, corrections in your words, where a fact came from, the content library |
 | [buyability-preflight.md](./buyability-preflight.md) | Starting a Preflight, the statement-by-statement flags, the whole-text verdicts, the worn patterns on their own, the Preflights list |
 | [content-distribution.md](./content-distribution.md) | Content pillars (rubrics), the content grid, the calendar in two views, status and approval, posting an approved piece |
 | [prospect-brands.md](./prospect-brands.md) | The website form and the form snippet, the list of submissions, the preview each prospect receives |

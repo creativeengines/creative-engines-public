@@ -2,7 +2,7 @@
 title: "Content Distribution – from draft to published, on schedule"
 description: "How to plan a brand's content in Creative Engines: content pillars (rubrics), the content grid, the calendar in its production and publishing views, the status every piece carries, and posting the approved piece's package."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, content-distribution, rubrics, content-pillars, content-grid, calendar, content-status, publishing, multilingual]
 ---
@@ -62,7 +62,8 @@ Configure rubrics and content grid first.**
 On the content item's card, **Status** is a field you set: **Draft**, **Ready**, **Approved** or **Published**. A new
 piece from the chat starts as a draft and stays one until you approve it. Use the field for your team's own review –
 for example **Ready** when the piece is finished, **Approved** when the person responsible has signed it off,
-**Published** once it is out. When a piece is not right, say so in the chat and the agent rewrites it.
+**Published** once it is out. When a piece is not right, say what to change in the chat and the Creative Studio corrects it; when you say it is in
+order, its status becomes **Ready**.
 
 ## Posting an approved piece
 

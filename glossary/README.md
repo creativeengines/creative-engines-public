@@ -2,7 +2,7 @@
 title: "Glossary"
 description: "A public glossary defining Creative Engines' recurring terms – from Brand DNA, segments, buyer profiles and simulated buyers to buyability, Narrative, UVP and AIDAL – covering audience, strategy, and content production concepts."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [buyers, users, contractors, ai-assistants]
 tags: [glossary, definitions, creative-engines]
 ---
@@ -55,7 +55,7 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Content item** - One piece of content in the product – a post, a carousel, a banner, a video, an article – with a Status the team sets: Draft, Ready, Approved, Published. See [Content Distribution](../docs/content-distribution.md).
 
-**Creative Studio** - The product area where strategy and context are turned into content drafts and editorial assets. See [Creative Studio](../docs/creative-studio.md).
+**Creative Studio** - The product area where a piece of content is made: a Brief agreed with you, material the piece stands on, checks before you see it, and corrections in your own words. See [Creative Studio](../docs/creative-studio.md).
 
 **Creative tactics catalog** - A structured set of creative moves used to help content avoid obvious category language and produce more specific ideas.
 

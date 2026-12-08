@@ -2,7 +2,7 @@
 title: "Creative Engines Public Knowledge Base"
 description: "Introduces Creative Engines, a strategic marketing platform for agencies and marketing teams: the problem it exists against, the seven modules grouped as Research, Write, Test, Publish, who it is for, how to start, and links to every section."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [buyers, users, partners, investors, contractors, ai-assistants]
 tags: [creative-engines, public-knowledge-base, product-overview, documentation]
 ---
@@ -59,7 +59,7 @@ message, broken down by segment. It reads a message, not a brand, and it is a mo
 response, conversion or revenue. See [Buyability Preflight](./docs/buyability-preflight.md) and
 [Test before you publish](./concepts/test-before-you-publish.md).
 
-**Publish.** Posts, carousels, banners, short video and ad copy go on one calendar, by channel and by topic. Nothing is
+**Publish.** Posts, carousels, banners, articles, emails and ad copy go on one calendar, by channel and by topic. Nothing is
 marked ready before you say yes. See [Content Distribution](./docs/content-distribution.md).
 
 **Then it loops.** What the work teaches feeds the next round of segments, narratives and content. Metrics on

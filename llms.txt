@@ -2,7 +2,7 @@
 title: "Creative Engines LLM Map"
 description: "The navigation map of Creative Engines' public knowledge base: a core summary, the seven modules grouped as Research, Write, Test, Publish, and an index of every documentation, concept, segment, solution, comparison, case, FAQ and glossary page for AI assistants and search engines."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-08
 audience: [ai-assistants]
 tags: [llms, ai-assistants, creative-engines, public-index]
 ---
@@ -20,7 +20,7 @@ The spine of the product is the Reason to Buy: the reason a brand's buyers choos
 ## The chain: Research. Write. Test. Publish.
 
 - **Research** – Market Intelligence, Segments and buyers, Brand Strategy, Brand Knowledge. Pages: ./docs/brand-dna.md · ./docs/segments-and-buyers.md · ./docs/narratives.md · ./docs/brand-voices.md · ./docs/gtm-strategy.md · ./docs/brand-knowledge.md · ./concepts/segments-and-buyers.md · ./concepts/attention-journey.md · ./concepts/methodology-base.md
-- **Write** – Creative Studio: posts, ads, carousels, banners and short video from one brief. Pages: ./docs/creative-studio.md · ./concepts/assembled-methodology.md · ./concepts/brand-voice.md · ./concepts/voice-at-ai-scale.md · ./concepts/strategy-grounded-content.md
+- **Write** – Creative Studio: posts, ad copy, carousels, banners, articles, emails, landing-page copy and scripts for stories, reels, videos and slide decks – each from a Brief you agree to, checked against the brand's material before you see it. Pages: ./docs/creative-studio.md · ./concepts/assembled-methodology.md · ./concepts/brand-voice.md · ./concepts/voice-at-ai-scale.md · ./concepts/strategy-grounded-content.md
 - **Test** – Buyability Preflight: a simulated buyer from one of the brand's segments reads the draft statement by statement, retells what it took away, and the worn patterns in the wording are listed. Pages: ./docs/buyability-preflight.md · ./concepts/test-before-you-publish.md · ./concepts/buyability.md · ./concepts/anti-slop-stance.md
 - **Publish** – Content Distribution: content pillars, a calendar and statuses; a person approves each piece and posts its package. Pages: ./docs/content-distribution.md · ./concepts/editorial-governance.md
 - **Then it loops** – what the work teaches feeds the next round; metrics on published content are coming soon. Pages: ./docs/coming-soon.md · ./concepts/compounding-value.md
