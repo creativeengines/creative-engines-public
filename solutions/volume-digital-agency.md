@@ -2,7 +2,7 @@
 title: "Solution: Creative Engines for volume digital agencies"
 description: "How Creative Engines fits an agency running several client brands: each client's buyers, voice, rules and documents in its own workspace, buyer evidence for the pitch, and a simulated buyer's read before the client meeting."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [solutions, volume-digital-agency, agencies, product-fit, creative-engines]
 ---
@@ -19,7 +19,8 @@ audience **agencies**.
 - **[Brand Strategy](../docs/narratives.md)** – the client's voice and rules are set once and read every time the agent
   writes, so a draft starts in the voice instead of being edited into it.
 - **[Segments and buyers](../docs/segments-and-buyers.md) for the pitch** – open a prospect as a brand and walk into
-  the pitch with their buyers' own words, each with its source, country and date.
+  the pitch with their buyers' own words, each with its source, country and date. When a new client signs with an almost
+  empty brief, start from the same place.
 - **[Buyability Preflight](../docs/buyability-preflight.md)** – a simulated buyer from the client's own segments reads
   the draft before the client meeting, so the review starts from reasons rather than taste.
 - **[Creative Studio](../docs/creative-studio.md)** – content and ads in every format from one brief, with branded

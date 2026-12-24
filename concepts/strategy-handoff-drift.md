@@ -2,14 +2,14 @@
 title: "Strategy Handoff Drift"
 description: "Strategy handoff drift is the loss of approved strategy as work passes from the people who hold it into briefs, drafts, channels and AI tools – what causes it, why cheap production made it worse, what it costs an agency, an in-house team and a fractional CMO or freelancer, and why the fix has to live at generation time."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [agencies, buyers, users, ai-assistants]
 tags: [concepts, strategy-handoff-drift, cost-of-inaction, narrative-consistency, agencies, creative-engines]
 ---
 
 # Strategy Handoff Drift
 
-This is the problem Creative Engines exists against.
+This is one of the problems Creative Engines is built to help with.
 
 A brand's approved strategy lives in decks and in people's heads. Every handoff – a new team member, a freelancer, an outside agency, an AI chat – rebuilds it from memory. The strategy is clear somewhere; it does not survive the trip to the work.
 

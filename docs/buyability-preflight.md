@@ -2,7 +2,7 @@
 title: "Buyability Preflight – read a message with the buyers' eyes before it ships"
 description: "How to run a Buyability Preflight in the Creative Engines chat, read its statement-by-statement flags and its whole-text verdicts, read the worn patterns in its wording, also on their own, and find every background run on the Preflights page."
 status: Current
-last_updated: 2026-12-08
+last_updated: 2026-12-24
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, buyability-preflight, buyability, worn-patterns, simulated-buyers, objections, worn-phrasing, preflights, narratives, chat]
 ---
@@ -139,7 +139,7 @@ the chat a run started from. The status reads **Draft** (queued), **In progress*
 
 ## Questions users ask
 
-- *Is this a focus group?* No. Each segment's reader is a model built from what buyers say in public, and each
+- *Do real people read my text?* No. Each segment's reader is a model built from what buyers say in public, and each
   reader reads alone. There is no vote and no blended score, so you see which reader stumbles, and where.
 - *Does a good reading mean the copy will convert?* No. The reading flags places worth a second look; it does not
   predict results. Use it to enter a live test with a better hypothesis, not to skip the test.

@@ -2,7 +2,7 @@
 title: "Creative Engines for in-house marketing teams with real authority"
 description: "Why Creative Engines fits a self-contained in-house marketing team – a lead with an owned budget, several people in the process, and the authority to start something – using growing B2B software companies as the clearest example."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [segments, in-house-marketing-unit, buyer-intelligence, creative-engines]
 ---
@@ -22,12 +22,19 @@ Company size and funding stage describe this reader without qualifying them – 
 
 The clearest and most common example is a **growing B2B software company** – roughly Series B through D, with a real go-to-market motion, several buying stakeholders, and a standing need to produce content that is distinctly the company's, connected to pipeline, and credible to a technical buyer. The rest of this page is written from that example; the markers above are what actually decide the fit.
 
+## Situations that bring a team here
+
+- **The ads have worn out, and every new version says the same thing in other words.** Pick a buyer segment the ads have
+  never spoken to, read what those people say in public, and write the next ad from their words, in the brand's voice.
+- **A new offer is going out, and nobody knows which words will catch.** Read how buyers describe the problem
+  themselves, then let a simulated buyer from each segment read the launch line before the budget is committed.
+
 ## Boundaries
 
 - Product-led, sales-led, or hybrid SaaS companies with marketing, sales, product marketing, operations, engineering, and leadership stakeholders.
 - The team has enough content volume to feel the cost of inconsistency, and enough category pressure to need a distinct voice rather than generic output.
 - AI seats are standard issue, but the company still needs defensible positioning, buyer-specific messaging, and rigorous content judgment.
-- Distinct from earlier-stage startups, where the go-to-market system is still forming, and from service businesses, where the product is not software. Here, content has to support product, demand, sales, and customer education together.
+- Distinct from earlier-stage startups, where the go-to-market system is still forming. Here, content has to support product, demand, sales, and customer education together.
 
 ## Operating context
 
@@ -74,6 +81,15 @@ Marketing usually champions the need, but sales, product, operations, and techni
 - Holds positioning and brand voice consistent from brief to draft to review, so the message survives every handoff rather than drifting.
 - Keeps a person's approval on every piece, which protects senior judgment, so the team scales output without lowering the bar.
 - Works as one governed surface above the existing stack rather than another disconnected point tool.
+
+## If the brand runs several markets, or sells a service
+
+- **Several markets, locations or business units.** Local, regional, sales and product teams often write from different
+  assumptions about the brand and the buyer. The value here is one reason to buy, one voice and one set of rules,
+  read at every draft wherever it is written.
+- **A service company with technology of its own.** Its public content often understates how sophisticated the service
+  is. The value here is operational knowledge put into words the market understands, with drafts written from the
+  company's approved documents.
 
 ## Strategic interpretation
 

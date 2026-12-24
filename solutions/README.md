@@ -2,7 +2,7 @@
 title: "Solutions"
 description: "How Creative Engines fits each kind of marketing team – agencies that run many client brands, in-house marketing teams, and fractional CMOs and freelancers – by putting the same platform's strongest parts first for each one."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [solutions, segment-solutions, product-fit, agencies, in-house-teams, fractional-cmos-and-freelancers, creative-engines]
 ---
@@ -21,17 +21,16 @@ Each solution page has a companion [segment page](../segments/README.md) that de
 
 *Every client's buyers, messaging and content in its own workspace.*
 
-- [Volume digital agencies](./volume-digital-agency.md) – includes agencies whose clients sit in regulated verticals.
+- [Volume digital agencies](./volume-digital-agency.md) – includes agencies whose clients sit in regulated verticals,
+  and studios built around AI from the start.
 - [Boutique creative and strategy agencies](./boutique-creative-agency.md)
-- [AI-native creative studios](./ai-native-studio.md)
 
 ## In-house marketing teams
 
 *One brand, many writers, one message.*
 
-- [In-house marketing teams](./in-house-marketing-unit.md)
-- [Established mid-sized and enterprise brands](./mid-cap-enterprise-brand.md)
-- [Tech-enabled service companies at scale](./tech-enabled-mid-cap-service.md)
+- [In-house marketing teams](./in-house-marketing-unit.md) – includes brands with several markets or business units, and
+  service companies with technology of their own.
 
 ## Fractional CMOs and freelancers
 

@@ -2,7 +2,7 @@
 title: "Creative Engines Public Knowledge Base"
 description: "Introduces Creative Engines, a strategic marketing platform for agencies and marketing teams: the problem it exists against, the seven modules grouped as Research, Write, Test, Publish, who it is for, how to start, and links to every section."
 status: Current
-last_updated: 2026-12-08
+last_updated: 2026-12-24
 audience: [buyers, users, partners, investors, contractors, ai-assistants]
 tags: [creative-engines, public-knowledge-base, product-overview, documentation]
 ---
@@ -22,15 +22,25 @@ differs from AI chat, AI agents and other marketing tools. The live website is [
 
 Content is cheap to make. The right message is hard to find.
 
-- **Strategy by opinion.** What to say, where, how often and for how long is decided by briefs and instinct.
-- **Strategy drift.** Context is scattered across people and generic AI tools, so every output is reviewed by hand for
-  strategic fit. Every handoff – a new team member, a freelancer, an AI chat – rebuilds the approved strategy from
-  memory, and what gets published drifts away from what was agreed.
-- **Budget before proof.** The message is tested only after the budget is spent.
+- **Strategy by opinion.** What to say, where and how often gets decided by briefs and gut instinct.
+- **Running out of things to say.** You change the hook but keep the claim, so the ad wears out.
+- **Budget before proof.** You find out if the message works after the budget is gone.
 
 AI did not cause this. It made production cheap, so the bottleneck moved from making content to knowing what to say.
-Your AI writes what it is told; the work is knowing what to tell it. Full explanation:
-[Strategy handoff drift](./concepts/strategy-handoff-drift.md).
+Your AI writes what it is told; the work is knowing what to tell it.
+
+## Three situations to start from
+
+- **The ads have stalled.** The hooks are new, the claim is the same, and every lead costs more. Find buyer situations
+  the ads have never spoken to, and write a different ad for each.
+- **A new client has signed, and the brief is almost empty.** Enter the client's website and start from the situations
+  their buyers are in, with quotes and a public source beside each.
+- **A new offer is going out, and nobody knows which words will catch.** Read how buyers describe the problem
+  themselves, then see where a simulated buyer stops in your draft.
+
+The first two steps are the same in all three: [enter the brand's website](./docs/getting-started.md) and
+[generate its segments](./docs/segments-and-buyers.md). Creative Engines does not read the ad account and does not
+promise a lower cost per lead.
 
 ## How it works: Research. Write. Test. Publish.
 
@@ -70,11 +80,12 @@ published content are [coming soon](./docs/coming-soon.md#metrics-on-published-c
 Professional marketers who know the value has moved to creative judgment, in three groups:
 
 - **[Agencies](./segments/README.md#agencies)** that run many client brands – every client's buyers, messaging and
-  content in a workspace of its own.
+  content in a workspace of its own. For the new client who signs with an almost empty brief, and for the client's ad
+  that worked and now runs out of hooks.
 - **[In-house marketing teams](./segments/README.md#in-house-marketing-teams)** of any size – one brand, many writers,
-  one message.
+  one message. For ads that have worn out, and for a launch line that needs a reading before the budget is committed.
 - **[Fractional CMOs and freelancers](./segments/README.md#fractional-cmos-and-freelancers)** – several client brands,
-  each on its own strategy.
+  each on its own strategy. For the new client with almost nothing to start from.
 
 What each team uses most: [Solutions](./solutions/README.md). A customer's own account:
 [Customer story: Tachles Ads](./cases/tachles-ads.md).
