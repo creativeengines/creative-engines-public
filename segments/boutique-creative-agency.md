@@ -2,7 +2,7 @@
 title: "Creative Engines for boutique creative and strategy agencies"
 description: "Explains why Creative Engines fits boutique creative and strategy agencies (roughly 5-30 people), tying buyer intelligence and governed brand voice to founder-led judgment across client work and pitching."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [segments, boutique-creative-agency, buyer-intelligence, creative-engines]
 ---
@@ -10,6 +10,12 @@ tags: [segments, boutique-creative-agency, buyer-intelligence, creative-engines]
 # Creative Engines for boutique creative and strategy agencies
 
 Small, independent creative or strategy-led agencies, roughly 5 to 30 people, where founder judgment, taste, client context, and senior handoff determine the quality of the work. Founder, strategy, creative, account, and production responsibilities are often blended across a lean team, and the agency wins on taste, trust, speed, or specialization rather than scale. The standing need is to produce client work and the agency's own marketing that stays distinctly the agency's, reflects approved client context, and holds the senior strategic reasoning that clients pay for.
+
+## A situation that brings an agency here
+
+- **A new client signs, and the brief is almost empty.** The work starts from the client's website and from what the
+  client's buyers say in public. The agency gets the situations those buyers are in, with quotes and a public source
+  beside each, and corrects any of them by hand.
 
 ## Boundaries
 

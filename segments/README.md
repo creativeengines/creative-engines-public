@@ -2,7 +2,7 @@
 title: "Segments"
 description: "Who Creative Engines is for – agencies that run many client brands, in-house marketing teams, and fractional CMOs and freelancers – and what each of them is actually buying."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [segments, audiences, agencies, in-house-teams, fractional-cmos-and-freelancers, creative-engines]
 ---
@@ -25,30 +25,28 @@ does the heavy lifting, and each page leads with the part that matters most ther
 
 ## Agencies
 
-Agencies that run many client brands, where each client's buyers, messaging and content have to stay its own.
+Agencies that run many client brands, where each client's buyers, messaging and content have to stay its own. For the
+new client who signs with an almost empty brief, and for the client's ad that worked and now runs out of hooks.
 
 - [Volume digital agencies](./volume-digital-agency.md) – an owner-operator running several client brands, still
   personally the last set of eyes on the work, watching context thin out at every handoff. Includes agencies whose
-  clients sit in regulated verticals.
+  clients sit in regulated verticals, and studios built around AI from the start.
 - [Boutique creative and strategy agencies](./boutique-creative-agency.md) – where the founder's taste and method
   *are* the product, and the calendar is the bottleneck.
-- [AI-native creative studios](./ai-native-studio.md) – studios built around AI generation that still need strategy
-  and buyer understanding above it.
 
 ## In-house marketing teams
 
-One brand, many writers, one message.
+One brand, many writers, one message. For ads that have worn out, and for a launch line that needs a reading before the
+budget is committed.
 
 - [In-house marketing teams with real authority](./in-house-marketing-unit.md) – a marketing lead with an owned
-  budget, several people in the process, and the ability to start something without a full procurement cycle.
-- [Established mid-sized and enterprise brands](./mid-cap-enterprise-brand.md) – multiple markets, product lines or
-  business units, without the heaviest corporate review machinery.
-- [Tech-enabled service companies at scale](./tech-enabled-mid-cap-service.md) – technology supports delivery and
-  measurement, but the company is not primarily a software product.
+  budget, several people in the process, and the ability to start something without a full procurement cycle. Includes brands with several markets or business units, and
+  service companies with technology of their own.
 
 ## Fractional CMOs and freelancers
 
-Independent operators who run several client brands, each on its own strategy.
+Independent operators who run several client brands, each on its own strategy. For the new client with almost nothing to
+start from.
 
 - [Fractional CMOs and freelancers](./solo-service-practice.md) – operators carrying three to five clients, whose own
   voice and judgment are what clients pay the premium for.

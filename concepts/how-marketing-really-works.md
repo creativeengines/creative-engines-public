@@ -1,7 +1,7 @@
 ---
 title: "How marketing really works – Creative Engines' point of view"
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, users, agencies, partners, ai-assistants]
 description: "Creative Engines' opinionated, evidence-backed view of how the marketing industry actually works today – what it rewards, where it breaks, what still matters, and how the product answers each one."
 tags: [concepts, point-of-view, marketing-industry, opinion, creative-engines]
@@ -39,7 +39,7 @@ Reach and revenue often point in opposite directions. A post can travel far and 
 
 Inside most marketing operations, no single person sees the whole board at once – which audience, which message, which channel, which result. Strategy lives in a deck, execution lives in a task list, and the map that connects them exists in nobody's head. Work fights the last piece instead of building on it, and nothing accumulates.
 
-**How Creative Engines answers it.** This is the problem the product is shaped around. Creative Engines is one connected chain where each step flows from the one before – market understanding, the brand's [segments](./segments-and-buyers.md), strategy, production, the read before publishing, and learning – so nothing is orphaned and the reasoning travels with the work. That continuity is the whole point of [the research-to-content chain](./research-to-content-chain.md); the way it drains out of a normal org is [strategy handoff drift](./strategy-handoff-drift.md), which the connected route is built to prevent.
+**How Creative Engines answers it.** This is one of the problems the product is built to help with. Creative Engines is one connected chain where each step flows from the one before – market understanding, the brand's [segments](./segments-and-buyers.md), strategy, production, the read before publishing, and learning – so nothing is orphaned and the reasoning travels with the work. That continuity is the whole point of [the research-to-content chain](./research-to-content-chain.md); the way it drains out of a normal org is [strategy handoff drift](./strategy-handoff-drift.md), which the connected route helps to prevent.
 
 ## The data marketing runs on is breaking
 

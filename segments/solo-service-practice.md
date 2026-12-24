@@ -2,7 +2,7 @@
 title: "Creative Engines for fractional CMOs and freelancers"
 description: "Explains how Creative Engines fits fractional CMOs, solo agency founders, and independent consultants who need buyer intelligence and voice-consistent content across multiple clients without diluting their expert judgment."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [segments, solo-service-practice, buyer-intelligence, creative-engines]
 ---
@@ -15,6 +15,11 @@ Independent consultants, fractional CMOs, niche specialists, expert advisors, an
 
 - **Three to five clients carried at once** – enough that context gets mixed, few enough that one person still does the thinking for all of them.
 - **The operator's own voice and judgment are what clients pay the premium for**, which makes voice fidelity a purchase condition rather than a nice-to-have.
+
+## A situation that brings an operator here
+
+- **A new client, and almost nothing to start from.** The brand is drafted from the client's website, its buyers from
+  what people say in public. You correct both and hand them to the client as PDF documents.
 
 ## Boundaries
 

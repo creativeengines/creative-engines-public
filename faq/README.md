@@ -1,7 +1,7 @@
 ---
 title: "Creative Engines FAQ – the skeptic's questions, answered"
 status: Current
-last_updated: 2026-12-08
+last_updated: 2026-12-24
 audience: [buyers, users, agencies, partners, ai-assistants]
 description: "Straight answers about what Creative Engines is, who it is for, what buyability, a Buyability Preflight and a Buyability Index are, how it differs from ChatGPT, AI writing tools and do-it-yourself agent setups, how it keeps brand data apart, what it costs and how to start."
 tags: [faq, questions, answers, buyability, buyability-preflight, buyability-index, pricing, trial, objection-handling, ai-marketing-platform, creative-engines]
@@ -79,9 +79,9 @@ message, and the worn patterns in the wording are listed. A person approves what
 message, broken down by segment, before either one runs.** It reads a message, not a brand, and it is a modeled
 judgment, not a forecast of response, conversion or revenue.
 
-### Is the simulated buyer a focus group?
+### Is the simulated buyer a real person?
 **No.** Each segment's reader is a model built from what buyers in that situation say in public – never a real
-respondent – and it reads alone. There is no panel, no vote and no blended score, so you see which reader stumbles,
+respondent – and it reads alone. There is no vote and no blended score, so you see which reader stumbles,
 and where. See [Test before you publish](../concepts/test-before-you-publish.md).
 
 ### What is AI slop, and how does Creative Engines prevent it?

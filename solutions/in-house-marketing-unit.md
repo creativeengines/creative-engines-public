@@ -2,7 +2,7 @@
 title: "Solution: Creative Engines for in-house marketing teams"
 description: "How Creative Engines fits an in-house marketing team: one brand, many writers, one message – the brand's buyers, narrative, voice and rules in one place every writer and every draft starts from."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [solutions, in-house-marketing-unit, in-house-teams, product-fit, creative-engines]
 ---
@@ -21,7 +21,8 @@ audience **in-house marketing teams**.
 - **[Buyability Preflight](../docs/buyability-preflight.md)** – the launch page read by each segment the team aims at,
   before the budget is committed.
 - **[Segments and buyers](../docs/segments-and-buyers.md)** – real customer language becomes a position against the
-  alternatives buyers actually weigh; each narrative shows how many searches a month its phrases get.
+  alternatives buyers actually weigh; when the ads have worn out, the next one is written from a segment they have never
+  spoken to; each narrative shows how many searches a month its phrases get.
 
 Performance attribution that ties each asset to pipeline is on the roadmap; today the value is grounded, consistent content, not measurement.
 

@@ -2,7 +2,7 @@
 title: "Creative Engines for volume digital agencies"
 description: "Why Creative Engines fits a digital agency running several client brands at once, where the owner is still the last set of eyes and context thins out at every handoff – including agencies whose clients sit in regulated verticals."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [segments, volume-digital-agency, buyer-intelligence, creative-engines]
 ---
@@ -21,7 +21,16 @@ Not headcount. Two agencies with the same number of people can be a small shop a
 2. **The owner or a managing partner is still personally the last set of eyes** on client work.
 3. **Work passes through at least one handoff** – an employee, a freelancer, or an AI tool – before it reaches the client.
 
-Where those three are true, the strategy a client approved is being rebuilt from memory several times a week, by different hands. That is the problem this product exists against, and it does not care how many desks the agency has.
+Where those three are true, the strategy a client approved is being rebuilt from memory several times a week, by different hands. It happens in agencies of any size.
+
+## Situations that bring an agency here
+
+- **A new client signs, and the brief is almost empty.** The work starts from the client's website and from what the
+  client's buyers say in public. The agency gets the situations those buyers are in, with quotes and a public source
+  beside each, and corrects any of them by hand.
+- **A client's ad was working and now brings each lead at a higher cost, with no new hooks left.** Find the buyer
+  situations the ads have never spoken to, and write a different ad for each. Creative Engines does not read the ad
+  account and does not promise a lower cost per lead.
 
 ## Boundaries
 
@@ -86,6 +95,13 @@ Some agencies are built around one regulated or craft vertical – pharmaceutica
 - What changes in practice: each client's material stays separated, a person approves every piece, and the agency's own safety and claim rules are read every time the agent writes, so a draft reaches that review cycle already following them.
 
 **The vertical's own compliance, medical or legal review remains the authority.** Nothing here shortens it, replaces it, or predicts its outcome – the work simply arrives at review already speaking the vertical's language.
+
+## If the agency was built around AI from the start
+
+Production is already fast in a studio like this, and what its clients pay for is strategic depth. The value is the
+strategy above the generation: the client's buyers with the evidence behind them, a narrative for each segment, and a
+simulated buyer's read before the work ships. Creative Engines makes content and ads in every format itself, and a
+studio with generation tools of its own can use the strategy and the read above them.
 
 ## Strategic interpretation
 

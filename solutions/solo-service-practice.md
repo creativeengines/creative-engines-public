@@ -2,7 +2,7 @@
 title: "Solution: Creative Engines for fractional CMOs and freelancers"
 description: "How Creative Engines fits a fractional CMO or freelancer: several client brands in one account, each on its own strategy, with buyer evidence to answer the client and a second reader before the client sees the draft."
 status: Current
-last_updated: 2026-12-08
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [solutions, solo-service-practice, fractional-cmos-and-freelancers, product-fit, creative-engines]
 ---
@@ -15,7 +15,8 @@ audience **fractional CMOs and freelancers**.
 ## What matters most for this team
 
 - **[Segments and buyers](../docs/segments-and-buyers.md)** – who buys the client's brand, in the buyers' own words,
-  with a source behind every claim, so the question "why this audience and this message" is answered with evidence.
+  with a source behind every claim, so the question "why this audience and this message" is answered with evidence. For a new client with almost nothing to
+  start from, the brand is drafted from the website and its buyers from what people say in public.
 - **[Narratives](../docs/narratives.md) and [Brand Voices](../docs/brand-voices.md)** – each brand's narrative, voice
   and rules set once, with no re-pasting into a chat for every task.
 - **[Creative Studio](../docs/creative-studio.md)** – the post, the carousel, the banner and the email from one Brief
