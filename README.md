@@ -117,7 +117,7 @@ charge.
 - [Segments](./segments/README.md) – who Creative Engines is for.
 - [Solutions](./solutions/README.md) – what each kind of team uses most.
 - [Concepts](./concepts/README.md) – the ideas behind Creative Engines.
-- [Comparisons](./comparisons/README.md) – AI chat, AI agents, AI writing tools, content factories, Jasper and Juma, and
+- [Comparisons](./comparisons/README.md) – AI chat, AI agents, AI writing tools, content factories, Jasper, Juma and Zeely, and
   [when another route fits better](./comparisons/when-another-route-fits-better.md).
 - [Customer story: Tachles Ads](./cases/tachles-ads.md) – a performance marketer on using Creative Engines beside his
   own AI system.

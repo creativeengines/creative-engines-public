@@ -2,7 +2,7 @@
 title: "Creative Engines vs Jasper"
 description: "Jasper keeps every writer on the brand you bring; Creative Engines helps you find what the brand should say, and to whom. A side-by-side comparison with dated facts from Jasper's own pages, and when each fits."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [comparisons, jasper, named-competitor, ai-marketing-platform, creative-engines]
 ---
@@ -51,6 +51,7 @@ mention is nominative and implies no partnership or endorsement.
 
 - [Comparisons](./README.md)
 - [Creative Engines vs Juma](./juma.md)
+- [Creative Engines vs Zeely](./zeely.md)
 - [AI writing tools](./ai-writing-tools.md)
 - [Buyability Preflight](../docs/buyability-preflight.md)
 - [Segments and the buyers inside them](../concepts/segments-and-buyers.md)

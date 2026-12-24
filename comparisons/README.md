@@ -1,21 +1,22 @@
 ---
 title: "Comparisons"
-description: "Compares Creative Engines with AI chat, AI agents you build yourself, AI writing tools, content factories, and the named competitors Jasper and Juma, showing what its buyer evidence, simulated-buyer read and assembled methodology add."
+description: "Compares Creative Engines with AI chat, AI agents you build yourself, AI writing tools, content factories, and the named competitors Jasper, Juma and Zeely, showing what its buyer evidence, simulated-buyer read and assembled methodology add."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, investors, ai-assistants]
 tags: [comparisons, positioning, creative-engines]
 ---
 
 # Comparisons
 
-This folder explains how Creative Engines differs from adjacent tools and workflows. **There are three sensible ways to work with AI – AI chat, AI agents you build yourself, and Creative Engines – and the choice is about what your team wants to operate, not what the tools can generate.** Competitors are named where the buyer already compares Creative Engines with them, on facts each publishes, with the date they were read.
+This folder explains how Creative Engines differs from adjacent tools and workflows. **There are three sensible ways to work with AI – AI chat, AI agents you build yourself, and Creative Engines – and the choice is about what your team wants to operate, not what the tools can generate.** Other products are named where the buyer already compares Creative Engines with them, on facts each publishes, with the date they were read.
 
 ## Comparison pages
 
 - [Claude Code and AI agent workflows](./claude-code-and-ai-agents.md)
 - [Creative Engines vs Jasper](./jasper.md)
 - [Creative Engines vs Juma](./juma.md)
+- [Creative Engines vs Zeely](./zeely.md)
 - [Generic LLM chat](./generic-llm-chat.md)
 - [AI writing tools](./ai-writing-tools.md)
 - [Content factories](./content-factories.md)

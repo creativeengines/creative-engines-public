@@ -2,7 +2,7 @@
 title: "Creative Engines vs Juma"
 description: "Juma gives a team the building blocks – Flows, agents, integrations; Creative Engines gives it one methodology, already assembled. A side-by-side comparison with dated facts from Juma's own pages, and when each fits."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, ai-assistants]
 tags: [comparisons, juma, named-competitor, ai-marketing-platform, agencies, creative-engines]
 ---
@@ -53,6 +53,7 @@ mention is nominative and implies no partnership or endorsement.
 
 - [Comparisons](./README.md)
 - [Creative Engines vs Jasper](./jasper.md)
+- [Creative Engines vs Zeely](./zeely.md)
 - [Claude Code and AI agent workflows](./claude-code-and-ai-agents.md)
 - [When another route fits better](./when-another-route-fits-better.md)
 - [One assembled methodology](../concepts/assembled-methodology.md)

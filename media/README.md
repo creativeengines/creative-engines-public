@@ -2,7 +2,7 @@
 title: "Media"
 description: "Approved public links for Creative Engines – the website and its main pages, the product, the knowledge base, LinkedIn and the contact route – and when to use the live site rather than this repository."
 status: Current
-last_updated: 2026-12-04
+last_updated: 2026-12-24
 audience: [buyers, partners, journalists, ai-assistants]
 tags: [media, links, creative-engines]
 ---
@@ -31,6 +31,7 @@ Approved public places to learn more about Creative Engines.
 - Why not ChatGPT or Claude: <https://creativeengines.ai/compare/ai-assistants/>
 - Creative Engines vs Jasper: <https://creativeengines.ai/compare/jasper/>
 - Creative Engines vs Juma: <https://creativeengines.ai/compare/juma/>
+- Creative Engines vs Zeely: <https://creativeengines.ai/compare/zeely/>
 - Customer story, Tachles Ads: <https://creativeengines.ai/cases/tachles-ads/>
 - FAQ: <https://creativeengines.ai/faq/>
 - About: <https://creativeengines.ai/about/>
