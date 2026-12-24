@@ -79,6 +79,7 @@ Self-serve sign-up at https://creativeengines.ai/ and a 7-day trial: every funct
 - Comparisons: ./comparisons/README.md
 - Creative Engines vs Jasper: ./comparisons/jasper.md
 - Creative Engines vs Juma: ./comparisons/juma.md
+- Creative Engines vs Zeely: ./comparisons/zeely.md
 - Claude Code and AI agent comparison: ./comparisons/claude-code-and-ai-agents.md
 - Generic AI chat comparison: ./comparisons/generic-llm-chat.md
 - AI writing tools comparison: ./comparisons/ai-writing-tools.md

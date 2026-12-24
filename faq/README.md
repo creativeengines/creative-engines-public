@@ -51,11 +51,12 @@ built around it.** A do-it-yourself setup drifts between runs, fragments as new 
 upkeep. The difference shows on the tenth piece, not the first. Full comparison:
 [Claude Code and AI agent workflows](../comparisons/claude-code-and-ai-agents.md).
 
-### How does Creative Engines compare with Jasper and Juma?
+### How does Creative Engines compare with Jasper, Juma and Zeely?
 **Jasper keeps every writer on the brand you bring; Juma gives a team the building blocks to assemble its own
-workflows. Creative Engines helps you find what the brand should say, and to whom, with one methodology already
+workflows; Zeely makes ads and launches them on Meta. Creative Engines helps you find what the brand should say, and to whom, with one methodology already
 assembled.** The side-by-side comparisons, with the date each fact was checked, are on
-[Creative Engines vs Jasper](../comparisons/jasper.md) and [Creative Engines vs Juma](../comparisons/juma.md).
+[Creative Engines vs Jasper](../comparisons/jasper.md), [Creative Engines vs Juma](../comparisons/juma.md) and
+[Creative Engines vs Zeely](../comparisons/zeely.md).
 
 ### What is a Reason to Buy?
 **A Reason to Buy is the reason a brand's buyers choose it over the alternatives – found in the buyers' own words,
