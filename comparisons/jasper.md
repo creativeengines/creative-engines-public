@@ -38,8 +38,7 @@ The facts about Jasper below come from its own website, read on 2026-11-10. Pric
 
 - Your content has to be produced inside Workfront, Salesforce or SharePoint.
 - You want the vendor's own experts embedded in your team to build the workflows.
-- You need continuous monitoring of the brand across AI answer engines; Creative Engines' AI Visibility Audit is a
-  reading you run when you need it.
+- You need continuous monitoring of the brand across AI answer engines; Creative Engines does not do it.
 
 ## Public boundary
 

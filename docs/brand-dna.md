@@ -1,13 +1,13 @@
 ---
-title: "Brand DNA and offers – the brand's foundation, look and AI visibility"
-description: "How to read a brand's website and documents into its Brand DNA and offers in Creative Engines, edit and update the six fields of the Brand page, set the language, the audience and the Visual identity, and work with the four types of offers; what the AI Visibility Audit shows."
+title: "Brand DNA and offers – the brand's foundation and look"
+description: "How to read a brand's website and documents into its Brand DNA and offers in Creative Engines, edit and update the six fields of the Brand page, set the language, the audience and the Visual identity, and work with the four types of offers."
 status: Current
 last_updated: 2026-12-30
 audience: [users, buyers, partners, ai-assistants]
-tags: [docs, brand-dna, brand-page, brand-extraction, positioning, proof-points, visual-identity, offers, lead-magnet, tripwire, ai-visibility-audit, seo, geo, competitor-snapshot, market-intelligence]
+tags: [docs, brand-dna, brand-page, brand-extraction, positioning, proof-points, visual-identity, offers, lead-magnet, tripwire]
 ---
 
-# Brand DNA and offers – the brand's foundation, look and AI visibility
+# Brand DNA and offers – the brand's foundation and look
 
 ## What this part is for
 
@@ -18,12 +18,10 @@ Everything downstream – segments, narratives, voices, content – starts from 
 person's understanding of the brand stops living only in their head or a slide and becomes something every later step
 reads.
 
-The same part of the product holds the brand's look for its graphics and the AI Visibility Audit, which shows how visible
-the brand is to AI assistants and in search, and which rivals they name instead.
+The same part of the product holds the brand's look for its graphics.
 
 **What it helps you decide.** What the brand promises and to whom; which products and services are separate offers;
-which countries and languages the research runs for; and where the brand stands in AI answers against the rivals
-buyers meet first.
+and which countries and languages the research runs for.
 
 ## Where this is in the product
 
@@ -96,19 +94,6 @@ visual guidelines and the **Image styles** (a named style, when to use it, and t
 Check this block before the first banner, so the graphics made in the [Creative Studio](./creative-studio.md) look like
 the brand's own.
 
-## The AI Visibility Audit
-
-The audit reads where the brand stands in AI answers and in search today. It answers three questions:
-
-- **Can AI discover you?** Whether AI assistants name the brand when buyers ask about its category, and where the brand
-  stands in Google for the same questions.
-- **Can AI cite your content?** Whether the site's pages are written so that an assistant can quote them.
-- **Does AI trust your brand?** The brand beside the rivals the assistants name instead, with the links that point to each.
-
-**How to use it.** The content work in the later pages is what changes the picture: the narratives with search demand
-become articles and pages people search for, and the brand's own facts give AI assistants something specific to cite. The
-idea behind it is in [Be the answer AI gives](../concepts/be-the-answer-ai-gives.md).
-
 ## Manage offers
 
 **Where:** Brand DNA → **Offers**.
@@ -166,8 +151,7 @@ the brand's colors and logo.
 
 ## Public boundary
 
-This page describes the Brand and Offers pages as a user sees them. It does not publish how the site is read,
-how the audit chooses its questions or rivals, how the score is computed, or which services the audit queries.
+This page describes the Brand and Offers pages as a user sees them. It does not publish how the site is read.
 
 ## See also
 

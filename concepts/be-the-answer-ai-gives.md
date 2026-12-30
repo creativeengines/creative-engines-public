@@ -29,7 +29,7 @@ The first answer a buyer reads increasingly sets the shortlist. A brand absent f
 
 ## Public boundary
 
-This page explains a product philosophy. It does not describe how AI visibility is measured or improved internally.
+This page explains a product philosophy. The platform does not measure what AI assistants say about a brand.
 
 ## See also
 

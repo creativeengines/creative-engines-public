@@ -57,11 +57,10 @@ guaranteeing a result, and keeps the marketer's judgment in charge.
 
 ## The chain: Research. Write. Test. Publish.
 
-Creative Engines states its product as seven modules in four groups. The website carries the names; this repository
+Creative Engines states its product as six modules in four groups. The website carries the names; this repository
 carries the depth under each one. The connected view is [the research-to-content chain](./concepts/research-to-content-chain.md).
 
-- **Research** – Market Intelligence ([AI Visibility Audit](./docs/brand-dna.md#the-ai-visibility-audit)),
-  [Segments and buyers](./docs/segments-and-buyers.md), Brand Strategy ([Brand DNA](./docs/brand-dna.md),
+- **Research** – [Segments and buyers](./docs/segments-and-buyers.md), Brand Strategy ([Brand DNA](./docs/brand-dna.md),
   [Narratives](./docs/narratives.md), [Brand Voices](./docs/brand-voices.md), [GTM strategy](./docs/gtm-strategy.md)),
   [Brand Knowledge](./docs/brand-knowledge.md)
 - **Write** – [Creative Studio](./docs/creative-studio.md), [One assembled methodology](./concepts/assembled-methodology.md)

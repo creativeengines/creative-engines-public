@@ -29,7 +29,7 @@ Creative Engines uses these concepts to explain why the product is different fro
 
 ## How it works
 
-- [The research-to-content chain](./research-to-content-chain.md) - seven modules in one chain: Research. Write. Test. Publish.
+- [The research-to-content chain](./research-to-content-chain.md) - six modules in one chain: Research. Write. Test. Publish.
 - [Segments and the buyers inside them](./segments-and-buyers.md) - understanding buyers by what they believe, not just who they are.
 - [Attention Journey](./attention-journey.md) - how a buyer's attention travels across touchpoints and media channels; the computed map is on the roadmap.
 - [One assembled methodology](./assembled-methodology.md) - many tested methods inside one methodology, and an agent that calls the one each task needs.

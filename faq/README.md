@@ -28,7 +28,7 @@ New here? Start with the [documentation](../docs/README.md), [who it is for](../
 
 ### What is Creative Engines?
 **Creative Engines is a strategic marketing platform for agencies and marketing teams: content and ads made to sell,
-with buyer research and message testing.** It is seven modules in one chain – Market Intelligence, Segments and
+with buyer research and message testing.** It is six modules in one chain – Segments and
 buyers, Brand Strategy, Brand Knowledge, Creative Studio, Buyability Preflight and Content Distribution – grouped as
 Research. Write. Test. Publish. See [the research-to-content chain](../concepts/research-to-content-chain.md).
 
@@ -90,12 +90,6 @@ and where. See [Test before you publish](../concepts/test-before-you-publish.md)
 Engines writes every draft from the brand's own buyers, facts and voice, and a Preflight lists the worn patterns left
 in the wording, each with the place it found. A catalog of 250 creative tactics in nine categories helps the work
 move past the patterns generic AI repeats. See the [anti-slop stance](../concepts/anti-slop-stance.md).
-
-### How does Creative Engines check AI visibility in ChatGPT, Claude and Perplexity?
-**The AI Visibility Audit reads how AI assistants and search describe a brand and which competitors they name
-instead, and downloads as a branded PDF.** Visibility gets a brand retrieved; buyability gets it chosen, so the audit
-is where the work on the message starts. See [the AI Visibility Audit](../docs/brand-dna.md#the-ai-visibility-audit)
-and [being the answer AI gives](../concepts/be-the-answer-ai-gives.md).
 
 ---
 
@@ -197,7 +191,7 @@ own ad account.**
 
 ### Does it help with search?
 **Yes, as part of the strategy rather than as a bolt-on.** Each narrative shows how many searches a month its phrases
-get, and the AI Visibility Audit gives the search and SEO signals of the brand's site. No honest tool promises
+get, and content is written with those phrases woven in. No honest tool promises
 guaranteed rankings or AI citations.
 
 ---

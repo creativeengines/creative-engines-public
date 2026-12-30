@@ -15,7 +15,7 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Creative Engines** - A strategic marketing platform for agencies and marketing teams: content and ads made to sell, with buyer research and message testing. It carries one methodology from start to finish – find a brand's buyers in what they say in public, set the narrative for each segment, make the content and the ads in every format, and let a simulated buyer read the draft before you publish – and a person approves every step.
 
-**Research. Write. Test. Publish.** - The four groups of the seven modules Creative Engines states publicly. *Research*: Market Intelligence, Segments and buyers, Brand Strategy, Brand Knowledge. *Write*: Creative Studio. *Test*: Buyability Preflight. *Publish*: Content Distribution. See [the research-to-content chain](../concepts/research-to-content-chain.md).
+**Research. Write. Test. Publish.** - The four groups of the six modules Creative Engines states publicly. *Research*: Segments and buyers, Brand Strategy, Brand Knowledge. *Write*: Creative Studio. *Test*: Buyability Preflight. *Publish*: Content Distribution. See [the research-to-content chain](../concepts/research-to-content-chain.md).
 
 **Buyability** - How ready a brand is to be *bought*: recognised, trusted, and easy to say yes to. The B2B marketing industry's term, established by LinkedIn's B2B Institute with Bain & Company. It is the condition a [Reason to Buy](../concepts/reason-to-buy.md) produces: the reason is the asset a brand builds, buyability is what the brand gains once that reason is found, tested, and carried everywhere. See [buyability](../concepts/buyability.md).
 
