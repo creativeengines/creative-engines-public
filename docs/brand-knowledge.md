@@ -71,8 +71,8 @@ post it asks for can quote the real origins and the cafés' numbers instead of "
 **An expert's archive.** A consultant or a founder with years of notes can upload the whole archive as short case and
 insight files in text or Markdown. When a piece is written, the agent searches them for the case that fits.
 
-**After the upload.** Ask a chat to use the new documents to enrich the Brand DNA and the offerings where the website
-left gaps ([Brand DNA and offerings](./brand-dna.md)).
+**After the upload.** Ask a chat to use the new documents to enrich the Brand DNA, the offers and the channels where the website
+left gaps ([Brand DNA and offers](./brand-dna.md)).
 
 ## How the material reaches a draft
 
@@ -114,7 +114,7 @@ interviews. The writing itself is described in the
 
 ## How it connects
 
-Brand Knowledge gives [Brand DNA and offerings](./brand-dna.md) a base to enrich from, gives the
+Brand Knowledge gives [Brand DNA and offers](./brand-dna.md) a base to enrich from, gives the
 [Creative Studio](./creative-studio.md) the facts a draft is grounded in, and gives [Brand Voices](./brand-voices.md)
 the speaker's own texts a voice is measured from. It also helps a reviewer ask where a claim came from
 ([Editorial governance](../concepts/editorial-governance.md)).
@@ -127,7 +127,7 @@ search settings, processing rules or storage design.
 ## See also
 
 - [Documentation home](./README.md)
-- [Brand DNA and offerings](./brand-dna.md)
+- [Brand DNA and offers](./brand-dna.md)
 - [Creative Studio](./creative-studio.md)
 - [Brand voice concept](../concepts/brand-voice.md)
 - [Editorial governance](../concepts/editorial-governance.md)

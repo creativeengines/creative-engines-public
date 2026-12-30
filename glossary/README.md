@@ -33,7 +33,7 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Brand Knowledge** - The product area that helps a team organize and reuse approved brand context. See [Brand Knowledge](../docs/brand-knowledge.md).
 
-**Brand Strategy** - The product area that helps a team define what the brand stands for, who it serves, and what it should say. Its pages: [Brand DNA and offerings](../docs/brand-dna.md), [Narratives](../docs/narratives.md), [GTM strategy](../docs/gtm-strategy.md).
+**Brand Strategy** - The product area that helps a team define what the brand stands for, who it serves, and what it should say. Its pages: [Brand DNA and offers](../docs/brand-dna.md), [Narratives](../docs/narratives.md), [GTM strategy](../docs/gtm-strategy.md).
 
 **Brand voice** - The way a brand expresses its judgment, vocabulary, taste, and point of view in public content.
 
@@ -47,11 +47,15 @@ This glossary defines recurring public terms used across Creative Engines materi
 
 **Content asset** - A piece of content intended to teach, persuade, support distribution, or become part of a reusable content library.
 
-**Content Pillar** - An ongoing, recurring content theme a brand publishes against continuously, mapped to the channels, formats, and weekly cadence it runs on.
+**Content Pillar** - One organic theme a brand keeps publishing on, linked to its segments, narratives, offers and voices, with instructions for the content made under it. See [Content Distribution](../docs/content-distribution.md#campaigns-and-content-pillars).
 
-**Marketing Activity** - A planned way to put a value proposition in front of an audience; a Content Pillar is the recurring kind.
+**Campaign** - Paid advertising around one theme, on the same kind of card as a Content Pillar: its dates, the segments, narratives, offers and voices it draws on, and its instructions.
 
-**Content grid** - The plan of which content themes run on which channel, in what format, and at what cadence.
+**Channel** - A place where a brand is present – its site, a newsletter, a profile, a community, an event, an ad channel – with what the brand wants there.
+
+**Lead magnet, Tripwire, Core offer, Add-on** - The four types of offers in the product: free in exchange for a contact; a small first paid step; what the brand mainly sells; bought on top of a main offer.
+
+**Content grid** - The plan of which Campaigns and Content Pillars run on which channel, in what format, and at what cadence.
 
 **Content item** - One piece of content in the product – a post, a carousel, a banner, a video, an article – with a Status the team sets: Draft, Ready, Approved, Published. See [Content Distribution](../docs/content-distribution.md).
 

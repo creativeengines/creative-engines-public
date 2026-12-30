@@ -32,7 +32,7 @@ two brands, and each further brand adds $50 ([pricing](https://creativeengines.a
 1. Sign up and confirm your email (below).
 2. Name your organization.
 3. Create your first brand (**New Brand**), enter its website and click **Extract Brand DNA**; edit and approve what it drafts
-   ([Brand DNA and offerings](./brand-dna.md)).
+   ([Brand DNA and offers](./brand-dna.md)).
 4. Generate the brand's segments – each with the evidence behind it – and then narratives for those segments
    ([Segments and buyers](./segments-and-buyers.md), [Narratives](./narratives.md)).
 
@@ -93,33 +93,33 @@ brand**.
 **Steps**
 
 1. Click **New Brand**. A window asks for the **Brand name**.
-2. Click **Create**. The brand opens on its **Overview** page.
+2. Click **Create**. The brand opens on its **Brand** page.
 
 **What you get back.** A brand workspace. Everything you do next – documents, segments, narratives, voices, content,
 chats – belongs to this brand and is kept apart from every other brand in the organization. A new account starts with no
 brand: the first thing you do is create one. Settings → **Brands** lists the active brands and lets you archive a
 brand or restore it.
 
-**Next.** On the Overview page, enter the brand's website and click **Extract Brand DNA**. That step opens
-[Brand DNA and offerings](./brand-dna.md).
+**Next.** On the Brand page, enter the brand's website, add documents if you have them, and click **Extract Brand DNA**. That step opens
+[Brand DNA and offers](./brand-dna.md).
 
 ## Your first day – a worked example
 
 The pages of this documentation follow one invented brand: a small coffee roaster that sells beans online and runs
 brewing workshops. Its first day in the platform runs like this:
 
-1. **Create the brand** and extract its Brand DNA from the website. Check the offerings: the bean shop, the
-   subscription and the workshops should be separate offers; ask the chat to split them if they are not
-   ([Brand DNA and offerings](./brand-dna.md)).
+1. **Create the brand** and extract its Brand DNA from the website. Check the offers: the bean shop, the
+   subscription and the workshops should be separate offers; add the missing one with **New Offer** if they are not
+   ([Brand DNA and offers](./brand-dna.md)).
 2. **Upload what the site does not say**: the bean catalog, the workshop program, a few case notes, a market report
    ([Brand Knowledge](./brand-knowledge.md)).
-3. **Check the countries and languages** on the Overview page and generate the segments. The run takes a while, so
+3. **Check the countries and languages** on the Brand page and generate the segments. The run takes a while, so
    start it and come back ([Segments and buyers](./segments-and-buyers.md)).
 4. **Rank the segments**: a few A, some B, and N for the bargain hunters the brand does not want.
 5. **Generate narratives** from the A segments and from the workshop offer, and measure the search demand of the ones
    you like ([Narratives](./narratives.md)).
-6. **Set up the voices** – the official company voice in one click, then a voice for the founder from the founder's
-   own posts ([Brand Voices](./brand-voices.md)).
+6. **Set up the voices** – the company's voice from the brand's data and website, then a voice for the founder from
+   the founder's own posts ([Brand Voices](./brand-voices.md)).
 7. **Write the first piece** in the chat for one segment, one narrative, one voice and one channel
    ([Creative Studio](./creative-studio.md)), and let a reader from that segment read it before it ships
    ([Buyability Preflight](./buyability-preflight.md)).
@@ -191,7 +191,7 @@ logic or configuration steps that a user does not see.
 ## See also
 
 - [Documentation home](./README.md)
-- [Brand DNA and offerings](./brand-dna.md)
+- [Brand DNA and offers](./brand-dna.md)
 - [Brand Knowledge](./brand-knowledge.md)
 - [Segments and buyers](./segments-and-buyers.md)
 - [Prospect Brands](./prospect-brands.md)

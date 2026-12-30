@@ -49,7 +49,7 @@ for **Value**, **Marketing** and **Revenue**, and a status of **Feasible** or **
 
 ## How it connects
 
-A strategy works with the brand's [segments](./segments-and-buyers.md), [offerings](./brand-dna.md) and
+A strategy works with the brand's [segments](./segments-and-buyers.md), [offers](./brand-dna.md) and
 [narratives](./narratives.md), and the [Creative Studio](./creative-studio.md) writes the pieces.
 
 ## Public boundary
