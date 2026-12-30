@@ -30,7 +30,7 @@ Deep buyer research is infrastructure here rather than the headline; the lead va
 
 ## How it works here
 
-Each client works in its own Brand workspace. The agency sets the client's Brand DNA, documents, voice and rules once; segments and a narrative for each set the direction; the agent in the chat writes each piece from the brand's records and says which ones it used; a simulated buyer reads the draft on request; and a person approves every piece before it represents the client. The Brand DNA overview, the buyer profiles and the AI Visibility Audit each export as a PDF a client can read. On the Agency & Partner plan, the client can log in to view and approve, and the platform can carry the agency's logo and domain.
+Each client works in its own Brand workspace. The agency sets the client's Brand DNA, documents, voice and rules once; segments and a narrative for each set the direction; the agent in the chat writes each piece from the brand's records and says which ones it used; a simulated buyer reads the draft on request; and a person approves every piece before it represents the client. The buyer profiles export as a PDF a client can read. On the Agency & Partner plan, the client can log in to view and approve, and the platform can carry the agency's logo and domain.
 
 ## What compounds
 

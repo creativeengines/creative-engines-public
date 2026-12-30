@@ -46,7 +46,7 @@ records; a chat makes and changes them.
 1. [Getting started](./getting-started.md) – signing up, your organization, colleagues, your first brand, the
    workspace and the chat.
 2. [Brand DNA and offers](./brand-dna.md) – the brand's website and documents read into its foundation and its offers; the
-   brand's look; the AI Visibility Audit with its competitor view.
+   brand's look.
 3. [Brand Knowledge](./brand-knowledge.md) – the documents you upload so the platform writes from the brand's own
    material.
 4. [Segments and buyers](./segments-and-buyers.md) – the buyer situations the platform finds for the brand, with the
@@ -70,7 +70,7 @@ records; a chat makes and changes them.
 | Page | What it covers |
 |---|---|
 | [getting-started.md](./getting-started.md) | Sign-up and sign-in, the organization, inviting colleagues, creating a brand, a worked first day, the workspace, the chat and the agent's memory |
-| [brand-dna.md](./brand-dna.md) | Brand DNA from the website and documents, the six fields of the Brand page, updating them in the chat, language and audience, Visual identity, the AI Visibility Audit and its competitor view, the four types of offers |
+| [brand-dna.md](./brand-dna.md) | Brand DNA from the website and documents, the six fields of the Brand page, updating them in the chat, language and audience, Visual identity, the four types of offers |
 | [brand-knowledge.md](./brand-knowledge.md) | Uploading documents, processing status, the files list, archiving, what to upload first, how the research step uses the material |
 | [segments-and-buyers.md](./segments-and-buyers.md) | Generating segments, tiers, positioning scenarios, the evidence behind each segment, functional jobs, the buyer profiles in the view called Mindsets |
 | [narratives.md](./narratives.md) | Generating narratives from segments, offers or your own text, the narrative card, Improve, search demand, the brand's rules |

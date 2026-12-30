@@ -1,6 +1,6 @@
 ---
 title: "Creative Engines Public Knowledge Base"
-description: "Introduces Creative Engines, a strategic marketing platform for agencies and marketing teams: the problem it exists against, the seven modules grouped as Research, Write, Test, Publish, who it is for, how to start, and links to every section."
+description: "Introduces Creative Engines, a strategic marketing platform for agencies and marketing teams: the problem it exists against, the six modules grouped as Research, Write, Test, Publish, who it is for, how to start, and links to every section."
 status: Current
 last_updated: 2026-12-24
 audience: [buyers, users, partners, investors, contractors, ai-assistants]
@@ -44,14 +44,12 @@ promise a lower cost per lead.
 
 ## How it works: Research. Write. Test. Publish.
 
-Seven modules in one chain – find the buyers, decide what to say, make it, test it, plan it. The connected view is
+Six modules in one chain – find the buyers, decide what to say, make it, test it, plan it. The connected view is
 [the research-to-content chain](./concepts/research-to-content-chain.md).
 
 **Research.** Find the brand's buyers in what they say in public. You get the brand's segments, each with the quotes
 behind it and where they were said.
 
-- **Market Intelligence** – what AI assistants and search say about the brand, and who they name instead:
-  [the AI Visibility Audit](./docs/brand-dna.md#the-ai-visibility-audit).
 - **Segments and buyers** – the buyers in what they say in public, with a source behind every claim:
   [Segments and buyers](./docs/segments-and-buyers.md).
 - **Brand Strategy** – what buyers say turned into what the brand says: [Brand DNA](./docs/brand-dna.md),
