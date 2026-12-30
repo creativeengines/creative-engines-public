@@ -1,10 +1,10 @@
 ---
 title: "Content Distribution – from draft to published, on schedule"
-description: "How to plan a brand's content in Creative Engines: content pillars (rubrics), the content grid, the calendar in its production and publishing views, the status every piece carries, and posting the approved piece's package."
+description: "How to plan a brand's content in Creative Engines: the brand's channels, Campaigns and Content Pillars, the content grid, the calendar in its production and publishing views, the status every piece carries, and posting the approved piece's package."
 status: Current
-last_updated: 2026-12-08
+last_updated: 2026-12-30
 audience: [users, buyers, partners, ai-assistants]
-tags: [docs, content-distribution, rubrics, content-pillars, content-grid, calendar, content-status, publishing, multilingual]
+tags: [docs, content-distribution, channels, campaigns, content-pillars, content-grid, calendar, content-status, publishing, multilingual]
 ---
 
 # Content Distribution – from draft to published, on schedule
@@ -12,8 +12,8 @@ tags: [docs, content-distribution, rubrics, content-pillars, content-grid, calen
 ## What this part is for
 
 **Content Distribution puts every piece written from the brand's buyers and in its voice into one plan for the week,
-by channel and by pillar, and nothing is marked approved before a person says yes.** It holds the recurring rubrics,
-the content grid, the calendar with its two views, and the status every piece carries. A person posts the approved
+by channel and by pillar, and nothing is marked approved before a person says yes.** It holds the brand's channels,
+its Campaigns and Content Pillars, the content grid, the calendar with its two views, and the status every piece carries. A person posts the approved
 piece; publishing connectors are planned and not yet available.
 
 **What it helps you decide.** What the brand publishes every week, under which pillar and on which channel, and which
@@ -21,27 +21,60 @@ piece is ready to go out.
 
 ## Where this is in the product
 
-Strategy → **Rubrics**, **Content Grid** and **Calendar**; the **Status** field on every content item.
+Strategy → **Channels**, **Campaigns**, **Content Pillars**, **Content Grid** and **Calendar**; the **Status** field on every content item.
 
-## Content pillars
+## Channels
 
-Content pillars are the recurring topics and formats a brand publishes. On Strategy → **Rubrics** (page title
-**Content Rubrics**) each pillar is a rubric with a **Description** – what the rubric is about – and **Instructions** –
-guidance for the content created under it. **New Rubric** adds one, and the Active / Archive switch and the action bar
-manage them.
+**Where:** Strategy → **Channels**.
 
-**Why it helps.** The guidance is written once, on the rubric, for everyone who writes under it, so no piece is made
-just to fill a slot. Each one has an audience, a story and a next step it asks for – a comment, a click, a sign-up.
+A channel is a place where the brand is present: its site, blog or newsletter, a profile, a community, an event, a
+marketplace, an ad channel. The page shows the channels as cards, with buttons that filter them by kind.
 
-**Example.** A coffee roaster sets up a weekly rubric "Fix your shot" for the founder's profile. Its instructions say:
-for the segment that bought an espresso machine and cannot get a decent shot, in the founder's voice, each post ending
-with an invitation to book a workshop seat.
+**Where channels come from.** The first extraction finds them on the site and in the documents. Later, ask the chat: *find
+our channels*. New ones arrive as **Proposed channels** above the list, each with the document it was found in: open one,
+correct it, then click **Accept** or **Reject**. **New Channel** adds one by hand; it needs only a name.
+
+**The card.** **Type**, **Stage** (**Proposed**, **In development** or **Live**), **Link**, **Handle**, and **Goals** – what
+the brand wants there, one goal per line: awareness, subscribers, direct sales. **Improve** hands the channel to the chat, which proposes and changes nothing
+until you say yes.
+
+**In a piece of content.** Name one of the brand's own channels when you ask for a piece, and the piece is made for that
+channel.
+
+**Example.** The roaster's site gives its blog, its newsletter and two social profiles. The roaster accepts them, adds
+the yearly coffee festival by hand, and writes the goal of the newsletter: bring workshop guests back for beans.
+
+## Campaigns and Content Pillars
+
+**Where:** Strategy → **Campaigns** and Strategy → **Content Pillars**.
+
+- A **Content Pillar** is one theme the brand keeps publishing on, with or without an end date.
+- A **Campaign** is paid advertising around one theme.
+
+Both have the same card. **New Campaign** or **New Content Pillar** creates one and opens it:
+
+- the name, a **Description**, a **Start date** and, if there is one, an **End date**;
+- what it is linked to: **Funnel phases**, **Offers**, **Target Segments**, **Narratives**, **Target reactions** and
+  **Brand voices**, any number of each;
+- **Instructions** for the content made under it, in six parts: **Brief**, **Research**, **Skeleton**, **Writing**,
+  **Styling** and **Packaging**. None is required. In a new Campaign the Brief already holds headings for the budget, the results,
+  the cost per result and how the campaign is judged; the numbers are yours to fill in.
+
+**Improve** hands the card to the chat, which reads it, says what it found and proposes changes. **Active** and
+**Archive** switch the list, and a record is deleted only from the archive.
+
+**Why it helps.** The theme, its audience, its story, its offer and the next step it asks for – a comment, a click, a sign-up – stand on one card, so no piece is made just to fill a
+slot, and everyone who writes under it starts from the same guidance.
+
+**Example.** The coffee roaster sets up a Content Pillar "Fix your shot" for the founder's profile. It links the segment
+that bought an espresso machine and cannot get a decent shot, the narrative about the cheap fix, the workshop offer and
+the founder's voice. Its Packaging says: end each post with an invitation to book a workshop seat.
 
 ## The content grid
 
-Strategy → **Content Grid** lays out the rubrics (rows) against the brand's channels (columns). A cell says which
-content type runs there and how many pieces a week. The grid is the planning scaffold the calendar draws on; without
-rubrics and channels it reads **No rubrics or channels configured yet.**
+Strategy → **Content Grid** lays out the brand's Campaigns and Content Pillars (rows) against its channels (columns). A
+cell says which content type runs there and how many pieces a week. The grid is the planning scaffold the calendar draws
+on; until there is something to lay out it reads **No campaigns or channels configured yet.**
 
 ## The content calendar
 
@@ -50,12 +83,12 @@ rubrics and channels it reads **No rubrics or channels configured yet.**
 The calendar shows one week, Monday to Sunday, with **‹ ›** to move between weeks and **Today** to come back. Two
 views:
 
-- **Production** – rows are rubrics; a card sits on its deadline day.
+- **Production** – rows are Campaigns and Content Pillars; a card sits on its deadline day.
 - **Publishing** – rows are channels; a card sits on its scheduled day.
 
-A card shows the piece's topic, its content type or rubric, and a status: **planned** (a slot with no piece yet),
+A card shows the piece's topic, its content type or its campaign, and a status: **planned** (a slot with no piece yet),
 **filled** (a draft is attached), **approved**, **published**. An empty calendar reads **No content planned yet.
-Configure rubrics and content grid first.**
+Configure campaigns and content grid first.**
 
 ## Status and approval
 
@@ -73,13 +106,13 @@ channel – and a person posts it, or plans it in the calendar tool the team alr
 
 ## Content in other languages
 
-The brand's language is set on the Overview page under Launch Preferences. Name a language in the brief to write one
+The brand's language is set on the Brand page under **Language and audience**. Name a language in the brief to write one
 piece in another language.
 
 ## Not in the product yet
 
-Setting up publishing channels, publishing straight to a CMS or a social account, and metrics on published content
-are described on [Coming soon](./coming-soon.md). No dates are given.
+Publishing straight to a CMS or a social account is planned and not yet available. Metrics on published content are
+described on [Coming soon](./coming-soon.md). No dates are given.
 
 ## Questions users ask
 

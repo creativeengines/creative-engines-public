@@ -35,7 +35,7 @@ scratch. The brand's rules are set and changed through the chat.
 1. Click **Generate Narratives**. The dialog offers three sources:
    - **From segments** – a list of the brand's active segments with their tier letter; segments ranked A or B are
      ticked to start with. One narrative is written per segment you pick, with no questions on the way.
-   - **From offers** – the brand's active offerings with their type; none is ticked to start with, so tick the ones
+   - **From offers** – the brand's active offers with their type; none is ticked to start with, so tick the ones
      you want. Both lists have **Select all** and **Clear all**.
    - **From text** – a box for your own text: an idea for a narrative, a request to merge, split or reframe existing
      narratives, or a brainstorm about how else to move the audience to buy. From text, the agent stops at the key
@@ -44,9 +44,9 @@ scratch. The brand's rules are set and changed through the chat.
    instead. Click **Start in chat**. A chat tab opens with your request as
    its first message, and the agent writes.
 
-**What you get back.** Narrative records in the table: **Narrative** (name with its one idea under it), **Enemy**,
-**Pivot** (They believe · Pivot), **Liberation**, **Taglines** and **Created**. The column picker adds the
-Single-Minded Proposition, the counts of Statements and Memes, the Funnel phases, the three search-demand numbers and a few more.
+**What you get back.** Narrative records in the table: **Narrative** (name with its one idea under it), **Search volume**
+once its demand is measured, **Enemy**, **Pivot** (They believe · Pivot), **Liberation**, **Taglines** and **Created**. The column picker adds the
+Single-Minded Proposition, the counts of Statements and Memes, the Funnel phases, the other two search-demand numbers and a few more.
 
 ## Which way to start, with examples
 
@@ -55,7 +55,7 @@ Single-Minded Proposition, the counts of Statements and Memes, the Funnel phases
   *Example:* the coffee roaster ticks "bought an espresso machine and cannot get a decent shot". The narrative that
   comes back names its enemy – the belief that a better shot needs a more expensive machine – and pivots to fresh
   beans and the right grind as the cheap fix.
-- **From offers** also runs on its own; it starts from the problems an offering solves. *Example:* the roaster picks
+- **From offers** also runs on its own; it starts from the problems an offer solves. *Example:* the roaster picks
   its brewing workshop and gets a story that moves the reader from watching tutorials alone to learning at the bench
   in one evening.
 - **From text** is for your own idea. The agent stops three times and lets you choose: the enemy with the belief behind

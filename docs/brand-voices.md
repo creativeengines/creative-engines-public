@@ -1,8 +1,8 @@
 ---
 title: "Brand Voices – who the brand speaks as, and how each speaker sounds"
-description: "How to create the official Brand Voice in Creative Engines in one click, build a voice from a speaker's own texts, read and change the voice card, and how the agent picks the voice a piece is written in."
+description: "How to create a Brand Voice in Creative Engines from the brand's data and website or from a speaker's own texts, read and change the voice card, and how the agent picks the voice a piece is written in."
 status: Current
-last_updated: 2026-12-08
+last_updated: 2026-12-30
 audience: [users, buyers, partners, ai-assistants]
 tags: [docs, brand-voices, brand-voice, official-voice, speaker, tone-of-voice, typography, rhythm, writing-patterns, founder-voice]
 ---
@@ -30,34 +30,32 @@ uses and forbids, and when it was created. Every action on a voice is in its **�
 **Archive**, and in the archive **Restore** and **Delete**. One voice carries the mark **Official**: the brand's main
 voice, the one the agent takes when nobody says who speaks.
 
-## The official voice in one click
+## Create a voice
 
 **Steps**
 
-1. In a brand with no voice yet, the page shows one button: **Create Official Voice**. Click it. The agent also offers
-   it once, the first time you ask for a piece of content in such a brand; saying no does not stop the piece.
-2. The platform reads what the brand already has – the Brand DNA, the offerings, the segments, the narratives and the
-   website – and helps you draft a first voice for the brand. The button shows it is working; the card opens when the
-   voice is ready.
-3. Read the card and correct what is not right.
+1. Click **New Voice** and give the voice a name and a language. One voice writes in one language; the same speaker in
+   another language is a separate voice. When the brand already has an official voice in that language, the window shows
+   what is copied from it once: the banned words, the typography and the forbidden patterns.
+2. Choose what the voice is built from. Tick **I will give it this speaker's own texts** if you have them; without them
+   the agent builds the voice from the brand's data and website.
+3. Click **Start in chat**. The work happens there, and the voice stands in the list.
 
-**What you get back.** A full first card, made without giving a single text. It is a supposition, not a measurement:
-its **Source documents** list is empty. Give it the speaker's own texts to make it a measured voice.
+**Without texts.** The agent reads what the brand already has – the Brand DNA, the offers, the segments, the narratives
+and the website – and drafts a full first card for you to review. It is a supposition, not a measurement: its **Source documents** list is
+empty. Give it the speaker's own texts later, with **Improve**, to make it a measured voice.
 
-## A voice from the speaker's own texts
+**With the speaker's own texts**
 
-**Steps**
+- Give the agent the texts written in this voice as documents of the brand – posts, articles, letters, transcripts of
+  talks ([Brand Knowledge](./brand-knowledge.md)). It needs at least 12 texts and 2,000 words in all.
+- For a company's voice written by several people, the agent asks a few questions: whether the texts are published in
+  the company's name, how many people wrote them, which of them sound like the company and which do not, and whether a
+  written guide exists. Texts that do not sound like the company become candidates for what the voice never does.
+- The agent analyzes the texts, saves the card and tells you what it filled and what it could not tell yet.
 
-1. Click **New Voice**. The dialog asks for the name and the language and says that the banned words and the
-   typography are copied once from the official voice in the same language. Click **Start in chat**. For an existing
-   voice, click **Improve** on its card instead.
-2. Give the agent the texts written in this voice as documents of the brand – posts, articles, letters, transcripts of
-   talks ([Brand Knowledge](./brand-knowledge.md)). It needs at least 12 texts and 2,000 words in all; with fewer, it
-   says so and does not start.
-3. For a company's voice written by several people, the agent asks a few questions: whether the texts are published in
-   the company's name, how many people wrote them, which of them sound like the company and which do not, and whether a
-   written guide exists. Texts that do not sound like the company become candidates for what the voice never does.
-4. The agent analyzes the texts, saves the card and tells you what it filled and what it could not tell yet.
+The brand's first voice becomes its **Official** one. In a brand with no voice, the agent also offers to make one the
+first time you ask for a piece of content; saying no does not stop the piece.
 
 ## The voice card
 
@@ -91,7 +89,7 @@ guess.
   you first in two cases: when the texts break a "never" on the card, and when the newer texts read noticeably
   differently from the older ones – then you choose between updating this voice and creating a new one beside it.
 
-A new voice never replaces an old one. Asking for the quick derivation again makes a new voice beside the existing
+A new voice never replaces an old one. Asking the chat to make the voice again adds a new voice beside the existing
 one, and you move the **Official** mark when you choose – with **Make official** in the voice's **···** menu, on its
 card in the list or in the card's header, or by saying so in the chat. A voice whose speaker no longer publishes for the brand is archived; what was made with it stays as it
 is. A voice made before Brand Voices carries the mark **earlier format**: keep using it, archive it, or click
@@ -107,7 +105,7 @@ speaker's voice in that language; with no speaker named, the brand's voice in th
 otherwise the official voice, and it says that it writes in another language. Ask it which voices the brand has and
 how one of them writes, and it answers from the cards.
 
-**Example.** The coffee roaster clicks **Create Official Voice** and gets a warm, plain company voice drafted from its
+**Example.** The coffee roaster clicks **New Voice**, gives no texts, and gets a warm, plain company voice drafted from its
 site and its narratives. Then it adds a second voice, "the founder", and gives the founder's 15 newsletter issues and
 blog posts. The founder's card comes back with the founder's own phrases, long first-person stories, no emoji, and
 forbidden patterns that include the stock phrasing the founder never uses. The banned words of the
@@ -117,8 +115,8 @@ company voice were copied to this card when it was created.
 
 - *Can I make the brand speak as the founder?* Yes. Create a voice for the founder from the founder's own texts and
   name the founder as the speaker in your request.
-- *How many texts does a voice need?* At least 12 texts and 2,000 words in all. The official voice in one click needs
-  none, and is a supposition until you give it texts.
+- *How many texts does a voice need?* At least 12 texts and 2,000 words in all. A voice built from the brand's data and
+  website needs none, and is a supposition until you give it texts.
 - *We already have a tone-of-voice guide.* Paste it into the voice's **Improve** chat. The agent writes each rule into
   the part of the card it concerns and tells you what it changed.
 - *Does a voice decide what the brand talks about?* No. A voice says how something is said. Topics, claims and what
@@ -128,7 +126,7 @@ company voice were copied to this card when it was created.
 
 ## How it connects
 
-A voice is drafted from the [Brand DNA](./brand-dna.md), the offerings, the [segments](./segments-and-buyers.md) and the
+A voice is drafted from the [Brand DNA](./brand-dna.md), the offers, the [segments](./segments-and-buyers.md) and the
 [narratives](./narratives.md), and measured from the speaker's own texts in [Brand Knowledge](./brand-knowledge.md).
 Every content brief in the [Creative Studio](./creative-studio.md) names the voice a piece is written in, and the
 writing is checked against it. The idea behind it is in [Brand voice](../concepts/brand-voice.md) and

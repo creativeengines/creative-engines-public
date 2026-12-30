@@ -54,7 +54,8 @@ on English; on a piece in another language, the marks say they are not calibrate
 1. Click **+ New** on the Content page and pick what to create and where it will go – or open **New Chat** and say it
    in your own words: *a LinkedIn post about why our espresso course beats YouTube tutorials*.
 2. When you name no kind of piece, the agent asks one short question or proposes one. A channel you did not name is
-   the agent's guess, shown as a guess on a line of its own so you can change it. When the brand has several
+   the agent's guess, shown as a guess on a line of its own so you can change it. You can also name one of the brand's own
+   [channels](./content-distribution.md#channels). When the brand has several
    speakers, the agent asks who speaks.
 3. The agent shows the **Brief**.
 
@@ -190,8 +191,8 @@ Click any field to edit it; **Save** stores that field.
 
 ## Carousels and banners in the brand's look
 
-The brand keeps its colors and logo in the **Visual identity** block on the Overview page
-([Brand DNA and offerings](./brand-dna.md)); check them there before the first carousel or banner. Carousel slides are
+The brand keeps its colors and logo in the **Visual identity** block on the Brand page
+([Brand DNA and offers](./brand-dna.md)); check them there before the first carousel or banner. Carousel slides are
 drawn in layouts that need no photograph, the cover first and the call to action last. A banner is drawn on its image
 at the main size of its channel. To change only the look of a piece that exists – the tone, a size, the logo – ask
 in the chat; its words stay as they are.

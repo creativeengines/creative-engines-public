@@ -31,19 +31,18 @@ words will make a text read specific instead of generic.
 ## Where this is in the product
 
 Brand DNA → **Segments**. The page has four views, switched by the buttons at the top: **Segments · Mindsets ·
-Functional Jobs · Evidence**. The buyer profiles sit in the view called Mindsets, and the Overview page counts
-Segments and Mindsets among the brand's records.
+Functional Jobs · Evidence**. The buyer profiles sit in the view called Mindsets.
 
 ## Generate segments for a brand
 
-**Before you start.** The brand needs its Brand DNA and offerings ([Brand DNA and offerings](./brand-dna.md)). The
-research runs for the countries and languages set in the brand's **Launch Preferences** on the Overview page; the
-first run derives them from the Brand DNA if they are empty.
+**Before you start.** The brand needs its Brand DNA and offers ([Brand DNA and offers](./brand-dna.md)). The
+research runs for the countries and languages set under **Language and audience** on the Brand page; the first
+run derives them if they are empty.
 
 **Steps**
 
 1. Open Brand DNA → Segments, Segments view. Click **Generate Segments**.
-2. The **Segment generation brief** opens. It carries two fields, prefilled from the Launch Preferences: **Geo – where
+2. The **Segment generation brief** opens. It carries two fields, prefilled from the Brand page: **Geo – where
    the audience lives** and **Languages the audience speaks**. Add or remove entries. A note says how many segments the
    brand already has: a new run enriches the map, it does not replace it.
 3. Click **Generate Segments** in the brief. The brief closes and the page shows a progress line; the list refreshes by
@@ -115,14 +114,14 @@ pain, and a buyer ready to pay for good beans and a workshop. "A small office re
 
 ## Try a positioning scenario – archive offers and run again
 
-A segment run works from the brand's active offerings, so you can see what the market would look like if the brand
+A segment run works from the brand's active offers, so you can see what the market would look like if the brand
 sold less.
 
 **Steps**
 
-1. On Brand DNA → **Offers**, archive the offerings you want to leave out, as if the brand did not sell them.
-2. On the Segments view, click **Generate Segments** again. The research goes deeper on the offerings that remain.
-3. Compare what came back with what you had. To go back, restore the offerings from the **Archive**.
+1. On Brand DNA → **Offers**, archive the offers you want to leave out, as if the brand did not sell them.
+2. On the Segments view, click **Generate Segments** again. The research goes deeper on the offers that remain.
+3. Compare what came back with what you had. To go back, restore the offers from the **Archive**.
 
 A new run adds to the brand's existing map. For a clean side-by-side comparison, create a second brand for the scenario
 and run it there.
@@ -237,12 +236,12 @@ rows that are already archived, so an active audience cannot be deleted by accid
   tier yourself: a segment you decide not to chase gets N, and it is not picked for narratives by default.
 - *Some of the evidence is old.* Each evidence card shows when the statement was published, and older statements can
   appear. Judge a statement by its date, and archive a segment that rests on evidence you no longer trust.
-- *Can I run the research for only some of my offers?* Yes. Archive the offers you want left out on the Offerings page
-  and click **Generate Segments** again. The run works from the active offerings, and a new run adds to the map rather
+- *Can I run the research for only some of my offers?* Yes. Archive the offers you want left out on the Offers page
+  and click **Generate Segments** again. The run works from the active offers, and a new run adds to the map rather
   than replacing it, so the remaining offers gain evidence.
 - *Are the segments my agency's buyers or my client's?* The buyers of the brand you are working in. For a client's
   brand, the segments are the situations in which people would buy what that client offers, read against the client's
-  own offerings.
+  own offers.
 - *How do I keep the platform away from topics or buyers we do not serve?* Three ways, used together: rank the segments
   you do not want N, so they are not picked for narratives by default; archive the narratives you never want followed; and ask the agent in
   a chat to record a brand rule – *never write about industrial espresso machines* – so it holds for the brand
